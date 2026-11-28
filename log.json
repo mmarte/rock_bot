@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20260929_005255",
-    "fb_post_id": "1043162839046116_1514504127390795",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "cover",
-    "topic": "Enrique Bunbury",
-    "image_url": "https://img.youtube.com/vi/ZC8XO4LviGk/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-09-29T00:53:26.578564+00:00"
-  },
-  {
     "post_id": "post_20260930_181320",
     "fb_post_id": "1043162839046116_1516298173878057",
     "ig_post_id": null,
@@ -2389,5 +2377,11 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261122_073705 — not republished",
     "executed_at": "2026-11-28T20:45:02.175117+00:00"
+  },
+  {
+    "post_id": "post_20261128_204410",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20260916_233550 — not republished",
+    "executed_at": "2026-11-28T22:42:25.788834+00:00"
   }
 ]
