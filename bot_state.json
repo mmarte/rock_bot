@@ -3,10 +3,12 @@
     "Toque Profundo",
     "Los Prisioneros",
     "Cecilia & The Argonauts",
-    "Los Piojos"
+    "Los Piojos",
+    "Malacates Trébol Shop",
+    "Los Rabanes",
+    "Zapato 3"
   ],
   "used_poll_indices": [
-    18,
     15,
     16,
     11,
@@ -15,12 +17,13 @@
     10,
     1,
     12,
-    9
+    9,
+    0
   ],
-  "original_type_index": 6,
-  "last_updated": "2026-11-29T01:56:24.774496+00:00",
+  "original_type_index": 8,
+  "last_updated": "2026-11-29T08:05:19.332885+00:00",
   "post_type_index": 10,
-  "total_posts": 636,
+  "total_posts": 637,
   "used_event_indices": [
     12,
     11,
@@ -30,10 +33,9 @@
     28,
     30
   ],
-  "last_post_type": "original",
+  "last_post_type": "concert",
   "curation_year": 2024,
   "used_topics": [
-    "desorden público|youtube",
     "juanes|original",
     "los rodríguez|youtube",
     "los rodríguez|youtube",
@@ -132,10 +134,10 @@
     "savage|original",
     "café tacvba|cover",
     "toque profundo|poll",
-    "los piojos|original"
+    "los piojos|original",
+    "zapato 3|original"
   ],
   "used_text_hashes": [
-    "7a569be0381b420b8285897132c4cc58a1bb06873632a6ecb0451e1ced22e598",
     "d18a72e8b778d7bddb359ec15f94a5ca87d5a77e4fcd040ea148cd191b12e9a0",
     "d18a72e8b778d7bddb359ec15f94a5ca87d5a77e4fcd040ea148cd191b12e9a0",
     "45a9bc819faa11b04cda9d2b0db4a00d4c17c8d3aee149cc75b86d2f276c1c08",
@@ -334,7 +336,8 @@
     "cb070e98e07ef2f83a29caab5d3c42b959db36fb44117426f108d31e1689cf05",
     "b6b6cf9f3b27ee083003ca521eac1fbe3d0e3f6bd76914ff06537bc8c3aa6eed",
     "70bf2d9d6733d02381f65f0ac62ff1f7c316c21b3a0586e182abc9e3d294b5d9",
-    "5904a3b0a309adcb1ae79393fbc8b9047ae4327fef67becf3247d9c2c61f35cd"
+    "5904a3b0a309adcb1ae79393fbc8b9047ae4327fef67becf3247d9c2c61f35cd",
+    "51ddacf15a57bd4ea2bae7bfe6b05162000aa808c214e853dca9e02b5d3304ab"
   ],
   "last_published_id": "post_20261128_002103",
   "last_published_at": "2026-11-28T03:10:16.850740+00:00",

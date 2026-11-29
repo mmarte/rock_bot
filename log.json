@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261001_064029",
-    "fb_post_id": "1043162839046116_1516780473829827",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Los Mojarras",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Los_Mojarras_08.jpg",
-    "status": "published",
-    "executed_at": "2026-10-01T06:40:59.292571+00:00"
-  },
-  {
     "post_id": "post_20261001_183851",
     "fb_post_id": "1043162839046116_1517362597104948",
     "ig_post_id": null,
@@ -2377,5 +2365,11 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261008_190702 — not republished",
     "executed_at": "2026-11-29T01:56:50.177886+00:00"
+  },
+  {
+    "post_id": "post_20261129_015546",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261111_072020 — not republished",
+    "executed_at": "2026-11-29T08:05:44.676044+00:00"
   }
 ]
