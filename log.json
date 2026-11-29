@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261001_213417",
-    "fb_post_id": "1043162839046116_1517480290426512",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Héroes del Silencio",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Heroes_del_Silencio_Sevilla_Oct_07.jpg",
-    "status": "published",
-    "executed_at": "2026-10-01T21:34:48.591424+00:00"
-  },
-  {
     "post_id": "post_20261002_003551",
     "fb_post_id": "1043162839046116_1517593530415188",
     "ig_post_id": null,
@@ -2365,5 +2353,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260922_200042 — not republished",
     "executed_at": "2026-11-29T21:03:48.136710+00:00"
+  },
+  {
+    "post_id": "post_20261129_210315",
+    "fb_post_id": "1043162839046116_1580027180838489",
+    "ig_post_id": "18104184893432483",
+    "threads_post_id": "17962070517312709",
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Revolber",
+    "image_url": "https://www.sodastereo.com/img/image_src.jpg",
+    "status": "published",
+    "executed_at": "2026-11-29T23:57:28.565357+00:00"
   }
 ]

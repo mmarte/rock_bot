@@ -7,7 +7,10 @@
     "Malacates Trébol Shop",
     "Los Rabanes",
     "Zapato 3",
-    "Revolber"
+    "Revolber",
+    "Grupo Armado",
+    "Kraken",
+    "Habana Abierta"
   ],
   "used_poll_indices": [
     16,
@@ -21,10 +24,10 @@
     0,
     14
   ],
-  "original_type_index": 8,
-  "last_updated": "2026-11-29T21:03:22.888659+00:00",
+  "original_type_index": 10,
+  "last_updated": "2026-11-29T23:57:58.741833+00:00",
   "post_type_index": 10,
-  "total_posts": 638,
+  "total_posts": 639,
   "used_event_indices": [
     12,
     11,
@@ -34,11 +37,9 @@
     28,
     30
   ],
-  "last_post_type": "poll",
+  "last_post_type": "concert",
   "curation_year": 2024,
   "used_topics": [
-    "los rodríguez|youtube",
-    "los rodríguez|youtube",
     "the great wilderness|original",
     "flou|poll",
     "flou|poll",
@@ -136,11 +137,11 @@
     "toque profundo|poll",
     "los piojos|original",
     "zapato 3|original",
+    "revolber|poll",
+    "habana abierta|original",
     "revolber|poll"
   ],
   "used_text_hashes": [
-    "d18a72e8b778d7bddb359ec15f94a5ca87d5a77e4fcd040ea148cd191b12e9a0",
-    "45a9bc819faa11b04cda9d2b0db4a00d4c17c8d3aee149cc75b86d2f276c1c08",
     "45a9bc819faa11b04cda9d2b0db4a00d4c17c8d3aee149cc75b86d2f276c1c08",
     "ed7102eed2293ccf10dde291ef0397ff9e9a503c873888f785b993b95e12e405",
     "ed7102eed2293ccf10dde291ef0397ff9e9a503c873888f785b993b95e12e405",
@@ -338,9 +339,11 @@
     "70bf2d9d6733d02381f65f0ac62ff1f7c316c21b3a0586e182abc9e3d294b5d9",
     "5904a3b0a309adcb1ae79393fbc8b9047ae4327fef67becf3247d9c2c61f35cd",
     "51ddacf15a57bd4ea2bae7bfe6b05162000aa808c214e853dca9e02b5d3304ab",
+    "d299aea9d0992154440a0a4a16399bf87db37bdd021870d32f3a831a5d0b6a42",
+    "dbe8d7b9690d88cb1bd4e3f06606730647dde22257a315a7abdb879b46e9a0b3",
     "d299aea9d0992154440a0a4a16399bf87db37bdd021870d32f3a831a5d0b6a42"
   ],
-  "last_published_id": "post_20261128_002103",
-  "last_published_at": "2026-11-28T03:10:16.850740+00:00",
-  "last_published_topic": "Malacates Trébol Shop"
+  "last_published_id": "post_20261129_210315",
+  "last_published_at": "2026-11-29T23:57:28.565357+00:00",
+  "last_published_topic": "Revolber"
 }
