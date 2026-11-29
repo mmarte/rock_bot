@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20260930_181320",
-    "fb_post_id": "1043162839046116_1516298173878057",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Flou",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Slider-frf-4.jpg",
-    "status": "published",
-    "executed_at": "2026-09-30T18:13:51.989045+00:00"
-  },
-  {
     "post_id": "post_20261001_064029",
     "fb_post_id": "1043162839046116_1516780473829827",
     "ig_post_id": null,
@@ -2383,5 +2371,11 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260916_233550 — not republished",
     "executed_at": "2026-11-28T22:42:25.788834+00:00"
+  },
+  {
+    "post_id": "post_20261128_224131",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261008_190702 — not republished",
+    "executed_at": "2026-11-29T01:56:50.177886+00:00"
   }
 ]
