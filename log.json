@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261002_003551",
-    "fb_post_id": "1043162839046116_1517593530415188",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Cascomar",
-    "image_url": "https://images.pexels.com/photos/15299013/pexels-photo-15299013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-10-02T00:36:20.937292+00:00"
-  },
-  {
     "post_id": "post_20261002_180834",
     "fb_post_id": "1043162839046116_1518403223667552",
     "ig_post_id": null,
@@ -2365,5 +2353,11 @@
     "image_url": "https://www.sodastereo.com/img/image_src.jpg",
     "status": "published",
     "executed_at": "2026-11-29T23:57:28.565357+00:00"
+  },
+  {
+    "post_id": "post_20261129_235624",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261024_051202 — not republished",
+    "executed_at": "2026-11-30T02:33:41.100581+00:00"
   }
 ]
