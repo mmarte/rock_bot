@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261004_195529",
-    "fb_post_id": "1043162839046116_1520408763466998",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Bomba Estéreo",
-    "image_url": "https://img.youtube.com/vi/qU50MDtbkEk/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-04T19:55:57.720432+00:00"
-  },
-  {
     "post_id": "post_20261006_065921",
     "fb_post_id": "1043162839046116_1521732010001340",
     "ig_post_id": null,
@@ -2341,5 +2329,11 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260922_233249 — not republished",
     "executed_at": "2026-12-01T07:30:21.031154+00:00"
+  },
+  {
+    "post_id": "post_20261201_072930",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261024_051202 — not republished",
+    "executed_at": "2026-12-01T09:47:10.516740+00:00"
   }
 ]

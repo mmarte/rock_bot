@@ -4,10 +4,10 @@
     "Soda Stereo",
     "Los Rodríguez",
     "Los Rabanes",
-    "Habana Abierta"
+    "Habana Abierta",
+    "Fito Páez"
   ],
   "used_poll_indices": [
-    11,
     3,
     13,
     10,
@@ -16,12 +16,13 @@
     9,
     0,
     14,
-    19
+    19,
+    17
   ],
   "original_type_index": 7,
-  "last_updated": "2026-12-01T07:29:55.566552+00:00",
+  "last_updated": "2026-12-01T09:46:45.194521+00:00",
   "post_type_index": 10,
-  "total_posts": 643,
+  "total_posts": 644,
   "used_event_indices": [
     12,
     11,
@@ -31,10 +32,9 @@
     28,
     30
   ],
-  "last_post_type": "original",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "los prisioneros|youtube",
     "soda stereo|poll",
     "soda stereo|poll",
     "grupo armado|youtube",
@@ -133,10 +133,10 @@
     "alux nahual|original",
     "la cuneta son machín|original",
     "soda stereo|cover",
-    "habana abierta|original"
+    "habana abierta|original",
+    "fito páez|poll"
   ],
   "used_text_hashes": [
-    "dcbe637b67aa019952101447e2f6bd9be38597df850794628d24b84dffc59c1d",
     "a2fb5e2a793edb6d429d53c2c95c871b3954c2caf7f58d41e91681d1ce10c7cb",
     "a2fb5e2a793edb6d429d53c2c95c871b3954c2caf7f58d41e91681d1ce10c7cb",
     "28a7ec2711322ecfec8cc2f21aa0fe0e93fd555a5416776e08c2423704cee0eb",
@@ -335,7 +335,8 @@
     "31129bd09cc3b92465eca1e959cf112843a642dafc0486197f39e35d1d74cd4e",
     "133c9c5c2b5cf5bbc2065be38fb8fdbf41f8af94dd7eb7c5e2d94ffed24b781e",
     "1d7eb3ec8a98e5cdf29d497101e1570032e385581e4b3c1814b0f719d47712a9",
-    "9d529684148c689484be8a8a03530fa1d728a6ec5e4990b1bcabd3d891e7fbf3"
+    "9d529684148c689484be8a8a03530fa1d728a6ec5e4990b1bcabd3d891e7fbf3",
+    "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa"
   ],
   "last_published_id": "post_20261129_210315",
   "last_published_at": "2026-11-29T23:57:28.565357+00:00",
