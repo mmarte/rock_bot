@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261003_055351",
-    "fb_post_id": "1043162839046116_1518853356955872",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Aterciopelados",
-    "image_url": "https://static.wixstatic.com/media/b524ac_937a3a78474545fd9b0e8c088bb0fa12%7Emv2.png/v1/fit/w_2500,h_1330,al_c/b524ac_937a3a78474545fd9b0e8c088bb0fa12%7Emv2.png",
-    "status": "published",
-    "executed_at": "2026-10-03T05:54:21.638984+00:00"
-  },
-  {
     "post_id": "post_20261003_194034",
     "fb_post_id": "1043162839046116_1519436526897555",
     "ig_post_id": null,
@@ -2353,5 +2341,11 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261108_064826 — not republished",
     "executed_at": "2026-11-30T09:14:26.039246+00:00"
+  },
+  {
+    "post_id": "post_20261130_091327",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20260922_053404 — not republished",
+    "executed_at": "2026-12-01T03:25:14.487164+00:00"
   }
 ]

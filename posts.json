@@ -4149,7 +4149,7 @@
   },
   {
     "id": "post_20261130_091327",
-    "status": "pending",
+    "status": "skipped_duplicate",
     "created_at": "2026-11-30T09:13:27.947726+00:00",
     "post_type": "original",
     "topic": "La Cuneta Son Machín",
@@ -4160,6 +4160,29 @@
     "post_year": "",
     "curation_year": "2024",
     "video_url": null,
+    "concert_url": null,
+    "fb_post_id": null,
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": null,
+    "error": "Duplicate of post_20260922_053404 — not republished"
+  },
+  {
+    "id": "post_20261201_032418",
+    "status": "pending",
+    "created_at": "2026-12-01T03:24:18.046450+00:00",
+    "post_type": "cover",
+    "topic": "Soda Stereo",
+    "text": "¿Se animan a tocar un clásico de los Rolling Stones? Zeta Bosio no solo tradujo el texto, sino que transformó la atmósfera del original en un himno melancólico cargado de rabia contenida. Mientras Mick Jagger define el groove del tema, Gustavo Cerati construye un muro sonoro que suena a la Buenos Aires de fin de siglo, desolada y eléctrica. Esa versión no busca competir con el maestro, sino reinterpretar la angustia desde una perspectiva suramericana. Es la prueba de que el rock en español no era imitación, sino evolución. El original es un clásico indudable, pero la versión de Soda tiene esa urgencia cruda que nace de vivir esa realidad. Así que, siendo sinceros: ¿el susurro oscuro de Jagger les pega más al hueso o la distorsión de Cerati les hace sentir el dolor más cerca?\n\nhttps://www.youtube.com/watch?v=5mz2T0q3wXs\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #GustavoCerati\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "1d7eb3ec8a98e5cdf29d497101e1570032e385581e4b3c1814b0f719d47712a9",
+    "image_query": "Soda Stereo Paint It Black live",
+    "extra_topics": [
+      "Gustavo Cerati"
+    ],
+    "post_year": "1989",
+    "curation_year": "2024",
+    "video_url": "https://www.youtube.com/watch?v=5mz2T0q3wXs",
     "concert_url": null,
     "fb_post_id": null,
     "ig_post_id": null,
