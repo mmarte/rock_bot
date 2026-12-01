@@ -5,10 +5,12 @@
     "Los Rodríguez",
     "Los Rabanes",
     "Habana Abierta",
-    "Fito Páez"
+    "Fito Páez",
+    "La Vela Puerca",
+    "Zapato 3",
+    "El Tri"
   ],
   "used_poll_indices": [
-    3,
     13,
     10,
     1,
@@ -17,12 +19,13 @@
     0,
     14,
     19,
-    17
+    17,
+    8
   ],
-  "original_type_index": 7,
-  "last_updated": "2026-12-01T09:46:45.194521+00:00",
+  "original_type_index": 8,
+  "last_updated": "2026-12-01T16:50:05.498714+00:00",
   "post_type_index": 10,
-  "total_posts": 644,
+  "total_posts": 645,
   "used_event_indices": [
     12,
     11,
@@ -35,8 +38,6 @@
   "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "soda stereo|poll",
-    "soda stereo|poll",
     "grupo armado|youtube",
     "savage|youtube",
     "extremoduro|poll",
@@ -134,11 +135,11 @@
     "la cuneta son machín|original",
     "soda stereo|cover",
     "habana abierta|original",
+    "fito páez|poll",
+    "el tri|poll",
     "fito páez|poll"
   ],
   "used_text_hashes": [
-    "a2fb5e2a793edb6d429d53c2c95c871b3954c2caf7f58d41e91681d1ce10c7cb",
-    "a2fb5e2a793edb6d429d53c2c95c871b3954c2caf7f58d41e91681d1ce10c7cb",
     "28a7ec2711322ecfec8cc2f21aa0fe0e93fd555a5416776e08c2423704cee0eb",
     "28a7ec2711322ecfec8cc2f21aa0fe0e93fd555a5416776e08c2423704cee0eb",
     "d92cc58c8ec2d7e7b2ee5f5ef2f32c073dd2e2ddf193a90f00a82d28ca701aea",
@@ -336,9 +337,11 @@
     "133c9c5c2b5cf5bbc2065be38fb8fdbf41f8af94dd7eb7c5e2d94ffed24b781e",
     "1d7eb3ec8a98e5cdf29d497101e1570032e385581e4b3c1814b0f719d47712a9",
     "9d529684148c689484be8a8a03530fa1d728a6ec5e4990b1bcabd3d891e7fbf3",
+    "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
+    "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
     "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa"
   ],
-  "last_published_id": "post_20261129_210315",
-  "last_published_at": "2026-11-29T23:57:28.565357+00:00",
-  "last_published_topic": "Revolber"
+  "last_published_id": "post_20261201_094637",
+  "last_published_at": "2026-12-01T16:49:10.768821+00:00",
+  "last_published_topic": "Fito Páez"
 }
