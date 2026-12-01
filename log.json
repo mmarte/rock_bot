@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261003_194034",
-    "fb_post_id": "1043162839046116_1519436526897555",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Caramelos de Cianuro",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Caramelos_de_Cianuro_at_Forum_2011.png",
-    "status": "published",
-    "executed_at": "2026-10-03T19:41:05.458495+00:00"
-  },
-  {
     "post_id": "post_20261004_195529",
     "fb_post_id": "1043162839046116_1520408763466998",
     "ig_post_id": null,
@@ -2347,5 +2335,11 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260922_053404 — not republished",
     "executed_at": "2026-12-01T03:25:14.487164+00:00"
+  },
+  {
+    "post_id": "post_20261201_032418",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20260922_233249 — not republished",
+    "executed_at": "2026-12-01T07:30:21.031154+00:00"
   }
 ]
