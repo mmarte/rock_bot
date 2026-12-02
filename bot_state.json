@@ -7,10 +7,12 @@
     "Cinema",
     "Los Rabanes",
     "Malacates Trébol Shop",
-    "Café Tacvba"
+    "Café Tacvba",
+    "La Cuneta Son Machín",
+    "Fiel a la Vega",
+    "Bohemia Suburbana"
   ],
   "used_poll_indices": [
-    13,
     10,
     1,
     12,
@@ -19,12 +21,13 @@
     14,
     19,
     17,
-    8
+    8,
+    4
   ],
-  "original_type_index": 10,
-  "last_updated": "2026-12-02T16:39:40.902363+00:00",
+  "original_type_index": 1,
+  "last_updated": "2026-12-02T22:13:13.026311+00:00",
   "post_type_index": 10,
-  "total_posts": 648,
+  "total_posts": 649,
   "used_event_indices": [
     12,
     11,
@@ -34,10 +37,9 @@
     28,
     30
   ],
-  "last_post_type": "cover",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "enrique bunbury|youtube",
     "malacates trébol shop|original",
     "toque profundo|original",
     "enrique bunbury|youtube",
@@ -136,10 +138,10 @@
     "rucks parker|original",
     "burbles|youtube",
     "café tacvba|cover",
-    "rucks parker|original"
+    "rucks parker|original",
+    "bohemia suburbana|poll"
   ],
   "used_text_hashes": [
-    "21285f549e958d141622c6008951b38eede28802342aae2a33770eed038b55e0",
     "21285f549e958d141622c6008951b38eede28802342aae2a33770eed038b55e0",
     "43008ec0424ee7b08f0869dde8a4489da3279658263fbaf60d3385320eaea33a",
     "43008ec0424ee7b08f0869dde8a4489da3279658263fbaf60d3385320eaea33a",
@@ -338,7 +340,8 @@
     "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
     "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
     "b7529f1040deeecffa7e0445f49167cb6872bbdd42e746d12173b40bfb0740c1",
-    "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c"
+    "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
+    "cc04f98a6f9e898e18febf78d3a5a4845307451e99f26eb2fb434a7ff78a9457"
   ],
   "last_published_id": "post_20261202_141707",
   "last_published_at": "2026-12-02T16:38:43.135137+00:00",
