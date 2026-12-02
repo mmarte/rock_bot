@@ -58,6 +58,59 @@
             "count": 5
           }
         ]
+      },
+      {
+        "date": "2026-12-02",
+        "added_text": 10,
+        "added_reels": 1,
+        "gate_checked": 10,
+        "text_by_country": {
+          "El Salvador": [
+            "Radicales51",
+            "Rucks Parker"
+          ],
+          "Chile": [
+            "Aguaturbia",
+            "Altazores"
+          ],
+          "Colombia": [
+            "AppleTree",
+            "Area 12"
+          ],
+          "Uruguay": [
+            "Alvacast",
+            "La Triple Nelson"
+          ],
+          "Perú": [
+            "Ádammo",
+            "Amen"
+          ]
+        },
+        "reel_bands": [
+          "Area 12"
+        ],
+        "most_used_60d": [
+          {
+            "topic": "Toque Profundo",
+            "count": 5
+          },
+          {
+            "topic": "Enrique Bunbury",
+            "count": 5
+          },
+          {
+            "topic": "La Cuneta Son Machín",
+            "count": 4
+          },
+          {
+            "topic": "Alux Nahual",
+            "count": 4
+          },
+          {
+            "topic": "Fiel a la Vega",
+            "count": 4
+          }
+        ]
       }
     ]
   },
@@ -69,6 +122,10 @@
     {
       "topic": "Bohemia Suburbana",
       "country": "Guatemala"
+    },
+    {
+      "topic": "Area 12",
+      "country": "Colombia"
     }
   ],
   "text": {
@@ -94,6 +151,26 @@
     "Costa Rica": [
       "Evolución",
       "The Great Wilderness"
+    ],
+    "El Salvador": [
+      "Radicales51",
+      "Rucks Parker"
+    ],
+    "Chile": [
+      "Aguaturbia",
+      "Altazores"
+    ],
+    "Colombia": [
+      "AppleTree",
+      "Area 12"
+    ],
+    "Uruguay": [
+      "Alvacast",
+      "La Triple Nelson"
+    ],
+    "Perú": [
+      "Ádammo",
+      "Amen"
     ]
   }
 }
