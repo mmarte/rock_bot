@@ -1,13 +1,7 @@
 {
   "used_bands": [
     "Octavia",
-    "Soda Stereo",
-    "Los Rodríguez",
-    "Los Rabanes",
-    "Habana Abierta",
-    "Fito Páez",
-    "La Vela Puerca",
-    "Zapato 3",
+    "Burbles",
     "El Tri"
   ],
   "used_poll_indices": [
@@ -23,9 +17,9 @@
     8
   ],
   "original_type_index": 8,
-  "last_updated": "2026-12-01T16:50:05.498714+00:00",
+  "last_updated": "2026-12-02T11:29:06.258175+00:00",
   "post_type_index": 10,
-  "total_posts": 645,
+  "total_posts": 646,
   "used_event_indices": [
     12,
     11,
@@ -35,11 +29,9 @@
     28,
     30
   ],
-  "last_post_type": "poll",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "grupo armado|youtube",
-    "savage|youtube",
     "extremoduro|poll",
     "extremoduro|poll",
     "malacates trébol shop|original",
@@ -137,11 +129,11 @@
     "habana abierta|original",
     "fito páez|poll",
     "el tri|poll",
-    "fito páez|poll"
+    "fito páez|poll",
+    "burbles|youtube",
+    "el tri|poll"
   ],
   "used_text_hashes": [
-    "28a7ec2711322ecfec8cc2f21aa0fe0e93fd555a5416776e08c2423704cee0eb",
-    "28a7ec2711322ecfec8cc2f21aa0fe0e93fd555a5416776e08c2423704cee0eb",
     "d92cc58c8ec2d7e7b2ee5f5ef2f32c073dd2e2ddf193a90f00a82d28ca701aea",
     "d92cc58c8ec2d7e7b2ee5f5ef2f32c073dd2e2ddf193a90f00a82d28ca701aea",
     "9a2d61505f935987a0f5d54db46c0776de50e8e3f04fb345bc1afbae826905e4",
@@ -339,9 +331,11 @@
     "9d529684148c689484be8a8a03530fa1d728a6ec5e4990b1bcabd3d891e7fbf3",
     "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
     "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
-    "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa"
+    "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
+    "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
+    "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa"
   ],
-  "last_published_id": "post_20261201_094637",
-  "last_published_at": "2026-12-01T16:49:10.768821+00:00",
-  "last_published_topic": "Fito Páez"
+  "last_published_id": "post_20261201_164815",
+  "last_published_at": "2026-12-02T11:28:34.399199+00:00",
+  "last_published_topic": "El Tri"
 }
