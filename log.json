@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261007_214505",
-    "fb_post_id": "1043162839046116_1523317959842745",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Habana Abierta",
-    "image_url": "https://img.youtube.com/vi/exIb2tuRYbU/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-07T21:45:36.573427+00:00"
-  },
-  {
     "post_id": "post_20261008_004724",
     "fb_post_id": "1043162839046116_1523414963166378",
     "ig_post_id": null,
@@ -2335,5 +2323,17 @@
     "image_url": "https://img.youtube.com/vi/b3XE0LcdBzM/hqdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-02T14:17:41.910028+00:00"
+  },
+  {
+    "post_id": "post_20261202_141707",
+    "fb_post_id": "1043162839046116_1583046943869846",
+    "ig_post_id": "18005551409813611",
+    "threads_post_id": "17918214414492396",
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Rucks Parker",
+    "image_url": "https://images.pexels.com/photos/12894935/pexels-photo-12894935.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-02T16:38:43.135137+00:00"
   }
 ]

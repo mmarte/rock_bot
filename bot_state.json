@@ -3,7 +3,11 @@
     "Octavia",
     "Burbles",
     "El Tri",
-    "Rucks Parker"
+    "Rucks Parker",
+    "Cinema",
+    "Los Rabanes",
+    "Malacates Trébol Shop",
+    "Café Tacvba"
   ],
   "used_poll_indices": [
     13,
@@ -17,10 +21,10 @@
     17,
     8
   ],
-  "original_type_index": 9,
-  "last_updated": "2026-12-02T14:18:08.871104+00:00",
+  "original_type_index": 10,
+  "last_updated": "2026-12-02T16:39:40.902363+00:00",
   "post_type_index": 10,
-  "total_posts": 647,
+  "total_posts": 648,
   "used_event_indices": [
     12,
     11,
@@ -30,11 +34,9 @@
     28,
     30
   ],
-  "last_post_type": "original",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "malacates trébol shop|original",
-    "grupo armado|youtube",
     "enrique bunbury|youtube",
     "malacates trébol shop|original",
     "toque profundo|original",
@@ -132,11 +134,11 @@
     "burbles|youtube",
     "el tri|poll",
     "rucks parker|original",
-    "burbles|youtube"
+    "burbles|youtube",
+    "café tacvba|cover",
+    "rucks parker|original"
   ],
   "used_text_hashes": [
-    "9a2d61505f935987a0f5d54db46c0776de50e8e3f04fb345bc1afbae826905e4",
-    "9a2d61505f935987a0f5d54db46c0776de50e8e3f04fb345bc1afbae826905e4",
     "21285f549e958d141622c6008951b38eede28802342aae2a33770eed038b55e0",
     "21285f549e958d141622c6008951b38eede28802342aae2a33770eed038b55e0",
     "43008ec0424ee7b08f0869dde8a4489da3279658263fbaf60d3385320eaea33a",
@@ -334,9 +336,11 @@
     "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
     "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
     "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
-    "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a"
+    "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
+    "b7529f1040deeecffa7e0445f49167cb6872bbdd42e746d12173b40bfb0740c1",
+    "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c"
   ],
-  "last_published_id": "post_20261202_112752",
-  "last_published_at": "2026-12-02T14:17:41.910028+00:00",
-  "last_published_topic": "Burbles"
+  "last_published_id": "post_20261202_141707",
+  "last_published_at": "2026-12-02T16:38:43.135137+00:00",
+  "last_published_topic": "Rucks Parker"
 }
