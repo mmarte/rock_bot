@@ -2,7 +2,8 @@
   "used_bands": [
     "Octavia",
     "Burbles",
-    "El Tri"
+    "El Tri",
+    "Rucks Parker"
   ],
   "used_poll_indices": [
     13,
@@ -16,10 +17,10 @@
     17,
     8
   ],
-  "original_type_index": 8,
-  "last_updated": "2026-12-02T11:29:06.258175+00:00",
+  "original_type_index": 9,
+  "last_updated": "2026-12-02T14:18:08.871104+00:00",
   "post_type_index": 10,
-  "total_posts": 646,
+  "total_posts": 647,
   "used_event_indices": [
     12,
     11,
@@ -29,11 +30,9 @@
     28,
     30
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "extremoduro|poll",
-    "extremoduro|poll",
     "malacates trébol shop|original",
     "grupo armado|youtube",
     "enrique bunbury|youtube",
@@ -131,11 +130,11 @@
     "el tri|poll",
     "fito páez|poll",
     "burbles|youtube",
-    "el tri|poll"
+    "el tri|poll",
+    "rucks parker|original",
+    "burbles|youtube"
   ],
   "used_text_hashes": [
-    "d92cc58c8ec2d7e7b2ee5f5ef2f32c073dd2e2ddf193a90f00a82d28ca701aea",
-    "d92cc58c8ec2d7e7b2ee5f5ef2f32c073dd2e2ddf193a90f00a82d28ca701aea",
     "9a2d61505f935987a0f5d54db46c0776de50e8e3f04fb345bc1afbae826905e4",
     "9a2d61505f935987a0f5d54db46c0776de50e8e3f04fb345bc1afbae826905e4",
     "21285f549e958d141622c6008951b38eede28802342aae2a33770eed038b55e0",
@@ -333,9 +332,11 @@
     "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
     "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
     "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
-    "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa"
+    "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
+    "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
+    "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a"
   ],
-  "last_published_id": "post_20261201_164815",
-  "last_published_at": "2026-12-02T11:28:34.399199+00:00",
-  "last_published_topic": "El Tri"
+  "last_published_id": "post_20261202_112752",
+  "last_published_at": "2026-12-02T14:17:41.910028+00:00",
+  "last_published_topic": "Burbles"
 }

@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261006_212637",
-    "fb_post_id": "1043162839046116_1522358306605377",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "cover",
-    "topic": "Enrique Bunbury",
-    "image_url": "https://img.youtube.com/vi/pPg-dkCtjCY/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-06T21:27:08.522467+00:00"
-  },
-  {
     "post_id": "post_20261007_214505",
     "fb_post_id": "1043162839046116_1523317959842745",
     "ig_post_id": null,
@@ -2335,5 +2323,17 @@
     "image_url": "https://www.sodastereo.com/img/image_src.jpg",
     "status": "published",
     "executed_at": "2026-12-02T11:28:34.399199+00:00"
+  },
+  {
+    "post_id": "post_20261202_112752",
+    "fb_post_id": "1043162839046116_1582908883883652",
+    "ig_post_id": "18077333795759994",
+    "threads_post_id": "17867385999696971",
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Burbles",
+    "image_url": "https://img.youtube.com/vi/b3XE0LcdBzM/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-02T14:17:41.910028+00:00"
   }
 ]
