@@ -1,27 +1,5 @@
 [
   {
-    "id": "post_20260916_052634",
-    "status": "published",
-    "created_at": "2026-09-16T05:26:34.669255+00:00",
-    "post_type": "original",
-    "topic": "Charly García",
-    "text": "¿Cuál de los dos capítulos de Charly García crees que marcó más la historia del rock argentino? \n\n**Época 1 – La explosión del '80 (1979‑1984)**\nCon el álbum *Clics Modernos* (1983) y el himno “Los Dinosaurios”, Charly redefinió el sonido post‑punk con sintetizadores y letras que desafiaban la dictadura. El disco *Peperina* (1981), grabado en Londres, mostró su capacidad de fusionar pop y rock progresivo, mientras que “Nos siguen pegando abajo” se volvió el canto de una generación. En esta etapa, colaboró con músicos como Pedro Aznar y el baterista Andrés Calamaro, creando una química que elevó el rock local a nivel internacional.\n\n**Época 2 – La madurez de los 90 (1990‑1995)**\n*Filosofía Barata y Mierda* (1990) demostró que Charly podía reinventarse, incorporando funk y ritmos latinoamericanos. “Demoliendo hoteles” y “No voy en tren” son pruebas de su agudeza lírica y su dominio del piano. El álbum *Say No More* (1995) cerró la década con una producción más pulida y arreglos que anticiparon el rock alternativo argentino de los 2000.\n\nAmbas etapas son esenciales: la primera por su rebeldía y ruptura, la segunda por su sofisticación y capacidad de adaptación. ¿Con cuál de los dos periodos te identificas más y por qué?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #CharlyGarcia #AndresCalamaro\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "image_query": "Charly Garcia Argentina rock piano",
-    "extra_topics": [
-      "Andrés Calamaro"
-    ],
-    "post_year": "1979",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1501978811976660",
-    "ig_post_id": null,
-    "published_at": "2026-09-16T05:27:05.425007+00:00",
-    "error": null,
-    "threads_post_id": null,
-    "youtube_post_url": null
-  },
-  {
     "id": "post_20260916_172420",
     "status": "published",
     "created_at": "2026-09-16T17:24:20.916935+00:00",
@@ -4307,7 +4285,7 @@
   },
   {
     "id": "post_20261203_183642",
-    "status": "pending",
+    "status": "published",
     "created_at": "2026-12-03T18:36:42.972800+00:00",
     "post_type": "youtube",
     "topic": "Hombres G",
@@ -4318,6 +4296,31 @@
     "post_year": "",
     "curation_year": "2024",
     "video_url": "https://www.youtube.com/watch?v=NQNF2qcbY4k",
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1584341903740350",
+    "ig_post_id": "17892793707474887",
+    "threads_post_id": "18117660146599869",
+    "youtube_post_url": null,
+    "published_at": "2026-12-03T20:56:12.005962+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261203_205534",
+    "status": "pending",
+    "created_at": "2026-12-03T20:55:34.361021+00:00",
+    "post_type": "poll",
+    "topic": "Los Mojarras",
+    "text": "¿Qué guitarra te dej生ó sin aire al verla volar? Gustavo Cerati redefinió el sonido con su precisión y texturas únicas en Soda Stereo. Iñaki Uoho convirtió su instrumento en un arsenal sonoro, llenando cada nota de un blues visceral con Héroes del Silencio. Y no podemos olvidar a Tweety González, cuyo legado trasciende la técnica pura para convertirse en sinónimo de pasión desbordada. Cada uno tiene un estilo inconfundible, pero ¿quién logró hacerte sentir el trémolo en el pecho con cada acorde?\n\n👍 Gustavo Cerati\n❤️ Iñaki Uoho\n😮 Tweety González\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #SodaStereo #HeroesdelSilencio #GustavoCerati\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258",
+    "image_query": "Los Mojarras rock band concert",
+    "extra_topics": [
+      "Soda Stereo",
+      "Héroes del Silencio",
+      "Gustavo Cerati"
+    ],
+    "post_year": "",
+    "curation_year": "2024",
+    "video_url": null,
     "concert_url": null,
     "fb_post_id": null,
     "ig_post_id": null,

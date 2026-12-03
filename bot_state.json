@@ -3,10 +3,10 @@
     "Octavia",
     "Evolución",
     "Maná",
-    "Hombres G"
+    "Hombres G",
+    "Los Mojarras"
   ],
   "used_poll_indices": [
-    10,
     1,
     12,
     9,
@@ -15,12 +15,13 @@
     19,
     17,
     8,
-    4
+    4,
+    5
   ],
   "original_type_index": 2,
-  "last_updated": "2026-12-03T18:36:51.362375+00:00",
+  "last_updated": "2026-12-03T20:56:32.022929+00:00",
   "post_type_index": 10,
-  "total_posts": 651,
+  "total_posts": 652,
   "used_event_indices": [
     12,
     11,
@@ -30,11 +31,9 @@
     28,
     30
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "enrique bunbury|youtube",
-    "los rodríguez|youtube",
     "los prisioneros|original",
     "los mojarras|original",
     "los prisioneros|original",
@@ -132,11 +131,11 @@
     "rucks parker|original",
     "bohemia suburbana|poll",
     "maná|cover",
+    "hombres g|youtube",
+    "los mojarras|poll",
     "hombres g|youtube"
   ],
   "used_text_hashes": [
-    "43008ec0424ee7b08f0869dde8a4489da3279658263fbaf60d3385320eaea33a",
-    "10dad348e401ae6b2d7cde90fc1fceb7fb55a25d4c3f337440e8fccf0e6ccdb7",
     "10dad348e401ae6b2d7cde90fc1fceb7fb55a25d4c3f337440e8fccf0e6ccdb7",
     "44a55c476ddf802a3cf3388b2885ef62593638a2c104d7c75145c4e60f63120b",
     "4797dc09f1de281d9908bc114e0ee083dda05668f5a051843c845b46e5c7f1ae",
@@ -334,9 +333,11 @@
     "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
     "cc04f98a6f9e898e18febf78d3a5a4845307451e99f26eb2fb434a7ff78a9457",
     "75ff33634876786128e426d5098cc388df99a2ec202160efc634b6a4703c3de6",
+    "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5",
+    "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258",
     "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5"
   ],
-  "last_published_id": "post_20261202_141707",
-  "last_published_at": "2026-12-02T16:38:43.135137+00:00",
-  "last_published_topic": "Rucks Parker"
+  "last_published_id": "post_20261203_183642",
+  "last_published_at": "2026-12-03T20:56:12.005962+00:00",
+  "last_published_topic": "Hombres G"
 }
