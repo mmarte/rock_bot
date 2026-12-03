@@ -2,7 +2,8 @@
   "used_bands": [
     "Octavia",
     "Evolución",
-    "Maná"
+    "Maná",
+    "Hombres G"
   ],
   "used_poll_indices": [
     10,
@@ -17,9 +18,9 @@
     4
   ],
   "original_type_index": 2,
-  "last_updated": "2026-12-03T15:25:10.426726+00:00",
+  "last_updated": "2026-12-03T18:36:51.362375+00:00",
   "post_type_index": 10,
-  "total_posts": 650,
+  "total_posts": 651,
   "used_event_indices": [
     12,
     11,
@@ -29,10 +30,9 @@
     28,
     30
   ],
-  "last_post_type": "cover",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "toque profundo|original",
     "enrique bunbury|youtube",
     "los rodríguez|youtube",
     "los prisioneros|original",
@@ -131,10 +131,10 @@
     "café tacvba|cover",
     "rucks parker|original",
     "bohemia suburbana|poll",
-    "maná|cover"
+    "maná|cover",
+    "hombres g|youtube"
   ],
   "used_text_hashes": [
-    "43008ec0424ee7b08f0869dde8a4489da3279658263fbaf60d3385320eaea33a",
     "43008ec0424ee7b08f0869dde8a4489da3279658263fbaf60d3385320eaea33a",
     "10dad348e401ae6b2d7cde90fc1fceb7fb55a25d4c3f337440e8fccf0e6ccdb7",
     "10dad348e401ae6b2d7cde90fc1fceb7fb55a25d4c3f337440e8fccf0e6ccdb7",
@@ -333,7 +333,8 @@
     "b7529f1040deeecffa7e0445f49167cb6872bbdd42e746d12173b40bfb0740c1",
     "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
     "cc04f98a6f9e898e18febf78d3a5a4845307451e99f26eb2fb434a7ff78a9457",
-    "75ff33634876786128e426d5098cc388df99a2ec202160efc634b6a4703c3de6"
+    "75ff33634876786128e426d5098cc388df99a2ec202160efc634b6a4703c3de6",
+    "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5"
   ],
   "last_published_id": "post_20261202_141707",
   "last_published_at": "2026-12-02T16:38:43.135137+00:00",
