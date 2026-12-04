@@ -2,7 +2,9 @@
   "used_bands": [
     "Los Rabanes",
     "Octavia",
-    "Los Mojarras"
+    "Los Mojarras",
+    "Flou",
+    "Cascomar"
   ],
   "used_poll_indices": [
     1,
@@ -17,9 +19,9 @@
     5
   ],
   "original_type_index": 4,
-  "last_updated": "2026-12-04T01:37:07.599056+00:00",
+  "last_updated": "2026-12-04T10:34:24.691509+00:00",
   "post_type_index": 10,
-  "total_posts": 653,
+  "total_posts": 654,
   "used_event_indices": [
     12,
     11,
@@ -29,10 +31,9 @@
     28,
     30
   ],
-  "last_post_type": "original",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "los prisioneros|original",
     "aterciopelados|cover",
     "la máquina camaleón|youtube",
     "los rodríguez|poll",
@@ -131,10 +132,10 @@
     "los mojarras|poll",
     "hombres g|youtube",
     "octavia|original",
-    "los mojarras|poll"
+    "los mojarras|poll",
+    "cascomar|youtube"
   ],
   "used_text_hashes": [
-    "4797dc09f1de281d9908bc114e0ee083dda05668f5a051843c845b46e5c7f1ae",
     "4797dc09f1de281d9908bc114e0ee083dda05668f5a051843c845b46e5c7f1ae",
     "e1d51b0fe5211563b454cb3ea08d6faa6ce27c6489f4348740009a25d421e6b9",
     "1fe9ca9131bf59380e838220fa27893d036612893e13619d2bba3f7603faa61b",
@@ -333,7 +334,8 @@
     "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258",
     "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5",
     "08ef49e388ba314ab1bbea22c749579a31828dcdee9c82f0fc4d9e8d280b4c68",
-    "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258"
+    "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258",
+    "d2cf13ec96bb5eed112167a0c7fda3ab82425ca597d7f059292ff3fef92fcc4d"
   ],
   "last_published_id": "post_20261203_205534",
   "last_published_at": "2026-12-04T01:36:37.973695+00:00",
