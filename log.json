@@ -2311,5 +2311,23 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261026_185721 — not republished",
     "executed_at": "2026-12-04T10:34:49.893062+00:00"
+  },
+  {
+    "post_id": "reel_20261204",
+    "post_type": "reel",
+    "topic": "Octavia",
+    "reel_path": "reels/reel_20261204.mp4",
+    "fb_reel_id": "1793319415067257",
+    "ig_reel_id": "17913814692669689",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-04T17:33:27.993764+00:00"
   }
 ]
