@@ -1,27 +1,5 @@
 [
   {
-    "id": "post_20260916_233550",
-    "status": "published",
-    "created_at": "2026-09-16T23:35:50.449518+00:00",
-    "post_type": "cover",
-    "topic": "Café Tacvba",
-    "text": "¿Qué pasa cuando el sonido enérgico de Los Fabulosos Cadillacs se cruza con la experimentación electrónica de Café Tacvba? \"Matador\", una canción que Los Cadillacs lanzaron a principios de los 90 y que se convirtió en himno de los bares de Buenos Aires, ha sido reinterpretada en diversas ocasiones por la banda mexicana. En algunos conciertos, Café Tacvba le ha añadido capas de sintetizadores, percusión latina y un groove que recuerda a la cumbia, creando una versión que muchos fans aprecian por su frescura. Esa adaptación ha sido presentada en festivales y eventos en vivo, recibiendo una ovación entusiasta del público que disfruta tanto del original como de la nueva mirada. Desde entonces, la versión ha aparecido en playlists de Spotify y sigue citándose como un ejemplo de cómo el rock en español puede renovarse sin perder su esencia. ¿Te inclinas más por la fuerza del original de Los Cadillacs o por la atmósfera electrónica que aporta Café Tacvba?\n\nhttps://www.youtube.com/watch?v=PlA9o1rw-rY\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #CafeTacvba #LosFabulososCadillacs\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "image_query": "Café Tacvba Matador live",
-    "extra_topics": [
-      "Los Fabulosos Cadillacs"
-    ],
-    "post_year": "1994",
-    "curation_year": "2024",
-    "video_url": "https://www.youtube.com/watch?v=PlA9o1rw-rY",
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1502694675238407",
-    "ig_post_id": null,
-    "published_at": "2026-09-16T23:36:19.580704+00:00",
-    "error": null,
-    "threads_post_id": null,
-    "youtube_post_url": null
-  },
-  {
     "id": "post_20260919_051514",
     "status": "published",
     "created_at": "2026-09-19T05:15:14.313427+00:00",
@@ -4310,7 +4288,7 @@
   },
   {
     "id": "post_20261204_103408",
-    "status": "pending",
+    "status": "published",
     "created_at": "2026-12-04T10:34:08.085169+00:00",
     "post_type": "youtube",
     "topic": "Cascomar",
@@ -4321,6 +4299,30 @@
     "post_year": "1977",
     "curation_year": "2024",
     "video_url": "https://www.youtube.com/watch?v=aXzkUPJvzf0",
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1585485806959293",
+    "ig_post_id": "18065654891796167",
+    "threads_post_id": "18086148149371449",
+    "youtube_post_url": null,
+    "published_at": "2026-12-04T21:18:24.814504+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261204_211742",
+    "status": "pending",
+    "created_at": "2026-12-04T21:17:42.731800+00:00",
+    "post_type": "poll",
+    "topic": "Octavia",
+    "text": "El rock en español suele expresar los sentimientos de forma intensa, y la guitarra eléctrica potencia esa emoción. Elige cuál te impacta más:\n👍 Ella usó mi cabeza – Soda Stereo\n❤️ De música ligera – Soda Stereo\n😮 Te necesito – Maná\n\n¿Con cuál te identificas más?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #SodaStereo #Mana\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "576e14fdc25db724161edc776a265467a7a2d0cdb436b56a89655879a0ac01b4",
+    "image_query": "Octavia rock band concert",
+    "extra_topics": [
+      "Soda Stereo",
+      "Maná"
+    ],
+    "post_year": "1990",
+    "curation_year": "2024",
+    "video_url": null,
     "concert_url": null,
     "fb_post_id": null,
     "ig_post_id": null,

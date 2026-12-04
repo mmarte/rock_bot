@@ -1,29 +1,5 @@
 [
   {
-    "post_id": "post_20261013_071306",
-    "fb_post_id": "1043162839046116_1528704342637440",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "cover",
-    "topic": "Maná",
-    "image_url": "https://img.youtube.com/vi/WPrablD0bYQ/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-13T07:13:37.330609+00:00"
-  },
-  {
-    "post_id": "post_20261015_233555",
-    "fb_post_id": "1043162839046116_1531473295693878",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Malpaís",
-    "image_url": "https://img.youtube.com/vi/bCmdUvZL7YY/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-15T23:36:25.890080+00:00"
-  },
-  {
     "post_id": "post_20261016_231941",
     "fb_post_id": "1043162839046116_1532440432263831",
     "ig_post_id": null,
@@ -2329,5 +2305,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-04T17:33:27.993764+00:00"
+  },
+  {
+    "post_id": "post_20261204_103408",
+    "fb_post_id": "1043162839046116_1585485806959293",
+    "ig_post_id": "18065654891796167",
+    "threads_post_id": "18086148149371449",
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Cascomar",
+    "image_url": "https://img.youtube.com/vi/aXzkUPJvzf0/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-04T21:18:24.814504+00:00"
   }
 ]
