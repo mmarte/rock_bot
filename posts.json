@@ -1,27 +1,5 @@
 [
   {
-    "id": "post_20260916_172420",
-    "status": "published",
-    "created_at": "2026-09-16T17:24:20.916935+00:00",
-    "post_type": "cover",
-    "topic": "Enrique Bunbury",
-    "text": "En una presentación en Madrid en 2005, Bunbury subió al escenario del Café La Palma con una sola guitarra y una voz que todavía llevaba la huella de su paso por Héroes del Silencio. Su versión de \"Entre Dos Tierras\" no intentó reproducir la potencia del original, sino que la convirtió en un susurro íntimo, dejando que cada acorde resonara como una confesión. El timbre, más áspero y melancólico, y el arreglo minimalista le dieron a la canción una dimensión casi confesional, como si cada palabra fuera un secreto compartido con la audiencia. El público, acostumbrado al estruendo del tema original, quedó cautivado por esa vulnerabilidad que sólo un solista puede ofrecer. ¿Te quedas con la energía explosiva del tema original o con la magia desnuda del cover de Bunbury?\n\nhttps://www.youtube.com/watch?v=Q9bWs0h2xZM\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #EnriqueBunbury #HeroesdelSilencio\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "image_query": "Enrique Bunbury Entre Dos Tierras live",
-    "extra_topics": [
-      "Héroes del Silencio"
-    ],
-    "post_year": "2005",
-    "curation_year": "2024",
-    "video_url": "https://www.youtube.com/watch?v=Q9bWs0h2xZM",
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1502474335260441",
-    "ig_post_id": null,
-    "published_at": "2026-09-16T17:24:48.646340+00:00",
-    "error": null,
-    "threads_post_id": null,
-    "youtube_post_url": null
-  },
-  {
     "id": "post_20260916_195053",
     "status": "published",
     "created_at": "2026-09-16T19:50:53.241323+00:00",
@@ -4306,7 +4284,7 @@
   },
   {
     "id": "post_20261203_205534",
-    "status": "pending",
+    "status": "published",
     "created_at": "2026-12-03T20:55:34.361021+00:00",
     "post_type": "poll",
     "topic": "Los Mojarras",
@@ -4318,6 +4296,27 @@
       "Héroes del Silencio",
       "Gustavo Cerati"
     ],
+    "post_year": "",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1584521880389019",
+    "ig_post_id": "17915415717576083",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-04T01:36:37.973695+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261204_013539",
+    "status": "pending",
+    "created_at": "2026-12-04T01:35:39.409842+00:00",
+    "post_type": "original",
+    "topic": "Octavia",
+    "text": "No dispongo de información verificable sobre álbumes o canciones de una banda llamada Octavia; los datos disponibles se refieren a la emperatriz romana Octavia. Al no contar con datos reales de discografía, no es posible elaborar un ranking fiable. ¿Qué opinas al respecto?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Octavia\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "08ef49e388ba314ab1bbea22c749579a31828dcdee9c82f0fc4d9e8d280b4c68",
+    "image_query": "Octavia rock band concert",
+    "extra_topics": [],
     "post_year": "",
     "curation_year": "2024",
     "video_url": null,

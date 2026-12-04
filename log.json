@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261009_065507",
-    "fb_post_id": "1043162839046116_1524600163047858",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "cover",
-    "topic": "Café Tacvba",
-    "image_url": "https://img.youtube.com/vi/pGYLAb6pasQ/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-09T06:55:36.319407+00:00"
-  },
-  {
     "post_id": "post_20261010_173313",
     "fb_post_id": "1043162839046116_1526003152907559",
     "ig_post_id": null,
@@ -2317,5 +2305,17 @@
     "image_url": "https://img.youtube.com/vi/NQNF2qcbY4k/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-03T20:56:12.005962+00:00"
+  },
+  {
+    "post_id": "post_20261203_205534",
+    "fb_post_id": "1043162839046116_1584521880389019",
+    "ig_post_id": "17915415717576083",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Los Mojarras",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gustavo_Cerati%2C_Madrid%2C_2006.10.10_retouched.jpg",
+    "status": "published",
+    "executed_at": "2026-12-04T01:36:37.973695+00:00"
   }
 ]

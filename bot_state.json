@@ -1,9 +1,7 @@
 {
   "used_bands": [
+    "Los Rabanes",
     "Octavia",
-    "Evolución",
-    "Maná",
-    "Hombres G",
     "Los Mojarras"
   ],
   "used_poll_indices": [
@@ -18,10 +16,10 @@
     4,
     5
   ],
-  "original_type_index": 2,
-  "last_updated": "2026-12-03T20:56:32.022929+00:00",
+  "original_type_index": 4,
+  "last_updated": "2026-12-04T01:37:07.599056+00:00",
   "post_type_index": 10,
-  "total_posts": 652,
+  "total_posts": 653,
   "used_event_indices": [
     12,
     11,
@@ -31,11 +29,9 @@
     28,
     30
   ],
-  "last_post_type": "poll",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "los prisioneros|original",
-    "los mojarras|original",
     "los prisioneros|original",
     "aterciopelados|cover",
     "la máquina camaleón|youtube",
@@ -133,11 +129,11 @@
     "maná|cover",
     "hombres g|youtube",
     "los mojarras|poll",
-    "hombres g|youtube"
+    "hombres g|youtube",
+    "octavia|original",
+    "los mojarras|poll"
   ],
   "used_text_hashes": [
-    "10dad348e401ae6b2d7cde90fc1fceb7fb55a25d4c3f337440e8fccf0e6ccdb7",
-    "44a55c476ddf802a3cf3388b2885ef62593638a2c104d7c75145c4e60f63120b",
     "4797dc09f1de281d9908bc114e0ee083dda05668f5a051843c845b46e5c7f1ae",
     "4797dc09f1de281d9908bc114e0ee083dda05668f5a051843c845b46e5c7f1ae",
     "e1d51b0fe5211563b454cb3ea08d6faa6ce27c6489f4348740009a25d421e6b9",
@@ -335,9 +331,11 @@
     "75ff33634876786128e426d5098cc388df99a2ec202160efc634b6a4703c3de6",
     "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5",
     "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258",
-    "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5"
+    "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5",
+    "08ef49e388ba314ab1bbea22c749579a31828dcdee9c82f0fc4d9e8d280b4c68",
+    "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258"
   ],
-  "last_published_id": "post_20261203_183642",
-  "last_published_at": "2026-12-03T20:56:12.005962+00:00",
-  "last_published_topic": "Hombres G"
+  "last_published_id": "post_20261203_205534",
+  "last_published_at": "2026-12-04T01:36:37.973695+00:00",
+  "last_published_topic": "Los Mojarras"
 }
