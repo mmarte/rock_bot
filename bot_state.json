@@ -6,10 +6,13 @@
     "Cascomar",
     "Aterciopelados",
     "Los Chicos",
-    "La Cuneta Son Machín"
+    "La Cuneta Son Machín",
+    "Savage",
+    "Cinema",
+    "Zoé",
+    "Enrique Bunbury"
   ],
   "used_poll_indices": [
-    12,
     9,
     0,
     14,
@@ -18,12 +21,13 @@
     8,
     4,
     5,
-    15
+    15,
+    3
   ],
   "original_type_index": 7,
-  "last_updated": "2026-12-04T23:40:28.869544+00:00",
+  "last_updated": "2026-12-05T02:49:23.355040+00:00",
   "post_type_index": 10,
-  "total_posts": 656,
+  "total_posts": 657,
   "used_event_indices": [
     12,
     11,
@@ -33,10 +37,9 @@
     28,
     30
   ],
-  "last_post_type": "original",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "la máquina camaleón|youtube",
     "anima mundi|poll",
     "soda stereo|original",
     "anima mundi|poll",
@@ -135,10 +138,10 @@
     "cascomar|youtube",
     "octavia|poll",
     "cascomar|youtube",
-    "la cuneta son machín|original"
+    "la cuneta son machín|original",
+    "enrique bunbury|cover"
   ],
   "used_text_hashes": [
-    "c46f4475f5ffb71eafb8089e59a03db45b6c9f59ac4413df5249d978a5646a5f",
     "c46f4475f5ffb71eafb8089e59a03db45b6c9f59ac4413df5249d978a5646a5f",
     "7cdb90448ee70da4dd41521c9dfe5288332265b56a521598db5a160051ad9f05",
     "7cdb90448ee70da4dd41521c9dfe5288332265b56a521598db5a160051ad9f05",
@@ -337,7 +340,8 @@
     "d2cf13ec96bb5eed112167a0c7fda3ab82425ca597d7f059292ff3fef92fcc4d",
     "576e14fdc25db724161edc776a265467a7a2d0cdb436b56a89655879a0ac01b4",
     "d2cf13ec96bb5eed112167a0c7fda3ab82425ca597d7f059292ff3fef92fcc4d",
-    "5d090f450b09654e13c6aea15c666ed022920efebc70e48a241418aacce8dc6b"
+    "5d090f450b09654e13c6aea15c666ed022920efebc70e48a241418aacce8dc6b",
+    "1b2001fa842fc4a40a459f7c4f81603c3600315c96bd5061487db5b7436f0e41"
   ],
   "last_published_id": "post_20261204_103408",
   "last_published_at": "2026-12-04T21:18:24.814504+00:00",

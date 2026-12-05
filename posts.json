@@ -1,27 +1,5 @@
 [
   {
-    "id": "post_20260919_161051",
-    "status": "published",
-    "created_at": "2026-09-19T16:10:51.119491+00:00",
-    "post_type": "cover",
-    "topic": "Enrique Bunbury",
-    "text": "Cuando Enrique Bunbury volvió a interpretar “Entre Dos Tierras” en solitario, la canción tomó una dirección distinta. El tema, escrito en 1990 para el álbum “Senderos de Traición” y convertido en uno de los clásicos de Héroes del Silencio, siempre estuvo marcado por las guitarras potentes y la voz rasposa de Bunbury. En una versión más íntima, grabada en una presentación en vivo que luego formó parte del disco “Bunbury en Directo” (2005), el acompañamiento se redujo a piano y una guitarra discreta, dejando que la voz y la letra brillaran con mayor claridad. Este arreglo más minimalista permite percibir cada metáfora como un susurro nocturno, añadiendo una sensación de vulnerabilidad que difiere de la energía del original. ¿Prefieres la fuerza del tema tal como nació o la delicadeza de esta reinterpretación?\n\nhttps://www.youtube.com/watch?v=XWAto1Qgxko\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #EnriqueBunbury #HeroesdelSilencio\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "image_query": "Enrique Bunbury Entre Dos Tierras live",
-    "extra_topics": [
-      "Héroes del Silencio"
-    ],
-    "post_year": "1990",
-    "curation_year": "2024",
-    "video_url": "https://www.youtube.com/watch?v=XWAto1Qgxko",
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1505190481655493",
-    "ig_post_id": null,
-    "published_at": "2026-09-19T16:11:08.773090+00:00",
-    "error": null,
-    "threads_post_id": null,
-    "youtube_post_url": null
-  },
-  {
     "id": "post_20260920_191527",
     "status": "published",
     "created_at": "2026-09-20T19:15:27.082368+00:00",
@@ -4313,7 +4291,7 @@
   },
   {
     "id": "post_20261204_233933",
-    "status": "pending",
+    "status": "skipped_duplicate",
     "created_at": "2026-12-04T23:39:33.080084+00:00",
     "post_type": "original",
     "topic": "La Cuneta Son Machín",
@@ -4324,6 +4302,29 @@
     "post_year": "",
     "curation_year": "2024",
     "video_url": null,
+    "concert_url": null,
+    "fb_post_id": null,
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": null,
+    "error": "Duplicate of post_20260922_053404 — not republished"
+  },
+  {
+    "id": "post_20261205_024859",
+    "status": "pending",
+    "created_at": "2026-12-05T02:48:59.988635+00:00",
+    "post_type": "cover",
+    "topic": "Enrique Bunbury",
+    "text": "En lugar de la energía cruda de la banda, el cantante reduce la producción y se queda solo con su guitarra, revelando una interpretación más personal y reflexiva. La versión de Bunbury no borra la esencia de la canción, sino que la transforma en una confesión más profunda. ¿Qué versión te emociona más, la original de los Héroes del Silencio o la interpretación más tranquila de Bunbury?\n\nhttps://www.youtube.com/watch?v=A5JmfQ5EPn8\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #HeroesdelSilencio\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "1b2001fa842fc4a40a459f7c4f81603c3600315c96bd5061487db5b7436f0e41",
+    "image_query": "Enrique Bunbury Entre Dos Tierras live",
+    "extra_topics": [
+      "Héroes del Silencio"
+    ],
+    "post_year": "1990",
+    "curation_year": "2024",
+    "video_url": "https://www.youtube.com/watch?v=A5JmfQ5EPn8",
     "concert_url": null,
     "fb_post_id": null,
     "ig_post_id": null,
