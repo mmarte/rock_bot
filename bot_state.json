@@ -11,10 +11,11 @@
     "Cinema",
     "Zoé",
     "Enrique Bunbury",
-    "Malpaís"
+    "Malpaís",
+    "Caifanes",
+    "Panteon Rococo"
   ],
   "used_poll_indices": [
-    9,
     0,
     14,
     19,
@@ -23,12 +24,13 @@
     4,
     5,
     15,
-    3
+    3,
+    2
   ],
-  "original_type_index": 8,
-  "last_updated": "2026-12-05T08:37:10.535287+00:00",
+  "original_type_index": 9,
+  "last_updated": "2026-12-05T21:04:44.373667+00:00",
   "post_type_index": 10,
-  "total_posts": 658,
+  "total_posts": 659,
   "used_event_indices": [
     12,
     11,
@@ -38,11 +40,9 @@
     28,
     30
   ],
-  "last_post_type": "hoy_en_historia",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "soda stereo|original",
-    "anima mundi|poll",
     "juanes|poll",
     "soda stereo|original",
     "zapato 3|youtube",
@@ -140,11 +140,11 @@
     "cascomar|youtube",
     "la cuneta son machín|original",
     "enrique bunbury|cover",
+    "malpaís|original",
+    "panteon rococo|poll",
     "malpaís|original"
   ],
   "used_text_hashes": [
-    "7cdb90448ee70da4dd41521c9dfe5288332265b56a521598db5a160051ad9f05",
-    "7cdb90448ee70da4dd41521c9dfe5288332265b56a521598db5a160051ad9f05",
     "ac1192fdd9ddb586bdf3e294631af580f365d058eb223d827d84e21143ec6d80",
     "ac1192fdd9ddb586bdf3e294631af580f365d058eb223d827d84e21143ec6d80",
     "1a8e416fe563d9ccac3c707bc320ae4ad909e8f19f6084059efd53937ebdd7ae",
@@ -342,9 +342,11 @@
     "d2cf13ec96bb5eed112167a0c7fda3ab82425ca597d7f059292ff3fef92fcc4d",
     "5d090f450b09654e13c6aea15c666ed022920efebc70e48a241418aacce8dc6b",
     "1b2001fa842fc4a40a459f7c4f81603c3600315c96bd5061487db5b7436f0e41",
+    "08dcad07ac3e3d72118b57ab1b703f7e33998a173c74d478752a4099ac762dfb",
+    "850b3ffa6820afa41d58a9c60b291bf98baefa4d74d603d72d3540141988c3a5",
     "08dcad07ac3e3d72118b57ab1b703f7e33998a173c74d478752a4099ac762dfb"
   ],
-  "last_published_id": "post_20261204_103408",
-  "last_published_at": "2026-12-04T21:18:24.814504+00:00",
-  "last_published_topic": "Cascomar"
+  "last_published_id": "post_20261205_083702",
+  "last_published_at": "2026-12-05T21:03:41.893374+00:00",
+  "last_published_topic": "Malpaís"
 }
