@@ -1,18 +1,8 @@
 {
   "used_bands": [
-    "Los Rabanes",
-    "La Máquina Camaleón",
     "Octavia",
-    "Cascomar",
-    "Aterciopelados",
-    "Los Chicos",
-    "La Cuneta Son Machín",
-    "Savage",
-    "Cinema",
-    "Zoé",
-    "Enrique Bunbury",
-    "Malpaís",
-    "Caifanes",
+    "Zapato 3",
+    "Ádammo",
     "Panteon Rococo"
   ],
   "used_poll_indices": [
@@ -27,10 +17,10 @@
     3,
     2
   ],
-  "original_type_index": 9,
-  "last_updated": "2026-12-05T21:04:44.373667+00:00",
+  "original_type_index": 2,
+  "last_updated": "2026-12-05T22:57:19.674127+00:00",
   "post_type_index": 10,
-  "total_posts": 659,
+  "total_posts": 660,
   "used_event_indices": [
     12,
     11,
@@ -40,11 +30,9 @@
     28,
     30
   ],
-  "last_post_type": "poll",
+  "last_post_type": "concert",
   "curation_year": 2024,
   "used_topics": [
-    "juanes|poll",
-    "soda stereo|original",
     "zapato 3|youtube",
     "juanes|poll",
     "soda stereo|cover",
@@ -142,11 +130,11 @@
     "enrique bunbury|cover",
     "malpaís|original",
     "panteon rococo|poll",
-    "malpaís|original"
+    "malpaís|original",
+    "ádammo|original",
+    "panteon rococo|poll"
   ],
   "used_text_hashes": [
-    "ac1192fdd9ddb586bdf3e294631af580f365d058eb223d827d84e21143ec6d80",
-    "ac1192fdd9ddb586bdf3e294631af580f365d058eb223d827d84e21143ec6d80",
     "1a8e416fe563d9ccac3c707bc320ae4ad909e8f19f6084059efd53937ebdd7ae",
     "1a8e416fe563d9ccac3c707bc320ae4ad909e8f19f6084059efd53937ebdd7ae",
     "f8d344bc23f7f4fb385bc46c132afdbad4329ac3b381d7ef538000e41380368c",
@@ -344,9 +332,11 @@
     "1b2001fa842fc4a40a459f7c4f81603c3600315c96bd5061487db5b7436f0e41",
     "08dcad07ac3e3d72118b57ab1b703f7e33998a173c74d478752a4099ac762dfb",
     "850b3ffa6820afa41d58a9c60b291bf98baefa4d74d603d72d3540141988c3a5",
-    "08dcad07ac3e3d72118b57ab1b703f7e33998a173c74d478752a4099ac762dfb"
+    "08dcad07ac3e3d72118b57ab1b703f7e33998a173c74d478752a4099ac762dfb",
+    "a10d50ef20deb352a178366b4a488de52e992d07bcfeb3ab182fe9e8d95db600",
+    "850b3ffa6820afa41d58a9c60b291bf98baefa4d74d603d72d3540141988c3a5"
   ],
-  "last_published_id": "post_20261205_083702",
-  "last_published_at": "2026-12-05T21:03:41.893374+00:00",
-  "last_published_topic": "Malpaís"
+  "last_published_id": "post_20261205_210304",
+  "last_published_at": "2026-12-05T22:56:36.763965+00:00",
+  "last_published_topic": "Panteon Rococo"
 }
