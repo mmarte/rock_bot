@@ -2299,5 +2299,23 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260929_005255 — not republished",
     "executed_at": "2026-12-05T08:37:35.898275+00:00"
+  },
+  {
+    "post_id": "reel_20261205",
+    "post_type": "reel",
+    "topic": "Caifanes",
+    "reel_path": "reels/reel_20261205.mp4",
+    "fb_reel_id": "2363249031173636",
+    "ig_reel_id": "18133121611851132",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-05T17:37:22.751065+00:00"
   }
 ]
