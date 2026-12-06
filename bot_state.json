@@ -3,10 +3,13 @@
     "Octavia",
     "Zapato 3",
     "Ádammo",
-    "Panteon Rococo"
+    "Panteon Rococo",
+    "Los Tres",
+    "Los Chicos",
+    "Grupo Armado",
+    "Café Tacvba"
   ],
   "used_poll_indices": [
-    0,
     14,
     19,
     17,
@@ -15,12 +18,13 @@
     5,
     15,
     3,
-    2
+    2,
+    12
   ],
-  "original_type_index": 2,
-  "last_updated": "2026-12-05T22:57:19.674127+00:00",
+  "original_type_index": 3,
+  "last_updated": "2026-12-06T02:10:39.867542+00:00",
   "post_type_index": 10,
-  "total_posts": 660,
+  "total_posts": 661,
   "used_event_indices": [
     12,
     11,
@@ -30,11 +34,9 @@
     28,
     30
   ],
-  "last_post_type": "concert",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "zapato 3|youtube",
-    "juanes|poll",
     "soda stereo|cover",
     "zapato 3|youtube",
     "fito páez|original",
@@ -132,11 +134,11 @@
     "panteon rococo|poll",
     "malpaís|original",
     "ádammo|original",
-    "panteon rococo|poll"
+    "panteon rococo|poll",
+    "café tacvba|cover",
+    "ádammo|original"
   ],
   "used_text_hashes": [
-    "1a8e416fe563d9ccac3c707bc320ae4ad909e8f19f6084059efd53937ebdd7ae",
-    "1a8e416fe563d9ccac3c707bc320ae4ad909e8f19f6084059efd53937ebdd7ae",
     "f8d344bc23f7f4fb385bc46c132afdbad4329ac3b381d7ef538000e41380368c",
     "f8d344bc23f7f4fb385bc46c132afdbad4329ac3b381d7ef538000e41380368c",
     "96beaea6d5168b474f582d230324e3a8c68050250a828516493d734742055b00",
@@ -334,9 +336,11 @@
     "850b3ffa6820afa41d58a9c60b291bf98baefa4d74d603d72d3540141988c3a5",
     "08dcad07ac3e3d72118b57ab1b703f7e33998a173c74d478752a4099ac762dfb",
     "a10d50ef20deb352a178366b4a488de52e992d07bcfeb3ab182fe9e8d95db600",
-    "850b3ffa6820afa41d58a9c60b291bf98baefa4d74d603d72d3540141988c3a5"
+    "850b3ffa6820afa41d58a9c60b291bf98baefa4d74d603d72d3540141988c3a5",
+    "ee3e92fae551ae74da6172b74cbec5cefcf3a9804bd9c268f8ed4d6653257b2f",
+    "a10d50ef20deb352a178366b4a488de52e992d07bcfeb3ab182fe9e8d95db600"
   ],
-  "last_published_id": "post_20261205_210304",
-  "last_published_at": "2026-12-05T22:56:36.763965+00:00",
-  "last_published_topic": "Panteon Rococo"
+  "last_published_id": "post_20261205_225550",
+  "last_published_at": "2026-12-06T02:09:43.683460+00:00",
+  "last_published_topic": "Ádammo"
 }

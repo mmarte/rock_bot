@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261024_051202",
-    "fb_post_id": "1043162839046116_1539624278212113",
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Habana Abierta",
-    "image_url": "https://images.pexels.com/photos/12894935/pexels-photo-12894935.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-10-24T05:12:33.882816+00:00"
-  },
-  {
     "post_id": "post_20261024_205346",
     "fb_post_id": "1043162839046116_1540301024811105",
     "ig_post_id": null,
@@ -2305,5 +2293,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cafe_Tacuba_1.jpg",
     "status": "published",
     "executed_at": "2026-12-05T22:56:36.763965+00:00"
+  },
+  {
+    "post_id": "post_20261205_225550",
+    "fb_post_id": "1043162839046116_1586873250153882",
+    "ig_post_id": "18118083200112508",
+    "threads_post_id": "18014178938776218",
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Ádammo",
+    "image_url": "https://images.pexels.com/photos/16118368/pexels-photo-16118368.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-06T02:09:43.683460+00:00"
   }
 ]
