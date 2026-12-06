@@ -10,10 +10,11 @@
     "Café Tacvba",
     "La Cuneta Son Machín",
     "Cinema",
-    "Aterciopelados"
+    "Aterciopelados",
+    "Fiel a la Vega",
+    "Dedicados"
   ],
   "used_poll_indices": [
-    14,
     19,
     17,
     8,
@@ -22,12 +23,13 @@
     15,
     3,
     2,
-    12
+    12,
+    0
   ],
   "original_type_index": 4,
-  "last_updated": "2026-12-06T08:22:05.861032+00:00",
+  "last_updated": "2026-12-06T21:03:15.837891+00:00",
   "post_type_index": 10,
-  "total_posts": 662,
+  "total_posts": 663,
   "used_event_indices": [
     12,
     11,
@@ -37,11 +39,9 @@
     28,
     30
   ],
-  "last_post_type": "cover",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "zapato 3|youtube",
-    "fito páez|original",
     "caramelos de cianuro|youtube",
     "fito páez|original",
     "enrique bunbury|cover",
@@ -139,11 +139,11 @@
     "panteon rococo|poll",
     "café tacvba|cover",
     "ádammo|original",
+    "aterciopelados|cover",
+    "dedicados|poll",
     "aterciopelados|cover"
   ],
   "used_text_hashes": [
-    "f8d344bc23f7f4fb385bc46c132afdbad4329ac3b381d7ef538000e41380368c",
-    "96beaea6d5168b474f582d230324e3a8c68050250a828516493d734742055b00",
     "96beaea6d5168b474f582d230324e3a8c68050250a828516493d734742055b00",
     "118407522e886d10dfd16a38a41ba68ac520b1f2dd695d5b306916edc62f6ed0",
     "118407522e886d10dfd16a38a41ba68ac520b1f2dd695d5b306916edc62f6ed0",
@@ -341,9 +341,11 @@
     "850b3ffa6820afa41d58a9c60b291bf98baefa4d74d603d72d3540141988c3a5",
     "ee3e92fae551ae74da6172b74cbec5cefcf3a9804bd9c268f8ed4d6653257b2f",
     "a10d50ef20deb352a178366b4a488de52e992d07bcfeb3ab182fe9e8d95db600",
+    "785d6406f3d632a1badf864020265519815fea226b42b141183bfc38ae863ce1",
+    "efbe3038692a7584b91ad4ede1483089a333ce438e4efc775ce03f9212c85ea4",
     "785d6406f3d632a1badf864020265519815fea226b42b141183bfc38ae863ce1"
   ],
-  "last_published_id": "post_20261205_225550",
-  "last_published_at": "2026-12-06T02:09:43.683460+00:00",
-  "last_published_topic": "Ádammo"
+  "last_published_id": "post_20261206_082145",
+  "last_published_at": "2026-12-06T21:02:43.942975+00:00",
+  "last_published_topic": "Aterciopelados"
 }

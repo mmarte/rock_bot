@@ -1,29 +1,5 @@
 [
   {
-    "post_id": "post_20261024_210104",
-    "fb_post_id": "1043162839046116_1540305071477367",
-    "ig_post_id": "18633355321043702",
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Zoé",
-    "image_url": "https://images.pexels.com/photos/16118359/pexels-photo-16118359.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-10-24T21:01:37.077163+00:00"
-  },
-  {
-    "post_id": "post_20261024_212437",
-    "fb_post_id": "1043162839046116_1540318304809377",
-    "ig_post_id": "18116793709821732",
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Octavia",
-    "image_url": "https://img.youtube.com/vi/IRiz6DIxthw/hqdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-24T21:25:12.035900+00:00"
-  },
-  {
     "post_id": "post_20261024_225859",
     "fb_post_id": "1043162839046116_1540371301470744",
     "ig_post_id": "18170212567475485",
@@ -2317,5 +2293,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-06T17:33:39.580626+00:00"
+  },
+  {
+    "post_id": "post_20261206_082145",
+    "fb_post_id": "1043162839046116_1587959443378596",
+    "ig_post_id": "18129096922880218",
+    "threads_post_id": "17931153312430551",
+    "youtube_post_url": null,
+    "post_type": "cover",
+    "topic": "Aterciopelados",
+    "image_url": "https://img.youtube.com/vi/Niv8YWnI41k/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-06T21:02:43.942975+00:00"
   }
 ]
