@@ -34,14 +34,18 @@ def load_json(path):
 def build_report() -> str:
     log   = load_json("log.json")
     queue = load_json("posts.json")
+    if not isinstance(log, list):
+        log = []
+    if not isinstance(queue, list):
+        queue = []
 
     # Limit to last 7 days
     cutoff = (datetime.utcnow() - timedelta(days=7)).isoformat()
-    recent = [e for e in log if e.get("executed_at", "") >= cutoff]
+    recent = [e for e in log if isinstance(e, dict) and e.get("executed_at", "") >= cutoff]
 
-    published = [e for e in recent if e["status"] == "published"]
-    failed    = [e for e in recent if e["status"] == "failed"]
-    pending   = [p for p in queue if p["status"] == "pending"]
+    published = [e for e in recent if e.get("status") == "published"]
+    failed    = [e for e in recent if e.get("status") == "failed"]
+    pending   = [p for p in queue if isinstance(p, dict) and p.get("status") == "pending"]
 
     lines = [
         "=" * 48,
@@ -58,28 +62,39 @@ def build_report() -> str:
     if published:
         lines.append("Published posts:")
         for e in published:
+            # Entries carry post_type (not type) and may lack fb_post_id.
+            ptype = e.get("post_type") or e.get("type") or "?"
+            fbid = e.get("fb_post_id") or e.get("fb_reel_id") or "?"
             lines.append(
-                f"  [{e.get('type','?'):16s}] "
-                f"FB ID: {e.get('fb_post_id','?'):<20s} "
-                f"at {e.get('executed_at','?')[:16]}"
+                f"  [{ptype:16s}] "
+                f"FB ID: {str(fbid):<20s} "
+                f"at {(e.get('executed_at') or '?')[:16]}"
             )
         lines.append("")
 
     if failed:
         lines.append("Failed posts (check tokens / API limits):")
         for e in failed:
+            ptype = e.get("post_type") or e.get("type") or "?"
             lines.append(
-                f"  [{e.get('type','?'):16s}] "
-                f"Error: {e.get('error','unknown')[:60]}"
+                f"  [{ptype:16s}] "
+                f"Error: {str(e.get('error') or 'unknown')[:60]}"
             )
         lines.append("")
 
     if pending:
         lines.append("Upcoming scheduled posts:")
-        for p in sorted(pending, key=lambda x: x["scheduled_at"])[:7]:
+        # 2026-12-06 fix: posts carry post_type (not type) and no
+        # scheduled_at (they have created_at). The old bracket access
+        # raised KeyError whenever the queue was non-empty — that is why
+        # the report failed 3 straight weeks while earlier runs (empty
+        # queue at report time) succeeded.
+        for p in sorted(pending, key=lambda x: x.get("scheduled_at") or x.get("created_at") or "")[:7]:
+            ptype = p.get("post_type") or p.get("type") or "?"
+            when = (p.get("scheduled_at") or p.get("created_at") or "?")[:16]
             lines.append(
-                f"  [{p['type']:16s}] "
-                f"scheduled {p['scheduled_at'][:16]} UTC"
+                f"  [{ptype:16s}] "
+                f"scheduled {when} UTC"
             )
         lines.append("")
 

@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import json
 import os
+import sys
 import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -666,7 +667,10 @@ def main() -> None:
     reel_path = _latest_reel_path()
     if not reel_path:
         print("No reel mp4 found in reels/. Run make_reel.py first.")
-        return
+        # 2026-11-12: this used to `return` (exit 0), so the Nov 12 run
+        # reported SUCCESS with a 0-second publish step and nothing
+        # published. Fail loud so a run with no reel goes red.
+        sys.exit(1)
 
     # Find matching script file
     stamp = reel_path.stem.replace("reel_", "")
@@ -678,11 +682,11 @@ def main() -> None:
     # the mp4 was actually built in the same run as the script.
     if not script_path.exists():
         print(f"Refusing to publish stale reel {reel_path}: no matching script file {script_path}.")
-        return
+        sys.exit(1)
     try:
         if reel_path.stat().st_mtime < script_path.stat().st_mtime - 60:
             print(f"Refusing to publish stale reel {reel_path}: mp4 is older than its script file (assembly likely failed).")
-            return
+            sys.exit(1)
     except Exception:
         pass
     caption = build_caption(script_path if script_path.exists() else None)

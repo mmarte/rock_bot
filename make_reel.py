@@ -52,6 +52,83 @@ YOUTUBE_API_KEY = (os.getenv("YOUTUBE_API_KEY") or "").strip()
 OUTPUT_DIR = Path("reels")
 OUTPUT_DIR.mkdir(exist_ok=True)
 
+
+def _resolve_ffmpeg():
+    """Return a usable ffmpeg binary path.
+    The Actions 'Install ffmpeg' step is flaky (apt failed Dec 3 run #231
+    in 4s, Nov 11 after 14 min). imageio-ffmpeg ships a static ffmpeg
+    via pip and is already in requirements.txt, so use the system binary
+    when present and fall back to the bundled one — putting its directory
+    on PATH so subprocess 'ffmpeg' calls and MoviePy both resolve.
+    """
+    found = shutil.which("ffmpeg")
+    if found:
+        return found
+    try:
+        import imageio_ffmpeg
+        exe = imageio_ffmpeg.get_ffmpeg_exe()
+        # The bundled binary is named ffmpeg-linux-...-vX.Y.Z, so its
+        # directory on PATH is not enough: link it as `ffmpeg` in a fresh
+        # temp dir and prepend that dir, so literal `ffmpeg` subprocess
+        # calls and MoviePy both resolve.
+        bindir = tempfile.mkdtemp(prefix="ffmpeg-bin-")
+        try:
+            os.symlink(exe, os.path.join(bindir, "ffmpeg"))
+        except Exception:
+            pass
+        os.environ["PATH"] = bindir + os.pathsep + os.environ.get("PATH", "")
+        print("  ffmpeg: system binary missing — using bundled imageio-ffmpeg: " + exe)
+        return exe
+    except Exception as e:
+        print("  ffmpeg: no system binary and bundled fallback failed (" + str(e) + ")")
+        return "ffmpeg"
+
+
+FFMPEG = _resolve_ffmpeg()
+
+# 2026-12-06: when a reel run fails, the reason used to live only in the
+# Actions job log, which needs auth to read — so failures stayed
+# undiagnosed for weeks (runs 229/230). Record the failure in log.json
+# and push it, so the next failure is visible in the repo itself.
+_FAILURE = {"reason": ""}
+
+
+def _report_reel_failure(reason):
+    """Append a failed reel entry to log.json and push it. Best-effort:
+    never raises, so reporting a failure cannot mask the failure itself.
+    """
+    import json as _json
+    import subprocess as _sp
+    try:
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%d")
+        entry = {
+            "post_id": "reel_" + stamp,
+            "status": "failed",
+            "error": (reason or "unknown")[:500],
+            "executed_at": datetime.now(timezone.utc).isoformat(),
+        }
+        log_path = Path("log.json")
+        log = []
+        if log_path.exists():
+            with open(log_path, encoding="utf-8") as f:
+                log = _json.load(f)
+        if not isinstance(log, list):
+            log = []
+        log.append(entry)
+        with open(log_path, "w", encoding="utf-8") as f:
+            _json.dump(log, f, ensure_ascii=False, indent=2)
+        print("  Failure recorded in log.json: " + entry["error"][:120])
+        for cmd in (
+            ["git", "config", "user.name", "Rock Bot"],
+            ["git", "config", "user.email", "bot@mejorrockespanol.com"],
+            ["git", "add", "log.json"],
+            ["git", "commit", "-m", "bot: reel " + stamp + " failed — " + entry["error"][:80]],
+            ["git", "push"],
+        ):
+            _sp.run(cmd, capture_output=True, timeout=60)
+    except Exception as e:
+        print("  (could not record failure in log: " + str(e) + ")")
+
 # Reel topics — RANDOM each run, not a fixed 12-band rotation.
 # 2026-10-26, user correction: the old code rotated 12 bands by
 # calendar day, so every manual run on the same day picked the same
@@ -1152,7 +1229,11 @@ def make_reel(forced_topic=None):
     print(f"  Script ({len(script.split())} words):\n  {script[:120]}...\n")
     if not script:
         print("  Script generation failed on all Groq models — aborting before TTS, so the run fails loudly instead of producing an empty script and no mp4.")
-        return
+        # 2026-11-12: this used to `return` (exit 0), so the Nov 12 run
+        # reported SUCCESS after 3 seconds with no reel at all. Fail loud.
+        _FAILURE["reason"] = "Step 1 script generation failed on all Groq models"
+        import sys as _sys
+        _sys.exit(1)
 
     script_path = OUTPUT_DIR / f"reel_{stamp}_script.txt"
     script_path.write_text(
@@ -1168,7 +1249,10 @@ def make_reel(forced_topic=None):
     if not audio_file:
         print("  Audio generation failed. Script saved for manual recording.")
         print(f"  Script: {script_path}")
-        return
+        # 2026-11-12: silent `return` (exit 0) hid this failure — see script step.
+        _FAILURE["reason"] = "Step 2 TTS audio generation failed"
+        import sys as _sys
+        _sys.exit(1)
 
     # Step 3 — Visuals, new order 2026-10-26 (user decision):
     # 1) Actual band photos: Wikipedia band article image first,
@@ -1204,7 +1288,10 @@ def make_reel(forced_topic=None):
 
     if not video_urls:
         print("  No photos or clips found. Audio saved — edit manually in CapCut.")
-        return
+        # 2026-11-12: silent `return` (exit 0) hid this failure — see script step.
+        _FAILURE["reason"] = "Step 3 no photos or clips found"
+        import sys as _sys
+        _sys.exit(1)
 
     # Step 4 — Assemble
     output_path = str(OUTPUT_DIR / f"reel_{stamp}.mp4")
@@ -1244,6 +1331,7 @@ def make_reel(forced_topic=None):
         # NOT run publish_reel.py on a stale/partial file. On
         # 2026-10-27 a zero exit here let publish run anyway and
         # publish a broken reel to Facebook and Instagram.
+        _FAILURE["reason"] = "Step 4 MoviePy assembly failed"
         import sys as _sys
         _sys.exit(1)
 
@@ -1427,4 +1515,13 @@ if __name__ == "__main__":
             idx = sys.argv.index("--topic")
             if idx + 1 < len(sys.argv):
                 forced = sys.argv[idx + 1]
-        make_reel(forced)
+        try:
+            make_reel(forced)
+        except SystemExit as e:
+            if e.code not in (0, None):
+                _report_reel_failure(_FAILURE["reason"] or "SystemExit(%s)" % e.code)
+            raise
+        except Exception:
+            import traceback
+            _report_reel_failure(traceback.format_exc())
+            raise SystemExit(1)

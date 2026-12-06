@@ -497,9 +497,19 @@ def pick_post_type(state):
     return chosen
 
 
-def pick_band(state):
-    """Pick a band not used in the last 20 posts — only proven top-10 artists."""
+def pick_band(state, blocked_topics=None, post_type=None):
+    """Pick a band not used in the last 20 posts — only proven top-10 artists.
+    When blocked_topics/post_type are given, prefer a band whose
+    topic|post_type combo has not already been published or queued, so the
+    run does not burn a generation on a repeat the publisher will skip.
+    """
     used = state.get("used_bands", [])
+    blocked_topics = blocked_topics or set()
+
+    def _free(cands):
+        if post_type is None:
+            return list(cands)
+        return [b for b in cands if topic_key(b, post_type) not in blocked_topics]
 
     curated = load_curated_top40()
     top10_bands = load_top10_bands(curated)
@@ -515,6 +525,9 @@ def pick_band(state):
                 top10_year = [b for b in year_list[:10] if isinstance(b, str)]
                 state["used_bands"] = []
                 used = []
+            # Prefer a band whose topic|post_type combo is still free;
+            # fall back to the unfiltered list rather than stalling.
+            top10_year = _free(top10_year) or top10_year
 
             if top10_year:
                 mapped = [b for b in top10_year if b in BAND_COUNTRY]
@@ -534,6 +547,7 @@ def pick_band(state):
             available = top10_bands[:]
             state["used_bands"] = []
             used = []
+        available = _free(available) or available
         band = random.choice(available)
         state["used_bands"] = (used + [band])[-20:]
         return band
@@ -546,6 +560,7 @@ def pick_band(state):
         available = pool[:]
         state["used_bands"] = []
         used = []
+    available = _free(available) or available
     band = random.choice(available)
     state["used_bands"] = (used + [band])[-20:]
     return band
@@ -1327,7 +1342,7 @@ def generate_post():
     last_candidate = None
     for attempt in range(3):
         post_type = pick_post_type(state)
-        band = pick_band(state)
+        band = pick_band(state, blocked_topics, post_type)
 
         print("[" + now.isoformat() + "] Generating ONE post (attempt %d)..." % (attempt + 1))
         print("  Post type : " + post_type)

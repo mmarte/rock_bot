@@ -269,87 +269,130 @@ def scrape_official_website(band_name):
     return None
 
 
+# ---------------------------------------------------------------------------
+# Wikipedia photo guardrail (2026-11-10): the bare-title REST summary can
+# resolve to the wrong article entirely. "Evolución" is the biology
+# article (its lead image is the Tree of Living Organisms diagram) and
+# "Gandhi" is Mahatma Gandhi (the 1931 portrait), not the Costa Rican
+# bands — and both wrong photos went live (Nov 10 spot-check). So:
+# prefer the "(banda)" disambiguated article, and never accept a
+# bare-title image unless the summary itself says it is a band.
+# A rejected image returns None and the caller falls through to Pexels —
+# a generic concert photo is better than a wrong photo.
+# ---------------------------------------------------------------------------
+
+_BAND_SUMMARY_WORDS = (
+    "banda", "grupo", "band", "musical group", "rock", "cantante",
+    "singer", "musician", "musico", "musica", "music",
+)
+
+
+def _norm_text(s):
+    import unicodedata
+    s = (s or "").lower()
+    s = "".join(c for c in unicodedata.normalize("NFD", s)
+                if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _wiki_summary(base, title):
+    """REST summary for one Wikipedia title, or None on any failure."""
+    try:
+        r = requests.get(
+            base + "/api/rest_v1/page/summary/" + title,
+            headers={"User-Agent": "MejorRockBot/1.0"},
+            timeout=10,
+        )
+        if r.status_code == 200:
+            return r.json()
+    except Exception as e:
+        print("    Wikipedia summary error (" + title + "): " + str(e))
+    return None
+
+
+def _wiki_thumb_url(data):
+    """Full-size Commons URL for a summary's thumbnail, or None."""
+    img = (data or {}).get("thumbnail", {}).get("source", "")
+    if not img:
+        return None
+    full = img.split("/thumb/")
+    if len(full) == 2:
+        parts = full[1].rsplit("/", 1)
+        return "https://upload.wikimedia.org/wikipedia/commons/" + parts[0]
+    return img
+
+
+def _wiki_summary_is_band(data, band_name):
+    """True only if the summary describes a band / musical artist
+    and is about this name — not just any band, and not a homonym
+    (a biology article, a historical figure, a film)."""
+    if not data:
+        return False
+    desc = _norm_text(data.get("description") or "")
+    extract = _norm_text((data.get("extract") or "")[:300])
+    text = desc + " " + extract
+    if not any(w in text for w in _BAND_SUMMARY_WORDS):
+        return False
+    title = _norm_text((data.get("title") or "").split("(")[0])
+    band = _norm_text(band_name)
+    return bool(band) and (band in title or band in text)
+
+
 def get_wikipedia_image(band_name, year=""):
     """
     Fetch the main image for a band from Wikipedia.
     If year is provided, searches for the era-specific page first
     (e.g. "Soda Stereo 1987" might find an 80s-era photo).
+
+    Guardrail (2026-11-10): disambiguated band articles first
+    ("Evolución (banda)", "Gandhi (banda)"), then the bare title
+    only if its summary verifies as the band. A wrong-article image
+    is rejected and the caller falls through to Pexels.
     """
+    base_name = band_name.replace(" ", "_")
     try:
-        # Try era-specific search first if year provided
-        search_names = []
+        # 1. Disambiguated band articles first. The "(banda)" title is
+        #    itself proof the article is the band — e.g. "Gandhi (banda)"
+        #    carries the band's group photo, while bare "Gandhi" is the
+        #    1931 portrait of Mahatma Gandhi.
+        for wiki, suffix in (
+            ("https://es.wikipedia.org", "_(banda)"),
+            ("https://es.wikipedia.org", "_(grupo_musical)"),
+            ("https://en.wikipedia.org", "_(band)"),
+            ("https://en.wikipedia.org", "_(musical_group)"),
+        ):
+            data = _wiki_summary(wiki, base_name + suffix)
+            if data:
+                url = _wiki_thumb_url(data)
+                if url:
+                    print("    Wikipedia image (band article): " + url[:60] + "...")
+                    return url
+                # Band article exists but has no lead image — keep
+                # looking; do NOT fall back to the bare title yet.
+
+        # 2. Era-specific page, then the bare title — each accepted
+        #    only if its summary verifies as this band.
+        candidates = []
         if year:
-            search_names.append(band_name.replace(" ", "_") + "_" + year)
-        search_names.append(band_name.replace(" ", "_"))
+            candidates.append(base_name + "_" + year)
+        candidates.append(base_name)
+        for wiki in ("https://en.wikipedia.org", "https://es.wikipedia.org"):
+            for title in candidates:
+                data = _wiki_summary(wiki, title)
+                if not data:
+                    continue
+                if _wiki_summary_is_band(data, band_name):
+                    url = _wiki_thumb_url(data)
+                    if url:
+                        print("    Wikipedia image: " + url[:60] + "...")
+                        return url
+                else:
+                    print("    Wikipedia image rejected (not the band): "
+                          + str(data.get("title")) + " — "
+                          + str(data.get("description")))
 
-        for search_name in search_names:
-            r = requests.get(
-                "https://en.wikipedia.org/api/rest_v1/page/summary/" + search_name,
-                headers={"User-Agent": "MejorRockBot/1.0"},
-                timeout=10,
-            )
-            if r.status_code == 200:
-                data = r.json()
-                img  = data.get("thumbnail", {}).get("source", "")
-                if img:
-                    full = img.split("/thumb/")
-                    if len(full) == 2:
-                        parts   = full[1].rsplit("/", 1)
-                        full_url = "https://upload.wikimedia.org/wikipedia/commons/" + parts[0]
-                        print("    Wikipedia image: " + full_url[:60] + "...")
-                        return full_url
-                    print("    Wikipedia thumbnail: " + img[:60] + "...")
-                    return img
-
-        # Try Spanish Wikipedia
-        r2 = requests.get(
-            "https://es.wikipedia.org/api/rest_v1/page/summary/" + band_name.replace(" ", "_"),
-            headers={"User-Agent": "MejorRockBot/1.0"},
-            timeout=10,
-        )
-        if r2.status_code == 200:
-            data = r2.json()
-            img  = data.get("thumbnail", {}).get("source", "")
-            if img:
-                print("    ES Wikipedia image: " + img[:60] + "...")
-                return img
-
-        # Original single search kept for compatibility
-        search_name = band_name.replace(" ", "_")
-        r = requests.get(
-            "https://en.wikipedia.org/api/rest_v1/page/summary/" + search_name,
-            headers={"User-Agent": "MejorRockBot/1.0"},
-            timeout=10,
-        )
-        if r.status_code == 200:
-            data = r.json()
-            img  = data.get("thumbnail", {}).get("source", "")
-            if img:
-                # Get full-size version by removing size constraint
-                # Wikipedia thumbnails look like: .../320px-Band.jpg
-                # Full size: .../Band.jpg
-                full = img.split("/thumb/")
-                if len(full) == 2:
-                    parts = full[1].rsplit("/", 1)
-                    full_url = "https://upload.wikimedia.org/wikipedia/commons/" + parts[0]
-                    print("    Wikipedia image: " + full_url[:60] + "...")
-                    return full_url
-                print("    Wikipedia thumbnail: " + img[:60] + "...")
-                return img
-
-        # Try Spanish Wikipedia if English fails
-        r2 = requests.get(
-            "https://es.wikipedia.org/api/rest_v1/page/summary/" + search_name,
-            headers={"User-Agent": "MejorRockBot/1.0"},
-            timeout=10,
-        )
-        if r2.status_code == 200:
-            data = r2.json()
-            img  = data.get("thumbnail", {}).get("source", "")
-            if img:
-                print("    ES Wikipedia image: " + img[:60] + "...")
-                return img
-
+        # 3. Nothing verified — return None so the caller falls
+        #    through to Pexels instead of publishing a wrong photo.
     except Exception as e:
         print("    Wikipedia error: " + str(e))
     return None
@@ -1098,8 +1141,20 @@ def run():
         if options:
             poll_images = get_poll_images(options, topic=topic)
             print("  Got " + str(len(poll_images)) + " poll images")
-            fb_post_id = post_to_facebook_multi(fb_text, poll_images)
-            image_url  = poll_images[0] if poll_images else None
+            # 2026-12-06 fix: the lead image used to be poll_images[0] —
+            # the first OPTION's image — so the Dec 1 Fito Páez poll went
+            # out with a Gustavo Cerati tribute photo, and the Flou/Alux
+            # polls with Soda Stereo photos. The lead must depict the
+            # TOPIC band (guarded Wikipedia-first stack) or a generic
+            # concert photo, never another band. Option images stay as
+            # secondary photos in the multi-photo post.
+            lead_image = get_best_image(topic, "poll")
+            if lead_image:
+                fb_images = [lead_image] + [img for img in poll_images if img != lead_image]
+            else:
+                fb_images = poll_images
+            fb_post_id = post_to_facebook_multi(fb_text, fb_images)
+            image_url  = lead_image or (poll_images[0] if poll_images else None)
         else:
             # Fallback: single image of the topic band
             image_url  = get_best_image(topic, ptype)
