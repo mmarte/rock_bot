@@ -12,7 +12,8 @@
     "Cinema",
     "Aterciopelados",
     "Fiel a la Vega",
-    "Dedicados"
+    "Dedicados",
+    "Radio Futura"
   ],
   "used_poll_indices": [
     19,
@@ -27,9 +28,9 @@
     0
   ],
   "original_type_index": 4,
-  "last_updated": "2026-12-06T21:03:15.837891+00:00",
+  "last_updated": "2026-12-06T23:05:27.915777+00:00",
   "post_type_index": 10,
-  "total_posts": 663,
+  "total_posts": 664,
   "used_event_indices": [
     12,
     11,
@@ -39,11 +40,9 @@
     28,
     30
   ],
-  "last_post_type": "poll",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "caramelos de cianuro|youtube",
-    "fito páez|original",
     "enrique bunbury|cover",
     "caramelos de cianuro|youtube",
     "los rabanes|poll",
@@ -141,11 +140,11 @@
     "ádammo|original",
     "aterciopelados|cover",
     "dedicados|poll",
-    "aterciopelados|cover"
+    "aterciopelados|cover",
+    "radio futura|youtube",
+    "dedicados|poll"
   ],
   "used_text_hashes": [
-    "96beaea6d5168b474f582d230324e3a8c68050250a828516493d734742055b00",
-    "118407522e886d10dfd16a38a41ba68ac520b1f2dd695d5b306916edc62f6ed0",
     "118407522e886d10dfd16a38a41ba68ac520b1f2dd695d5b306916edc62f6ed0",
     "fefe166b10a6ecd3f5c9aeea7f951731762e66d8dbddbba7662f0551e5821168",
     "3ca1fe921281ee6a42a953c73cc9480ac6e449203acaab6e94864ea9c7615400",
@@ -343,9 +342,11 @@
     "a10d50ef20deb352a178366b4a488de52e992d07bcfeb3ab182fe9e8d95db600",
     "785d6406f3d632a1badf864020265519815fea226b42b141183bfc38ae863ce1",
     "efbe3038692a7584b91ad4ede1483089a333ce438e4efc775ce03f9212c85ea4",
-    "785d6406f3d632a1badf864020265519815fea226b42b141183bfc38ae863ce1"
+    "785d6406f3d632a1badf864020265519815fea226b42b141183bfc38ae863ce1",
+    "0c26d89b9fa51b3b4d0da17d2f8fdff7f34b80af5d1d515bc497c6b953ab8e0a",
+    "efbe3038692a7584b91ad4ede1483089a333ce438e4efc775ce03f9212c85ea4"
   ],
-  "last_published_id": "post_20261206_082145",
-  "last_published_at": "2026-12-06T21:02:43.942975+00:00",
-  "last_published_topic": "Aterciopelados"
+  "last_published_id": "post_20261206_210202",
+  "last_published_at": "2026-12-06T23:04:24.633990+00:00",
+  "last_published_topic": "Dedicados"
 }
