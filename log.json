@@ -2305,5 +2305,23 @@
     "image_url": "https://images.pexels.com/photos/40760512/pexels-photo-40760512.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-07T09:12:25.584476+00:00"
+  },
+  {
+    "post_id": "reel_20261207",
+    "post_type": "reel",
+    "topic": "Bersuit Vergarabat",
+    "reel_path": "reels/reel_20261207.mp4",
+    "fb_reel_id": "2423365928403086",
+    "ig_reel_id": "18069855161514137",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-07T22:14:18.937157+00:00"
   }
 ]
