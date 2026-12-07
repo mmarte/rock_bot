@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261025_165533",
-    "fb_post_id": "1043162839046116_1541138744727333",
-    "ig_post_id": null,
-    "threads_post_id": "18192609001360918",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Flou",
-    "image_url": "https://img.youtube.com/vi/UTtOycDmXlI/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-25T16:56:20.146105+00:00"
-  },
-  {
     "post_id": "post_20261025_192629",
     "fb_post_id": "1043162839046116_1541245828049958",
     "ig_post_id": "18182467198429002",
@@ -2305,5 +2293,17 @@
     "image_url": "https://img.youtube.com/vi/G-9swYqcqkM/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-07T02:20:58.092797+00:00"
+  },
+  {
+    "post_id": "post_20261207_022033",
+    "fb_post_id": "1043162839046116_1588514589989748",
+    "ig_post_id": "17960892072279147",
+    "threads_post_id": "18125987933052360",
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "La Máquina Camaleón",
+    "image_url": "https://images.pexels.com/photos/40760512/pexels-photo-40760512.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-07T09:12:25.584476+00:00"
   }
 ]

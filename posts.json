@@ -1,27 +1,5 @@
 [
   {
-    "id": "post_20260926_232545",
-    "status": "published",
-    "created_at": "2026-09-26T23:25:45.415595+00:00",
-    "post_type": "cover",
-    "topic": "Maná",
-    "text": "En el Vive Latino 2012, Maná ofreció su propia interpretación de \"Afuera\", el clásico de Caifanes. La canción, que se estrenó en 1992 y se volvió un himno para una generación, recibió un trato especial en el escenario del festival. Fher Olvera y su cuarteto le dieron un toque de rock más cargado, con una sección de guitarra que destacó en medio del público. El arreglo, más amplio que el original, invitó a los asistentes a cantar juntos cada verso mientras la multitud de la Ciudad de México disfrutaba del momento. Es una versión que respira energía nueva sin perder la melancolía que la hizo inolvidable. ¿Te gusta más el cover de Maná o prefieres la versión original de Caifanes?\n\nhttps://www.youtube.com/watch?v=PNm0hf_zZJY\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Mana #Caifanes\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "image_query": "Maná Afuera live",
-    "extra_topics": [
-      "Caifanes"
-    ],
-    "post_year": "2012",
-    "curation_year": "2024",
-    "video_url": "https://www.youtube.com/watch?v=PNm0hf_zZJY",
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1512390584268816",
-    "ig_post_id": null,
-    "published_at": "2026-09-26T23:26:15.999575+00:00",
-    "error": null,
-    "threads_post_id": null,
-    "youtube_post_url": null
-  },
-  {
     "id": "post_20260927_195836",
     "status": "published",
     "created_at": "2026-09-27T19:58:36.088027+00:00",
@@ -4324,7 +4302,7 @@
   },
   {
     "id": "post_20261207_022033",
-    "status": "pending",
+    "status": "published",
     "created_at": "2026-12-07T02:20:33.790942+00:00",
     "post_type": "poll",
     "topic": "La Máquina Camaleón",
@@ -4335,6 +4313,29 @@
       "Soda Stereo",
       "Café Tacvba",
       "Héroes del Silencio"
+    ],
+    "post_year": "",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1588514589989748",
+    "ig_post_id": "17960892072279147",
+    "threads_post_id": "18125987933052360",
+    "youtube_post_url": null,
+    "published_at": "2026-12-07T09:12:25.584476+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261207_091138",
+    "status": "pending",
+    "created_at": "2026-12-07T09:11:38.164197+00:00",
+    "post_type": "poll",
+    "topic": "Alvacast",
+    "text": "Colombia no solo regaló al mundo su salsa y sus paisajes; también impulsó un movimiento rockero que sorprendió a la industria latinoamericana. En esta escena la fusión de sonidos andinos, cumbia y distorsión creó una identidad sonora única que sigue resonando en todo el continente. ¿Quién realmente merece el trono de la mejor banda de rock colombiano? ❤️ Juanes: El artista de Medellín que llevó el pop‑rock colombiano a listas internacionales, demostrando que la música con mensaje puede trascender fronteras sin perder su esencia latina. 😮 Bomba Estéreo: El grupo de Medellín que mezcló ritmos afrocolombianos con electrónica y rock, creando un sonido bailable que ha conquistado festivales alrededor del mundo. ¿Con cuál de ellas te identificas más?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Juanes\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "faf10d68fdfa7569a56bcb086b6eae49b372147e1e968bd501a3971133deac15",
+    "image_query": "Alvacast rock band concert",
+    "extra_topics": [
+      "Juanes"
     ],
     "post_year": "",
     "curation_year": "2024",
