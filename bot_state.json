@@ -13,10 +13,10 @@
     "Aterciopelados",
     "Fiel a la Vega",
     "Dedicados",
-    "Radio Futura"
+    "Radio Futura",
+    "La Máquina Camaleón"
   ],
   "used_poll_indices": [
-    19,
     17,
     8,
     4,
@@ -25,12 +25,13 @@
     3,
     2,
     12,
-    0
+    0,
+    1
   ],
   "original_type_index": 4,
-  "last_updated": "2026-12-06T23:05:27.915777+00:00",
+  "last_updated": "2026-12-07T02:21:27.434370+00:00",
   "post_type_index": 10,
-  "total_posts": 664,
+  "total_posts": 665,
   "used_event_indices": [
     12,
     11,
@@ -40,11 +41,9 @@
     28,
     30
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "enrique bunbury|cover",
-    "caramelos de cianuro|youtube",
     "los rabanes|poll",
     "flou|youtube",
     "extremoduro|original",
@@ -142,11 +141,11 @@
     "dedicados|poll",
     "aterciopelados|cover",
     "radio futura|youtube",
-    "dedicados|poll"
+    "dedicados|poll",
+    "la máquina camaleón|poll",
+    "radio futura|youtube"
   ],
   "used_text_hashes": [
-    "118407522e886d10dfd16a38a41ba68ac520b1f2dd695d5b306916edc62f6ed0",
-    "fefe166b10a6ecd3f5c9aeea7f951731762e66d8dbddbba7662f0551e5821168",
     "3ca1fe921281ee6a42a953c73cc9480ac6e449203acaab6e94864ea9c7615400",
     "3ca1fe921281ee6a42a953c73cc9480ac6e449203acaab6e94864ea9c7615400",
     "3028860a73da376bcc491a8ea4781ef554cff514f390feba2e2e4f981d3be5d8",
@@ -344,9 +343,11 @@
     "efbe3038692a7584b91ad4ede1483089a333ce438e4efc775ce03f9212c85ea4",
     "785d6406f3d632a1badf864020265519815fea226b42b141183bfc38ae863ce1",
     "0c26d89b9fa51b3b4d0da17d2f8fdff7f34b80af5d1d515bc497c6b953ab8e0a",
-    "efbe3038692a7584b91ad4ede1483089a333ce438e4efc775ce03f9212c85ea4"
+    "efbe3038692a7584b91ad4ede1483089a333ce438e4efc775ce03f9212c85ea4",
+    "145119297db9deed228ef625d98fee85ed258a179f3df53ad767aadcfdc1c720",
+    "0c26d89b9fa51b3b4d0da17d2f8fdff7f34b80af5d1d515bc497c6b953ab8e0a"
   ],
-  "last_published_id": "post_20261206_210202",
-  "last_published_at": "2026-12-06T23:04:24.633990+00:00",
-  "last_published_topic": "Dedicados"
+  "last_published_id": "post_20261206_230351",
+  "last_published_at": "2026-12-07T02:20:58.092797+00:00",
+  "last_published_topic": "Radio Futura"
 }

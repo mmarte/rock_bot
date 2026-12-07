@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261025_052804",
-    "fb_post_id": "1043162839046116_1540616878112853",
-    "ig_post_id": "18118040735098672",
-    "threads_post_id": "18106938493976369",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Fiel a la Vega",
-    "image_url": "https://www.sodastereo.com/img/image_src.jpg",
-    "status": "published",
-    "executed_at": "2026-10-25T05:28:49.783642+00:00"
-  },
-  {
     "post_id": "post_20261025_165533",
     "fb_post_id": "1043162839046116_1541138744727333",
     "ig_post_id": null,
@@ -2305,5 +2293,17 @@
     "image_url": "https://images.pexels.com/photos/17249634/pexels-photo-17249634.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-06T23:04:24.633990+00:00"
+  },
+  {
+    "post_id": "post_20261206_230351",
+    "fb_post_id": "1043162839046116_1588184493356091",
+    "ig_post_id": "18203452624386248",
+    "threads_post_id": "18022689338951480",
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Radio Futura",
+    "image_url": "https://img.youtube.com/vi/G-9swYqcqkM/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-07T02:20:58.092797+00:00"
   }
 ]
