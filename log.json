@@ -1,28 +1,5 @@
 [
   {
-    "post_id": "post_20261025_230400",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20260916_233550 — not republished",
-    "executed_at": "2026-10-25T23:05:01.256568+00:00"
-  },
-  {
-    "post_id": "reel_20261026",
-    "post_type": "reel",
-    "reel_path": "reels/reel_20261026.mp4",
-    "fb_reel_id": "1450416990517957",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-26T03:24:04.725472+00:00"
-  },
-  {
     "post_id": "reel_20261026",
     "post_type": "reel",
     "reel_path": "reels/reel_20261026.mp4",
@@ -2314,5 +2291,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-08T21:01:26.867759+00:00"
+  },
+  {
+    "post_id": "post_20261208_112700",
+    "fb_post_id": "1043162839046116_1590438613130679",
+    "ig_post_id": null,
+    "threads_post_id": "18147193774720837",
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Bomba Estéreo",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Bomba_Est%C3%A9reo_Up_Close_and_Personal_2012.jpg",
+    "status": "published",
+    "executed_at": "2026-12-08T23:52:46.050079+00:00"
   }
 ]
