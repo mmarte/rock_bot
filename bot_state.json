@@ -16,7 +16,8 @@
     "Radio Futura",
     "La Máquina Camaleón",
     "Savage",
-    "Alvacast"
+    "Alvacast",
+    "Charly García"
   ],
   "used_poll_indices": [
     8,
@@ -30,10 +31,10 @@
     1,
     18
   ],
-  "original_type_index": 5,
-  "last_updated": "2026-12-07T09:13:20.386631+00:00",
+  "original_type_index": 6,
+  "last_updated": "2026-12-08T02:45:12.499728+00:00",
   "post_type_index": 10,
-  "total_posts": 666,
+  "total_posts": 667,
   "used_event_indices": [
     12,
     11,
@@ -43,11 +44,9 @@
     28,
     30
   ],
-  "last_post_type": "poll",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "extremoduro|original",
-    "alux nahual|poll",
     "extremoduro|original",
     "los rabanes|original",
     "alux nahual|poll",
@@ -145,11 +144,11 @@
     "la máquina camaleón|poll",
     "radio futura|youtube",
     "alvacast|poll",
-    "la máquina camaleón|poll"
+    "la máquina camaleón|poll",
+    "charly garcía|original",
+    "alvacast|poll"
   ],
   "used_text_hashes": [
-    "3028860a73da376bcc491a8ea4781ef554cff514f390feba2e2e4f981d3be5d8",
-    "3028860a73da376bcc491a8ea4781ef554cff514f390feba2e2e4f981d3be5d8",
     "528c90276852b158f3ea72df4b7d2060b43371c61b2ecc14ba69a2c6d2d02bb0",
     "528c90276852b158f3ea72df4b7d2060b43371c61b2ecc14ba69a2c6d2d02bb0",
     "d2009b2f1abd852c7a6dc8ad3e23a95fea303988d8242631adb089836427a753",
@@ -347,9 +346,11 @@
     "145119297db9deed228ef625d98fee85ed258a179f3df53ad767aadcfdc1c720",
     "0c26d89b9fa51b3b4d0da17d2f8fdff7f34b80af5d1d515bc497c6b953ab8e0a",
     "faf10d68fdfa7569a56bcb086b6eae49b372147e1e968bd501a3971133deac15",
-    "145119297db9deed228ef625d98fee85ed258a179f3df53ad767aadcfdc1c720"
+    "145119297db9deed228ef625d98fee85ed258a179f3df53ad767aadcfdc1c720",
+    "6e23df85c71d2e387968855b44eb08312150e9f7635192d3c76764c8a3123f8f",
+    "faf10d68fdfa7569a56bcb086b6eae49b372147e1e968bd501a3971133deac15"
   ],
-  "last_published_id": "post_20261207_022033",
-  "last_published_at": "2026-12-07T09:12:25.584476+00:00",
-  "last_published_topic": "La Máquina Camaleón"
+  "last_published_id": "post_20261207_091138",
+  "last_published_at": "2026-12-08T02:44:17.640909+00:00",
+  "last_published_topic": "Alvacast"
 }
