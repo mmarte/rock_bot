@@ -1,7 +1,5 @@
 {
   "used_bands": [
-    "Ádammo",
-    "Panteon Rococo",
     "Los Tres",
     "Los Chicos",
     "Grupo Armado",
@@ -19,10 +17,11 @@
     "Rucks Parker",
     "Burbles",
     "Alux Nahual",
-    "AppleTree"
+    "AppleTree",
+    "No Te Va Gustar",
+    "Bomba Estéreo"
   ],
   "used_poll_indices": [
-    5,
     15,
     3,
     2,
@@ -31,12 +30,13 @@
     1,
     18,
     17,
-    9
+    9,
+    19
   ],
-  "original_type_index": 7,
-  "last_updated": "2026-12-08T07:03:45.935077+00:00",
+  "original_type_index": 8,
+  "last_updated": "2026-12-08T11:28:44.067305+00:00",
   "post_type_index": 10,
-  "total_posts": 669,
+  "total_posts": 670,
   "used_event_indices": [
     12,
     11,
@@ -47,11 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "no te va gustar|original",
-    "la cuneta son machín|poll",
     "no te va gustar|original",
     "divididos|original",
     "la cuneta son machín|poll",
@@ -149,11 +147,11 @@
     "rucks parker|poll",
     "charly garcía|original",
     "appletree|original",
-    "rucks parker|poll"
+    "rucks parker|poll",
+    "bomba estéreo|poll",
+    "appletree|original"
   ],
   "used_text_hashes": [
-    "44d1f0eaf6b625adcda90f745343d848a14e5d333315a9bac105d680f13859e5",
-    "44d1f0eaf6b625adcda90f745343d848a14e5d333315a9bac105d680f13859e5",
     "a84fcda68e05a28760f6b3376eed2753cecab337033bc4bea9b6c61fa30c9ffe",
     "a84fcda68e05a28760f6b3376eed2753cecab337033bc4bea9b6c61fa30c9ffe",
     "2a98a2c48e4e57af1339adb3c17331f3d02680a6fb381a3a1596fc35d38cf89d",
@@ -351,9 +349,11 @@
     "6d621674b6d3862e4dbbec400ac13bb4809ea67fa97b5ada73d6a4e458a35670",
     "6e23df85c71d2e387968855b44eb08312150e9f7635192d3c76764c8a3123f8f",
     "750ea85b1ed0fafc43b13401ca2536b96662011d48ebef5002cb142ca498667f",
-    "6d621674b6d3862e4dbbec400ac13bb4809ea67fa97b5ada73d6a4e458a35670"
+    "6d621674b6d3862e4dbbec400ac13bb4809ea67fa97b5ada73d6a4e458a35670",
+    "b68291c8fdfcbf050ce169adda1ae7856288bed394bc3da4a7f480851176b8c0",
+    "750ea85b1ed0fafc43b13401ca2536b96662011d48ebef5002cb142ca498667f"
   ],
-  "last_published_id": "post_20261208_053212",
-  "last_published_at": "2026-12-08T07:02:47.801352+00:00",
-  "last_published_topic": "Rucks Parker"
+  "last_published_id": "post_20261208_070121",
+  "last_published_at": "2026-12-08T11:27:49.498202+00:00",
+  "last_published_topic": "AppleTree"
 }

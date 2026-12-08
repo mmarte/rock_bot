@@ -1,22 +1,5 @@
 [
   {
-    "post_id": "reel_20261025",
-    "post_type": "reel",
-    "reel_path": "reels/reel_20261025.mp4",
-    "fb_reel_id": "2219789535622471",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "Upload exception: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-25T22:25:41.474875+00:00"
-  },
-  {
     "post_id": "post_20261025_230400",
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260916_233550 — not republished",
@@ -2301,5 +2284,17 @@
     "image_url": "https://images.pexels.com/photos/17249634/pexels-photo-17249634.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-08T07:02:47.801352+00:00"
+  },
+  {
+    "post_id": "post_20261208_070121",
+    "fb_post_id": "1043162839046116_1589803599860847",
+    "ig_post_id": "17936623212422249",
+    "threads_post_id": "17927068686223214",
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "AppleTree",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/AppleTree.jpg",
+    "status": "published",
+    "executed_at": "2026-12-08T11:27:49.498202+00:00"
   }
 ]

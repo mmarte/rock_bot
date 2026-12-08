@@ -1,27 +1,5 @@
 [
   {
-    "id": "post_20260929_005255",
-    "status": "published",
-    "created_at": "2026-09-29T00:52:55.815787+00:00",
-    "post_type": "cover",
-    "topic": "Enrique Bunbury",
-    "text": "Cuando Enrique Bunbury volvió a interpretar \"Entre Dos Tierras\" en solitario, la canción adquirió una nueva perspectiva. El tema, que apareció en 1994 con Héroes del Silencio en el álbum *Avalancha*, se caracterizó por una producción de guitarras potentes y la voz rasposa de Bunbury dentro de la banda. En la versión íntima que incluyó en el disco en vivo *Bunbury en Directo: La Noche de los Girasoles* (2006), la guitarra acústica y la voz sin adornos convierten el tema en un momento más cercano, donde cada vibrato se percibe con claridad. El público percibe la vulnerabilidad del intérprete, como si la letra le hablara directamente. Esa reinterpretación muestra cómo una canción con gran fuerza puede mantenerse impactante aun en una puesta más sencilla. ¿Prefieren la fuerza del original de Héroes del Silencio o la intimidad del solo de Bunbury?\n\nhttps://www.youtube.com/watch?v=ZC8XO4LviGk\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #EnriqueBunbury #HeroesdelSilencio\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "image_query": "Enrique Bunbury Entre Dos Tierras live",
-    "extra_topics": [
-      "Héroes del Silencio"
-    ],
-    "post_year": "1994",
-    "curation_year": "2024",
-    "video_url": "https://www.youtube.com/watch?v=ZC8XO4LviGk",
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1514504127390795",
-    "ig_post_id": null,
-    "published_at": "2026-09-29T00:53:26.578564+00:00",
-    "error": null,
-    "threads_post_id": null,
-    "youtube_post_url": null
-  },
-  {
     "id": "post_20260930_181320",
     "status": "published",
     "created_at": "2026-09-30T18:13:20.657721+00:00",
@@ -4330,7 +4308,7 @@
   },
   {
     "id": "post_20261208_070121",
-    "status": "pending",
+    "status": "published",
     "created_at": "2026-12-08T07:01:21.728290+00:00",
     "post_type": "original",
     "topic": "AppleTree",
@@ -4339,6 +4317,31 @@
     "image_query": "AppleTree rock band concert",
     "extra_topics": [],
     "post_year": "2012",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1589803599860847",
+    "ig_post_id": "17936623212422249",
+    "threads_post_id": "17927068686223214",
+    "youtube_post_url": null,
+    "published_at": "2026-12-08T11:27:49.498202+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261208_112700",
+    "status": "pending",
+    "created_at": "2026-12-08T11:27:00.924794+00:00",
+    "post_type": "poll",
+    "topic": "Bomba Estéreo",
+    "text": "La transición de banda a solista suele ser la prueba de fuego definitiva para cualquier músico. Algunos logran redefinir su sonido y conectar con nuevas generaciones, mientras otros pueden perder parte de esa chispa colectiva que los hizo grandes. En el rock hispanohablante, estos tres nombres representan caminos distintos pero igualmente fascinantes para llevar el arte al siguiente nivel. ¿Quién crees que logró el salto más impactante y personal tras dejar su grupo de origen?\n\n👍 Gustavo Cerati: El arquitecto sonoro que convirtió su introspección en himnos universales.\n❤️ Enrique Bunbury: El rockero itinerante que reinventó cada género por el que pasó.\n😮 Andrés Calamaro: El cronista urbano que dio voz a una generación entera.\n\n¡Vota con tu reacción!\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #EnriqueBunbury #GustavoCerati #AndresCalamaro\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "b68291c8fdfcbf050ce169adda1ae7856288bed394bc3da4a7f480851176b8c0",
+    "image_query": "Bomba Estéreo Colombia electronic rock",
+    "extra_topics": [
+      "Enrique Bunbury",
+      "Gustavo Cerati",
+      "Andrés Calamaro"
+    ],
+    "post_year": "",
     "curation_year": "2024",
     "video_url": null,
     "concert_url": null,
