@@ -2296,5 +2296,23 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/AppleTree.jpg",
     "status": "published",
     "executed_at": "2026-12-08T11:27:49.498202+00:00"
+  },
+  {
+    "post_id": "reel_20261208",
+    "post_type": "reel",
+    "topic": "Fito Páez",
+    "reel_path": "reels/reel_20261208.mp4",
+    "fb_reel_id": "1225703889794140",
+    "ig_reel_id": null,
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 10485760: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-08T21:01:26.867759+00:00"
   }
 ]
