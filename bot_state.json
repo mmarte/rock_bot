@@ -1,7 +1,5 @@
 {
   "used_bands": [
-    "Octavia",
-    "Zapato 3",
     "Ádammo",
     "Panteon Rococo",
     "Los Tres",
@@ -18,10 +16,12 @@
     "Savage",
     "Alvacast",
     "Charly García",
-    "Rucks Parker"
+    "Rucks Parker",
+    "Burbles",
+    "Alux Nahual",
+    "AppleTree"
   ],
   "used_poll_indices": [
-    4,
     5,
     15,
     3,
@@ -30,12 +30,13 @@
     0,
     1,
     18,
-    17
+    17,
+    9
   ],
-  "original_type_index": 6,
-  "last_updated": "2026-12-08T05:33:50.732460+00:00",
+  "original_type_index": 7,
+  "last_updated": "2026-12-08T07:03:45.935077+00:00",
   "post_type_index": 10,
-  "total_posts": 668,
+  "total_posts": 669,
   "used_event_indices": [
     12,
     11,
@@ -43,13 +44,12 @@
     18,
     19,
     28,
-    30
+    30,
+    23
   ],
-  "last_post_type": "poll",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "alux nahual|poll",
-    "cascomar|poll",
     "no te va gustar|original",
     "la cuneta son machín|poll",
     "no te va gustar|original",
@@ -147,11 +147,11 @@
     "charly garcía|original",
     "alvacast|poll",
     "rucks parker|poll",
-    "charly garcía|original"
+    "charly garcía|original",
+    "appletree|original",
+    "rucks parker|poll"
   ],
   "used_text_hashes": [
-    "d2009b2f1abd852c7a6dc8ad3e23a95fea303988d8242631adb089836427a753",
-    "d2009b2f1abd852c7a6dc8ad3e23a95fea303988d8242631adb089836427a753",
     "44d1f0eaf6b625adcda90f745343d848a14e5d333315a9bac105d680f13859e5",
     "44d1f0eaf6b625adcda90f745343d848a14e5d333315a9bac105d680f13859e5",
     "a84fcda68e05a28760f6b3376eed2753cecab337033bc4bea9b6c61fa30c9ffe",
@@ -349,9 +349,11 @@
     "6e23df85c71d2e387968855b44eb08312150e9f7635192d3c76764c8a3123f8f",
     "faf10d68fdfa7569a56bcb086b6eae49b372147e1e968bd501a3971133deac15",
     "6d621674b6d3862e4dbbec400ac13bb4809ea67fa97b5ada73d6a4e458a35670",
-    "6e23df85c71d2e387968855b44eb08312150e9f7635192d3c76764c8a3123f8f"
+    "6e23df85c71d2e387968855b44eb08312150e9f7635192d3c76764c8a3123f8f",
+    "750ea85b1ed0fafc43b13401ca2536b96662011d48ebef5002cb142ca498667f",
+    "6d621674b6d3862e4dbbec400ac13bb4809ea67fa97b5ada73d6a4e458a35670"
   ],
-  "last_published_id": "post_20261208_024337",
-  "last_published_at": "2026-12-08T05:32:49.237809+00:00",
-  "last_published_topic": "Charly García"
+  "last_published_id": "post_20261208_053212",
+  "last_published_at": "2026-12-08T07:02:47.801352+00:00",
+  "last_published_topic": "Rucks Parker"
 }

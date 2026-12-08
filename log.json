@@ -3,23 +3,6 @@
     "post_id": "reel_20261025",
     "post_type": "reel",
     "reel_path": "reels/reel_20261025.mp4",
-    "fb_reel_id": "2303014963827438",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-25T22:13:15.826561+00:00"
-  },
-  {
-    "post_id": "reel_20261025",
-    "post_type": "reel",
-    "reel_path": "reels/reel_20261025.mp4",
     "fb_reel_id": "2219789535622471",
     "ig_reel_id": null,
     "x_tweet_id": null,
@@ -2306,5 +2289,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Charly_Garc%C3%ADa_%26_the_Prostitution_at_Cosqu%C3%ADn_Rock_12.02.2011_%285449800300%29.jpg",
     "status": "published",
     "executed_at": "2026-12-08T05:32:49.237809+00:00"
+  },
+  {
+    "post_id": "post_20261208_053212",
+    "fb_post_id": "1043162839046116_1589592156548658",
+    "ig_post_id": "18115305527231263",
+    "threads_post_id": "18120728621017899",
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Rucks Parker",
+    "image_url": "https://images.pexels.com/photos/17249634/pexels-photo-17249634.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-08T07:02:47.801352+00:00"
   }
 ]
