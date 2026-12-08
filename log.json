@@ -3,23 +3,6 @@
     "post_id": "reel_20261025",
     "post_type": "reel",
     "reel_path": "reels/reel_20261025.mp4",
-    "fb_reel_id": "29202931399343488",
-    "ig_reel_id": "17917911159531259",
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": null,
-      "x": "402 Client Error: Payment Required for url: https://api.twitter.com/2/tweets",
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-25T21:20:11.663769+00:00"
-  },
-  {
-    "post_id": "reel_20261025",
-    "post_type": "reel",
-    "reel_path": "reels/reel_20261025.mp4",
     "fb_reel_id": "2303014963827438",
     "ig_reel_id": null,
     "x_tweet_id": null,
@@ -2311,5 +2294,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alvacast2.jpg",
     "status": "published",
     "executed_at": "2026-12-08T02:44:17.640909+00:00"
+  },
+  {
+    "post_id": "post_20261208_024337",
+    "fb_post_id": "1043162839046116_1589528346555039",
+    "ig_post_id": "18187835890440287",
+    "threads_post_id": "18120502516821815",
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Charly García",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Charly_Garc%C3%ADa_%26_the_Prostitution_at_Cosqu%C3%ADn_Rock_12.02.2011_%285449800300%29.jpg",
+    "status": "published",
+    "executed_at": "2026-12-08T05:32:49.237809+00:00"
   }
 ]
