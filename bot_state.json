@@ -1,6 +1,5 @@
 {
   "used_bands": [
-    "La Cuneta Son Machín",
     "Cinema",
     "Aterciopelados",
     "Fiel a la Vega",
@@ -19,7 +18,8 @@
     "Maná",
     "Zapato 3",
     "Toque Profundo",
-    "Black Guayaba"
+    "Black Guayaba",
+    "Radicales51"
   ],
   "used_poll_indices": [
     15,
@@ -34,9 +34,9 @@
     19
   ],
   "original_type_index": 10,
-  "last_updated": "2026-12-09T02:18:54.824302+00:00",
+  "last_updated": "2026-12-09T05:23:16.780733+00:00",
   "post_type_index": 10,
-  "total_posts": 672,
+  "total_posts": 673,
   "used_event_indices": [
     12,
     11,
@@ -47,10 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "cover",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "divididos|original",
     "zoé|original",
     "savage|original",
     "burbles|original",
@@ -149,10 +148,10 @@
     "maná|original",
     "bomba estéreo|poll",
     "maná|cover",
-    "maná|original"
+    "maná|original",
+    "radicales51|youtube"
   ],
   "used_text_hashes": [
-    "fcb3525bbf5d6e20dee1e0eba185e4b1f4af72c86fddf8e74422dad0208253d1",
     "fcb3525bbf5d6e20dee1e0eba185e4b1f4af72c86fddf8e74422dad0208253d1",
     "a51de58ed6943750b4e208824877f449a82f1f37ccddbf5af45b95fa06c9b053",
     "a51de58ed6943750b4e208824877f449a82f1f37ccddbf5af45b95fa06c9b053",
@@ -351,7 +350,8 @@
     "bbb6f3e183db101dc7a45fe86ce151e74aef740dbae75e2d70073467108de85c",
     "b68291c8fdfcbf050ce169adda1ae7856288bed394bc3da4a7f480851176b8c0",
     "3036660dace1ad5d5e84009b3925562a9626a21e60f34e349fdd8b8deafe3231",
-    "bbb6f3e183db101dc7a45fe86ce151e74aef740dbae75e2d70073467108de85c"
+    "bbb6f3e183db101dc7a45fe86ce151e74aef740dbae75e2d70073467108de85c",
+    "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e"
   ],
   "last_published_id": "post_20261208_235216",
   "last_published_at": "2026-12-09T02:17:54.713703+00:00",
