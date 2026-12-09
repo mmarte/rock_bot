@@ -1,8 +1,5 @@
 {
   "used_bands": [
-    "Los Chicos",
-    "Grupo Armado",
-    "Café Tacvba",
     "La Cuneta Son Machín",
     "Cinema",
     "Aterciopelados",
@@ -19,7 +16,10 @@
     "AppleTree",
     "No Te Va Gustar",
     "Bomba Estéreo",
-    "Maná"
+    "Maná",
+    "Zapato 3",
+    "Toque Profundo",
+    "Black Guayaba"
   ],
   "used_poll_indices": [
     15,
@@ -33,10 +33,10 @@
     9,
     19
   ],
-  "original_type_index": 9,
-  "last_updated": "2026-12-08T23:53:40.951983+00:00",
+  "original_type_index": 10,
+  "last_updated": "2026-12-09T02:18:54.824302+00:00",
   "post_type_index": 10,
-  "total_posts": 671,
+  "total_posts": 672,
   "used_event_indices": [
     12,
     11,
@@ -47,11 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "concert",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "la cuneta son machín|poll",
-    "los prisioneros|youtube",
     "divididos|original",
     "zoé|original",
     "savage|original",
@@ -149,11 +147,11 @@
     "bomba estéreo|poll",
     "appletree|original",
     "maná|original",
-    "bomba estéreo|poll"
+    "bomba estéreo|poll",
+    "maná|cover",
+    "maná|original"
   ],
   "used_text_hashes": [
-    "2a98a2c48e4e57af1339adb3c17331f3d02680a6fb381a3a1596fc35d38cf89d",
-    "2a98a2c48e4e57af1339adb3c17331f3d02680a6fb381a3a1596fc35d38cf89d",
     "fcb3525bbf5d6e20dee1e0eba185e4b1f4af72c86fddf8e74422dad0208253d1",
     "fcb3525bbf5d6e20dee1e0eba185e4b1f4af72c86fddf8e74422dad0208253d1",
     "a51de58ed6943750b4e208824877f449a82f1f37ccddbf5af45b95fa06c9b053",
@@ -351,9 +349,11 @@
     "b68291c8fdfcbf050ce169adda1ae7856288bed394bc3da4a7f480851176b8c0",
     "750ea85b1ed0fafc43b13401ca2536b96662011d48ebef5002cb142ca498667f",
     "bbb6f3e183db101dc7a45fe86ce151e74aef740dbae75e2d70073467108de85c",
-    "b68291c8fdfcbf050ce169adda1ae7856288bed394bc3da4a7f480851176b8c0"
+    "b68291c8fdfcbf050ce169adda1ae7856288bed394bc3da4a7f480851176b8c0",
+    "3036660dace1ad5d5e84009b3925562a9626a21e60f34e349fdd8b8deafe3231",
+    "bbb6f3e183db101dc7a45fe86ce151e74aef740dbae75e2d70073467108de85c"
   ],
-  "last_published_id": "post_20261208_112700",
-  "last_published_at": "2026-12-08T23:52:46.050079+00:00",
-  "last_published_topic": "Bomba Estéreo"
+  "last_published_id": "post_20261208_235216",
+  "last_published_at": "2026-12-09T02:17:54.713703+00:00",
+  "last_published_topic": "Maná"
 }
