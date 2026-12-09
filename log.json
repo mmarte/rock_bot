@@ -2293,5 +2293,23 @@
     "image_url": "https://img.youtube.com/vi/b9tcIsQhv9A/hqdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-09T12:09:34.749082+00:00"
+  },
+  {
+    "post_id": "reel_20261209",
+    "post_type": "reel",
+    "topic": "Aterciopelados",
+    "reel_path": "reels/reel_20261209.mp4",
+    "fb_reel_id": "1713741110140002",
+    "ig_reel_id": "17997830625077918",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-09T23:47:59.229547+00:00"
   }
 ]
