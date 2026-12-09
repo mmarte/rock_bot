@@ -1,28 +1,12 @@
 {
   "used_bands": [
-    "Cinema",
-    "Aterciopelados",
-    "Fiel a la Vega",
-    "Dedicados",
-    "Radio Futura",
-    "La Máquina Camaleón",
-    "Savage",
-    "Alvacast",
-    "Charly García",
-    "Rucks Parker",
-    "Burbles",
-    "Alux Nahual",
-    "AppleTree",
-    "No Te Va Gustar",
-    "Bomba Estéreo",
-    "Maná",
-    "Zapato 3",
     "Toque Profundo",
-    "Black Guayaba",
+    "Habana Abierta",
+    "Burbles",
+    "Enrique Bunbury",
     "Radicales51"
   ],
   "used_poll_indices": [
-    15,
     3,
     2,
     12,
@@ -31,12 +15,13 @@
     18,
     17,
     9,
-    19
+    19,
+    6
   ],
-  "original_type_index": 10,
-  "last_updated": "2026-12-09T05:23:16.780733+00:00",
+  "original_type_index": 1,
+  "last_updated": "2026-12-09T12:09:57.360875+00:00",
   "post_type_index": 10,
-  "total_posts": 673,
+  "total_posts": 674,
   "used_event_indices": [
     12,
     11,
@@ -47,11 +32,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "zoé|original",
-    "savage|original",
     "burbles|original",
     "savage|original",
     "los tres|poll",
@@ -149,11 +132,11 @@
     "bomba estéreo|poll",
     "maná|cover",
     "maná|original",
+    "radicales51|youtube",
+    "enrique bunbury|cover",
     "radicales51|youtube"
   ],
   "used_text_hashes": [
-    "fcb3525bbf5d6e20dee1e0eba185e4b1f4af72c86fddf8e74422dad0208253d1",
-    "a51de58ed6943750b4e208824877f449a82f1f37ccddbf5af45b95fa06c9b053",
     "a51de58ed6943750b4e208824877f449a82f1f37ccddbf5af45b95fa06c9b053",
     "d5cb6af5e6a2030da834c0fe2ff9535d50565379265689756861d4a1771a764f",
     "d5cb6af5e6a2030da834c0fe2ff9535d50565379265689756861d4a1771a764f",
@@ -351,9 +334,11 @@
     "b68291c8fdfcbf050ce169adda1ae7856288bed394bc3da4a7f480851176b8c0",
     "3036660dace1ad5d5e84009b3925562a9626a21e60f34e349fdd8b8deafe3231",
     "bbb6f3e183db101dc7a45fe86ce151e74aef740dbae75e2d70073467108de85c",
+    "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e",
+    "2a898140d73841f6e44481c5defb9a799bfe25f5de6a1226a5a213ef33d9fba1",
     "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e"
   ],
-  "last_published_id": "post_20261208_235216",
-  "last_published_at": "2026-12-09T02:17:54.713703+00:00",
-  "last_published_topic": "Maná"
+  "last_published_id": "post_20261209_052309",
+  "last_published_at": "2026-12-09T12:09:34.749082+00:00",
+  "last_published_topic": "Radicales51"
 }
