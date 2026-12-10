@@ -6,10 +6,12 @@
     "Enrique Bunbury",
     "Radicales51",
     "Aterciopelados",
-    "Altazores"
+    "Altazores",
+    "Malpaís",
+    "Zapato 3",
+    "Ádammo"
   ],
   "used_poll_indices": [
-    2,
     12,
     0,
     1,
@@ -18,12 +20,13 @@
     9,
     19,
     6,
-    5
+    5,
+    10
   ],
-  "original_type_index": 2,
-  "last_updated": "2026-12-10T03:50:55.130546+00:00",
+  "original_type_index": 3,
+  "last_updated": "2026-12-10T06:34:38.310416+00:00",
   "post_type_index": 10,
-  "total_posts": 675,
+  "total_posts": 676,
   "used_event_indices": [
     12,
     11,
@@ -37,8 +40,6 @@
   "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "savage|original",
-    "los tres|poll",
     "burbles|original",
     "juanes|youtube",
     "los tres|poll",
@@ -136,11 +137,11 @@
     "radicales51|youtube",
     "enrique bunbury|cover",
     "radicales51|youtube",
+    "altazores|poll",
+    "ádammo|poll",
     "altazores|poll"
   ],
   "used_text_hashes": [
-    "d5cb6af5e6a2030da834c0fe2ff9535d50565379265689756861d4a1771a764f",
-    "d5cb6af5e6a2030da834c0fe2ff9535d50565379265689756861d4a1771a764f",
     "8974e310e805ffa7d27ae2dd7e608d04660dcc55ef984a49dc99e35f7dee525e",
     "9fb0ee97b123f32531b8c3aa8c8ad14e8e19a6ed3a2da8589db282ceab979e13",
     "9fb0ee97b123f32531b8c3aa8c8ad14e8e19a6ed3a2da8589db282ceab979e13",
@@ -338,9 +339,11 @@
     "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e",
     "2a898140d73841f6e44481c5defb9a799bfe25f5de6a1226a5a213ef33d9fba1",
     "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e",
+    "fe33c16f08a2477c7ad5cd398ee71d8afcd5bd20214c48ac95cbdd4917f3e2dc",
+    "34fdc38224a4747641c77c3cc712b603c3863247480d44095729ce53b6c89862",
     "fe33c16f08a2477c7ad5cd398ee71d8afcd5bd20214c48ac95cbdd4917f3e2dc"
   ],
-  "last_published_id": "post_20261209_052309",
-  "last_published_at": "2026-12-09T12:09:34.749082+00:00",
-  "last_published_topic": "Radicales51"
+  "last_published_id": "post_20261210_035043",
+  "last_published_at": "2026-12-10T06:33:37.467700+00:00",
+  "last_published_topic": "Altazores"
 }

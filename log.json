@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261026_211847",
-    "fb_post_id": "1043162839046116_1542319134609294",
-    "ig_post_id": "18095884499656352",
-    "threads_post_id": "18195055114392362",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Fito Páez",
-    "image_url": "https://img.youtube.com/vi/3MH37M3wPas/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-26T21:19:20.966935+00:00"
-  },
-  {
     "post_id": "reel_20261026",
     "post_type": "reel",
     "reel_path": "reels/reel_20261026.mp4",
@@ -2288,5 +2276,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261006_212637 — not republished",
     "executed_at": "2026-12-10T03:51:20.667434+00:00"
+  },
+  {
+    "post_id": "post_20261210_035043",
+    "fb_post_id": "1043162839046116_1591867969654410",
+    "ig_post_id": "17921047710504750",
+    "threads_post_id": "18014679761778874",
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Altazores",
+    "image_url": "https://images.pexels.com/photos/17249634/pexels-photo-17249634.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-10T06:33:37.467700+00:00"
   }
 ]

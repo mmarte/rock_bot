@@ -1,27 +1,5 @@
 [
   {
-    "id": "post_20261002_180834",
-    "status": "published",
-    "created_at": "2026-10-02T18:08:34.570844+00:00",
-    "post_type": "cover",
-    "topic": "Café Tacvba",
-    "text": "Cuando Caifanes incorporó la canción tradicional cubana “La Negra Tomasa” en su repertorio a finales de los 80, la versión recibió guitarras crudas y la voz profunda de Saúl Hernández, convirtiéndola en un referente del rock mexicano de la época. Años después, Café Tacvba también le dio su sello distintivo en una presentación acústica, añadiendo percusión latina y el estilo experimental de Rubén Albarrán. Esa interpretación ofreció un giro de sabor y actitud rock que hizo que el público cantara al unísono mientras la banda incluía trompetas y teclados vintage. Ambas versiones se han vuelto populares entre los seguidores de la música mexicana, generando debates entre distintas generaciones de fans. ¿Cuál de las dos te mueve más, la de Caifanes o la de Café Tacvba?\n\nhttps://www.youtube.com/watch?v=kIr8hsVTCzg\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #CafeTacvba #Caifanes\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "image_query": "Café Tacvba La Negra Tomasa live",
-    "extra_topics": [
-      "Caifanes"
-    ],
-    "post_year": "1988",
-    "curation_year": "2024",
-    "video_url": "https://www.youtube.com/watch?v=kIr8hsVTCzg",
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1518403223667552",
-    "ig_post_id": null,
-    "published_at": "2026-10-02T18:09:03.803552+00:00",
-    "error": null,
-    "threads_post_id": null,
-    "youtube_post_url": null
-  },
-  {
     "id": "post_20261003_055351",
     "status": "published",
     "created_at": "2026-10-03T05:53:51.020489+00:00",
@@ -4334,7 +4312,7 @@
   },
   {
     "id": "post_20261210_035043",
-    "status": "pending",
+    "status": "published",
     "created_at": "2026-12-10T03:50:43.000859+00:00",
     "post_type": "poll",
     "topic": "Altazores",
@@ -4343,6 +4321,29 @@
     "image_query": "Altazores rock band concert",
     "extra_topics": [
       "Gustavo Cerati"
+    ],
+    "post_year": "",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1591867969654410",
+    "ig_post_id": "17921047710504750",
+    "threads_post_id": "18014679761778874",
+    "youtube_post_url": null,
+    "published_at": "2026-12-10T06:33:37.467700+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261210_063239",
+    "status": "pending",
+    "created_at": "2026-12-10T06:32:39.521903+00:00",
+    "post_type": "poll",
+    "topic": "Ádammo",
+    "text": "¿Qué unión musical rompió más esquemas y dejó huella en nuestra historia? Hablamos de momentos donde el rock se encontró con géneros inesperados o con leyendas que nadie esperaba ver al mismo lado.\n\n👍 Cerati y Spinetta: la colaboración entre Carlos y Luis combinó pop rock con influencias barrocas, generando gran expectativa en la escena argentina.\n\n❤️ Maná y Santana: la interacción entre el rock latino y los matices de Santana ha marcado presentaciones conjuntas que ampliaron el alcance de Maná.\n\n😮 Bunbury y Los Tigres del Norte: la unión de la voz de Bunbury con la música norteña produjo contrastes sonoros que sorprendieron al público.\n\n¡Vota con tu reacción! 👍❤️😮\n\n¿Cuál de estas fusiones te parece la más impactante?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Mana\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "34fdc38224a4747641c77c3cc712b603c3863247480d44095729ce53b6c89862",
+    "image_query": "Ádammo rock band concert",
+    "extra_topics": [
+      "Maná"
     ],
     "post_year": "",
     "curation_year": "2024",
