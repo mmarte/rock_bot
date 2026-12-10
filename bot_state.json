@@ -9,10 +9,11 @@
     "Altazores",
     "Malpaís",
     "Zapato 3",
-    "Ádammo"
+    "Ádammo",
+    "Los Prisioneros",
+    "Amen"
   ],
   "used_poll_indices": [
-    12,
     0,
     1,
     18,
@@ -21,12 +22,13 @@
     19,
     6,
     5,
-    10
+    10,
+    11
   ],
-  "original_type_index": 3,
-  "last_updated": "2026-12-10T06:34:38.310416+00:00",
+  "original_type_index": 4,
+  "last_updated": "2026-12-10T09:17:24.953801+00:00",
   "post_type_index": 10,
-  "total_posts": 676,
+  "total_posts": 677,
   "used_event_indices": [
     12,
     11,
@@ -40,8 +42,6 @@
   "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "burbles|original",
-    "juanes|youtube",
     "los tres|poll",
     "cuca|original",
     "juanes|youtube",
@@ -139,11 +139,11 @@
     "radicales51|youtube",
     "altazores|poll",
     "ádammo|poll",
-    "altazores|poll"
+    "altazores|poll",
+    "amen|poll",
+    "ádammo|poll"
   ],
   "used_text_hashes": [
-    "8974e310e805ffa7d27ae2dd7e608d04660dcc55ef984a49dc99e35f7dee525e",
-    "9fb0ee97b123f32531b8c3aa8c8ad14e8e19a6ed3a2da8589db282ceab979e13",
     "9fb0ee97b123f32531b8c3aa8c8ad14e8e19a6ed3a2da8589db282ceab979e13",
     "7be90e4fb30f72a5f5dbb2d914e84070b89c1c660a603848ad38169e0c229f4c",
     "7be90e4fb30f72a5f5dbb2d914e84070b89c1c660a603848ad38169e0c229f4c",
@@ -341,9 +341,11 @@
     "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e",
     "fe33c16f08a2477c7ad5cd398ee71d8afcd5bd20214c48ac95cbdd4917f3e2dc",
     "34fdc38224a4747641c77c3cc712b603c3863247480d44095729ce53b6c89862",
-    "fe33c16f08a2477c7ad5cd398ee71d8afcd5bd20214c48ac95cbdd4917f3e2dc"
+    "fe33c16f08a2477c7ad5cd398ee71d8afcd5bd20214c48ac95cbdd4917f3e2dc",
+    "084d7b4949caffc11885151f94f8ebc26c82c1ac52b05ec486e53898e70de75d",
+    "34fdc38224a4747641c77c3cc712b603c3863247480d44095729ce53b6c89862"
   ],
-  "last_published_id": "post_20261210_035043",
-  "last_published_at": "2026-12-10T06:33:37.467700+00:00",
-  "last_published_topic": "Altazores"
+  "last_published_id": "post_20261210_063239",
+  "last_published_at": "2026-12-10T09:16:36.857965+00:00",
+  "last_published_topic": "Ádammo"
 }

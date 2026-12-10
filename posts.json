@@ -1,25 +1,5 @@
 [
   {
-    "id": "post_20261003_055351",
-    "status": "published",
-    "created_at": "2026-10-03T05:53:51.020489+00:00",
-    "post_type": "original",
-    "topic": "Aterciopelados",
-    "text": "⚔️ Época 1 – Los inicios (1993‑1998). Con el EP *Constitución* (1993) y el álbum *El Dorado* (1995), Aterciopelados aportaron un sonido fresco al rock alternativo colombiano. Canciones como “Bolero Falaz” y “El Estuche” combinaron guitarras crudas con letras que abordan amor, política y la selva amazónica, mientras Andrea Echeverri y Héctor Buitrago mostraban una química escénica que se destacó en los festivales de Rock al Parque. El estilo era más crudo, la producción sencilla y la rebeldía se percibía en cada riff.\n\n⚔️ Época 2 – Madurez sonora (2000‑2006). El paso a *Gozo Poderoso* (2000) trajo arreglos más pulidos, con cuerdas y percusiones latinas; temas como “Música Ligera” y “El Álbum” mostraron una banda que experimentaba sin perder su esencia. Con *Oye* (2006) adoptaron un pop‑rock más accesible, manteniendo la crítica social en canciones como “Rompecabezas”. La producción de Gustavo Santaolalla ayudó a que su sonido llegara a audiencias internacionales.\n\n¿Con cuál de estas dos fases sientes que Aterciopelados dejó su huella más profunda? ¡Cuéntanos en los comentarios!\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Aterciopelados\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "image_query": "Aterciopelados Colombia rock band",
-    "extra_topics": [],
-    "post_year": "1993",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1518853356955872",
-    "ig_post_id": null,
-    "published_at": "2026-10-03T05:54:21.638984+00:00",
-    "error": null,
-    "threads_post_id": null,
-    "youtube_post_url": null
-  },
-  {
     "id": "post_20261003_194034",
     "status": "published",
     "created_at": "2026-10-03T19:40:34.231752+00:00",
@@ -4335,7 +4315,7 @@
   },
   {
     "id": "post_20261210_063239",
-    "status": "pending",
+    "status": "published",
     "created_at": "2026-12-10T06:32:39.521903+00:00",
     "post_type": "poll",
     "topic": "Ádammo",
@@ -4346,6 +4326,32 @@
       "Maná"
     ],
     "post_year": "",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1591985169642690",
+    "ig_post_id": "18157640596535375",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-10T09:16:36.857965+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261210_091556",
+    "status": "pending",
+    "created_at": "2026-12-10T09:15:56.432104+00:00",
+    "post_type": "poll",
+    "topic": "Amen",
+    "text": "¿Existe alguna canción que te ponga la piel de gallina? Discutámoslo sin filtros.\n\nPor un lado, la energía de \"De Música Ligera\" de Soda Stereo, con la voz de Gustavo Cerati, sigue marcando una época. Por otro, Divididos nos sorprende con \"La chispa adecuada\", un riff que grita rebeldía. Y no podemos pasar por alto a Los Fabulosos Cadillacs con \"Matador\", un carnaval sonoro donde el rock se funde con el ska.\n\nTres épocas, tres estilos, un solo trono. ¿Cuál gana?\n\n👍 De Música Ligera – Soda Stereo\n❤️ La chispa adecuada – Divididos\n😮 Matador – Los Fabulosos Cadillacs\n\n¡Vota con tu reacción! 👍❤️😮\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #SodaStereo #LosFabulososCadillacs #Divididos\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "084d7b4949caffc11885151f94f8ebc26c82c1ac52b05ec486e53898e70de75d",
+    "image_query": "Amen rock band concert",
+    "extra_topics": [
+      "Soda Stereo",
+      "Los Fabulosos Cadillacs",
+      "Divididos",
+      "Gustavo Cerati"
+    ],
+    "post_year": "1996",
     "curation_year": "2024",
     "video_url": null,
     "concert_url": null,
