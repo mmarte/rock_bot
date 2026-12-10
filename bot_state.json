@@ -4,10 +4,11 @@
     "Habana Abierta",
     "Burbles",
     "Enrique Bunbury",
-    "Radicales51"
+    "Radicales51",
+    "Aterciopelados",
+    "Altazores"
   ],
   "used_poll_indices": [
-    3,
     2,
     12,
     0,
@@ -16,12 +17,13 @@
     17,
     9,
     19,
-    6
+    6,
+    5
   ],
-  "original_type_index": 1,
-  "last_updated": "2026-12-09T12:09:57.360875+00:00",
+  "original_type_index": 2,
+  "last_updated": "2026-12-10T03:50:55.130546+00:00",
   "post_type_index": 10,
-  "total_posts": 674,
+  "total_posts": 675,
   "used_event_indices": [
     12,
     11,
@@ -32,10 +34,9 @@
     30,
     23
   ],
-  "last_post_type": "cover",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "burbles|original",
     "savage|original",
     "los tres|poll",
     "burbles|original",
@@ -134,10 +135,10 @@
     "maná|original",
     "radicales51|youtube",
     "enrique bunbury|cover",
-    "radicales51|youtube"
+    "radicales51|youtube",
+    "altazores|poll"
   ],
   "used_text_hashes": [
-    "a51de58ed6943750b4e208824877f449a82f1f37ccddbf5af45b95fa06c9b053",
     "d5cb6af5e6a2030da834c0fe2ff9535d50565379265689756861d4a1771a764f",
     "d5cb6af5e6a2030da834c0fe2ff9535d50565379265689756861d4a1771a764f",
     "8974e310e805ffa7d27ae2dd7e608d04660dcc55ef984a49dc99e35f7dee525e",
@@ -336,7 +337,8 @@
     "bbb6f3e183db101dc7a45fe86ce151e74aef740dbae75e2d70073467108de85c",
     "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e",
     "2a898140d73841f6e44481c5defb9a799bfe25f5de6a1226a5a213ef33d9fba1",
-    "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e"
+    "a5e6643f2dbc54fb87452249b5f20e02e58db8204fc60227814e7b94cca8be8e",
+    "fe33c16f08a2477c7ad5cd398ee71d8afcd5bd20214c48ac95cbdd4917f3e2dc"
   ],
   "last_published_id": "post_20261209_052309",
   "last_published_at": "2026-12-09T12:09:34.749082+00:00",
