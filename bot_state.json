@@ -11,10 +11,12 @@
     "Zapato 3",
     "Ádammo",
     "Los Prisioneros",
-    "Amen"
+    "Amen",
+    "Desorden Público",
+    "Savage",
+    "Area 12"
   ],
   "used_poll_indices": [
-    0,
     1,
     18,
     17,
@@ -23,12 +25,13 @@
     6,
     5,
     10,
-    11
+    11,
+    8
   ],
-  "original_type_index": 4,
-  "last_updated": "2026-12-10T09:17:24.953801+00:00",
+  "original_type_index": 6,
+  "last_updated": "2026-12-10T14:58:08.500917+00:00",
   "post_type_index": 10,
-  "total_posts": 677,
+  "total_posts": 678,
   "used_event_indices": [
     12,
     11,
@@ -42,8 +45,6 @@
   "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "los tres|poll",
-    "cuca|original",
     "juanes|youtube",
     "el cuarteto de nos|original",
     "cuca|original",
@@ -141,11 +142,11 @@
     "ádammo|poll",
     "altazores|poll",
     "amen|poll",
-    "ádammo|poll"
+    "ádammo|poll",
+    "area 12|poll",
+    "amen|poll"
   ],
   "used_text_hashes": [
-    "9fb0ee97b123f32531b8c3aa8c8ad14e8e19a6ed3a2da8589db282ceab979e13",
-    "7be90e4fb30f72a5f5dbb2d914e84070b89c1c660a603848ad38169e0c229f4c",
     "7be90e4fb30f72a5f5dbb2d914e84070b89c1c660a603848ad38169e0c229f4c",
     "73b33a47f1bd5fcf930b2e70f5b829fdee9369c8c465e043992b33d9cd4aa52b",
     "73b33a47f1bd5fcf930b2e70f5b829fdee9369c8c465e043992b33d9cd4aa52b",
@@ -343,9 +344,11 @@
     "34fdc38224a4747641c77c3cc712b603c3863247480d44095729ce53b6c89862",
     "fe33c16f08a2477c7ad5cd398ee71d8afcd5bd20214c48ac95cbdd4917f3e2dc",
     "084d7b4949caffc11885151f94f8ebc26c82c1ac52b05ec486e53898e70de75d",
-    "34fdc38224a4747641c77c3cc712b603c3863247480d44095729ce53b6c89862"
+    "34fdc38224a4747641c77c3cc712b603c3863247480d44095729ce53b6c89862",
+    "cea75d3769210403da694a40c336f05919226f390b0411a93869679325924d9e",
+    "084d7b4949caffc11885151f94f8ebc26c82c1ac52b05ec486e53898e70de75d"
   ],
-  "last_published_id": "post_20261210_063239",
-  "last_published_at": "2026-12-10T09:16:36.857965+00:00",
-  "last_published_topic": "Ádammo"
+  "last_published_id": "post_20261210_091556",
+  "last_published_at": "2026-12-10T14:57:17.698693+00:00",
+  "last_published_topic": "Amen"
 }
