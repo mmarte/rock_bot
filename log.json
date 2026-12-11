@@ -1,35 +1,5 @@
 [
   {
-    "post_id": "post_20261027_001642",
-    "fb_post_id": "1043162839046116_1542423271265547",
-    "ig_post_id": "17919507027456387",
-    "threads_post_id": "17874182094602273",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "La Renga",
-    "image_url": "https://img.youtube.com/vi/uHuAl8GZMt8/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-27T00:17:22.951991+00:00"
-  },
-  {
-    "post_id": "reel_20261027",
-    "post_type": "reel",
-    "topic": "Barricada",
-    "reel_path": "reels/reel_20261027.mp4",
-    "fb_reel_id": "1726047481795622",
-    "ig_reel_id": "18144918118609087",
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": null,
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-27T02:25:37.056771+00:00"
-  },
-  {
     "post_id": "post_20261027_054744",
     "fb_post_id": "1043162839046116_1542662771241597",
     "ig_post_id": "18117266396099226",
@@ -2296,5 +2266,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-11T02:07:51.439468+00:00"
+  },
+  {
+    "post_id": "post_20261210_145546",
+    "fb_post_id": "1043162839046116_1593010566206817",
+    "ig_post_id": "17978221490947807",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Area 12",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Area12band.jpg",
+    "status": "published",
+    "executed_at": "2026-12-11T06:19:08.627178+00:00"
   }
 ]

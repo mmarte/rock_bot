@@ -14,7 +14,10 @@
     "Amen",
     "Desorden Público",
     "Savage",
-    "Area 12"
+    "Area 12",
+    "Octavia",
+    "Grupo Armado",
+    "La Cuneta Son Machín"
   ],
   "used_poll_indices": [
     1,
@@ -28,10 +31,10 @@
     11,
     8
   ],
-  "original_type_index": 6,
-  "last_updated": "2026-12-10T14:58:08.500917+00:00",
+  "original_type_index": 9,
+  "last_updated": "2026-12-11T06:19:53.859086+00:00",
   "post_type_index": 10,
-  "total_posts": 678,
+  "total_posts": 679,
   "used_event_indices": [
     12,
     11,
@@ -42,11 +45,9 @@
     30,
     23
   ],
-  "last_post_type": "poll",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "juanes|youtube",
-    "el cuarteto de nos|original",
     "cuca|original",
     "extremoduro|original",
     "el cuarteto de nos|original",
@@ -144,11 +145,11 @@
     "amen|poll",
     "ádammo|poll",
     "area 12|poll",
-    "amen|poll"
+    "amen|poll",
+    "la cuneta son machín|original",
+    "area 12|poll"
   ],
   "used_text_hashes": [
-    "7be90e4fb30f72a5f5dbb2d914e84070b89c1c660a603848ad38169e0c229f4c",
-    "73b33a47f1bd5fcf930b2e70f5b829fdee9369c8c465e043992b33d9cd4aa52b",
     "73b33a47f1bd5fcf930b2e70f5b829fdee9369c8c465e043992b33d9cd4aa52b",
     "18b89001c0b14b8fa29574249abeb6498dd2e644c775908b1e5eaeeb098f9eeb",
     "18b89001c0b14b8fa29574249abeb6498dd2e644c775908b1e5eaeeb098f9eeb",
@@ -346,9 +347,11 @@
     "084d7b4949caffc11885151f94f8ebc26c82c1ac52b05ec486e53898e70de75d",
     "34fdc38224a4747641c77c3cc712b603c3863247480d44095729ce53b6c89862",
     "cea75d3769210403da694a40c336f05919226f390b0411a93869679325924d9e",
-    "084d7b4949caffc11885151f94f8ebc26c82c1ac52b05ec486e53898e70de75d"
+    "084d7b4949caffc11885151f94f8ebc26c82c1ac52b05ec486e53898e70de75d",
+    "e17c507c4cd0daf50329a14a8c8891727d7058f48ee6716ad91485d1ace1e1ca",
+    "cea75d3769210403da694a40c336f05919226f390b0411a93869679325924d9e"
   ],
-  "last_published_id": "post_20261210_091556",
-  "last_published_at": "2026-12-10T14:57:17.698693+00:00",
-  "last_published_topic": "Amen"
+  "last_published_id": "post_20261210_145546",
+  "last_published_at": "2026-12-11T06:19:08.627178+00:00",
+  "last_published_topic": "Area 12"
 }
