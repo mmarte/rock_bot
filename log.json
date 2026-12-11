@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261027_054744",
-    "fb_post_id": "1043162839046116_1542662771241597",
-    "ig_post_id": "18117266396099226",
-    "threads_post_id": "18094813901662778",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Líbido",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gustavo_Cerati%2C_Madrid%2C_2006.10.10_retouched.jpg",
-    "status": "published",
-    "executed_at": "2026-10-27T05:48:24.719937+00:00"
-  },
-  {
     "post_id": "reel_20261027",
     "post_type": "reel",
     "topic": "La Vela Puerca",
@@ -2278,5 +2266,11 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Area12band.jpg",
     "status": "published",
     "executed_at": "2026-12-11T06:19:08.627178+00:00"
+  },
+  {
+    "post_id": "post_20261211_061755",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261008_004724 — not republished",
+    "executed_at": "2026-12-11T08:21:37.384748+00:00"
   }
 ]
