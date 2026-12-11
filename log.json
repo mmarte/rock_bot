@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261027_182941",
-    "fb_post_id": "1043162839046116_1543299911177883",
-    "ig_post_id": "18192776935405933",
-    "threads_post_id": "18383778769232512",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Toque Profundo",
-    "image_url": "https://images.pexels.com/photos/15299013/pexels-photo-15299013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-10-27T18:30:41.118094+00:00"
-  },
-  {
     "post_id": "post_20261027_210605",
     "fb_post_id": "1043162839046116_1543416201166254",
     "ig_post_id": "17964780876078735",
@@ -2266,5 +2254,11 @@
     "image_url": "https://img.youtube.com/vi/hio7B-Uvo4Y/hqdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-11T10:50:04.889824+00:00"
+  },
+  {
+    "post_id": "post_20261211_104932",
+    "status": "failed",
+    "error": "FB error 324: Missing or invalid image file",
+    "executed_at": "2026-12-11T15:57:13.479594+00:00"
   }
 ]

@@ -1,8 +1,5 @@
 {
   "used_bands": [
-    "Toque Profundo",
-    "Habana Abierta",
-    "Burbles",
     "Enrique Bunbury",
     "Radicales51",
     "Aterciopelados",
@@ -19,7 +16,10 @@
     "Grupo Armado",
     "La Cuneta Son Machín",
     "Cecilia & The Argonauts",
-    "La Renga"
+    "La Renga",
+    "Alux Nahual",
+    "Malacates Trébol Shop",
+    "Black Guayaba"
   ],
   "used_poll_indices": [
     1,
@@ -33,10 +33,10 @@
     11,
     8
   ],
-  "original_type_index": 10,
-  "last_updated": "2026-12-11T10:50:21.380714+00:00",
+  "original_type_index": 2,
+  "last_updated": "2026-12-11T15:56:47.988279+00:00",
   "post_type_index": 10,
-  "total_posts": 681,
+  "total_posts": 682,
   "used_event_indices": [
     12,
     11,
@@ -50,7 +50,6 @@
   "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "anima mundi|original",
     "fiel a la vega|youtube",
     "anima mundi|original",
     "caramelos de cianuro|original",
@@ -149,10 +148,10 @@
     "area 12|poll",
     "cecilia & the argonauts|youtube",
     "la renga|original",
-    "cecilia & the argonauts|youtube"
+    "cecilia & the argonauts|youtube",
+    "black guayaba|original"
   ],
   "used_text_hashes": [
-    "465d40062ac0fdb46ed55614f4b39631b04a644beed8d5f438619ef1a9d97055",
     "8954fa9d9420bd9feb5b73b8243e9314669d25a2cf74ee5ded564a0d95e3d580",
     "8954fa9d9420bd9feb5b73b8243e9314669d25a2cf74ee5ded564a0d95e3d580",
     "91484e817855f7236d309907d5837fa8deb79640a81b9e2bcbbe691cd22a97d1",
@@ -351,7 +350,8 @@
     "cea75d3769210403da694a40c336f05919226f390b0411a93869679325924d9e",
     "4b712282434125ccecd43b20ff489a36f04551e1bb8c0b72d5a1010565466266",
     "a11e0fa87313c44f1397d77c27298b2b149d5a92a3f98c9fd1e7eac45faedff3",
-    "4b712282434125ccecd43b20ff489a36f04551e1bb8c0b72d5a1010565466266"
+    "4b712282434125ccecd43b20ff489a36f04551e1bb8c0b72d5a1010565466266",
+    "8fb9334578cbf98165d288d79b8f6fb287f7299dbeaa646d5259d16c970f6d09"
   ],
   "last_published_id": "post_20261211_082100",
   "last_published_at": "2026-12-11T10:50:04.889824+00:00",
