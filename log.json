@@ -2278,5 +2278,23 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Banda_nacional_Amen_en_el_Acustirock.jpg",
     "status": "published",
     "executed_at": "2026-12-10T14:57:17.698693+00:00"
+  },
+  {
+    "post_id": "reel_20261211",
+    "post_type": "reel",
+    "topic": "Los Rabanes",
+    "reel_path": "reels/reel_20261211.mp4",
+    "fb_reel_id": "1935773990765042",
+    "ig_reel_id": "18456319642126122",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-11T02:07:51.439468+00:00"
   }
 ]
