@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261027",
-    "post_type": "reel",
-    "topic": "La Vela Puerca",
-    "reel_path": "reels/reel_20261027.mp4",
-    "fb_reel_id": "1505888831369460",
-    "ig_reel_id": "18096195449149267",
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": null,
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-27T15:01:05.358693+00:00"
-  },
-  {
     "post_id": "post_20261027_182941",
     "fb_post_id": "1043162839046116_1543299911177883",
     "ig_post_id": "18192776935405933",
@@ -2272,5 +2254,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261008_004724 — not republished",
     "executed_at": "2026-12-11T08:21:37.384748+00:00"
+  },
+  {
+    "post_id": "post_20261211_082100",
+    "fb_post_id": "1043162839046116_1593198146188059",
+    "ig_post_id": "18085912319411004",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Cecilia & The Argonauts",
+    "image_url": "https://img.youtube.com/vi/hio7B-Uvo4Y/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-11T10:50:04.889824+00:00"
   }
 ]

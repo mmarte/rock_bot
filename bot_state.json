@@ -18,7 +18,8 @@
     "Octavia",
     "Grupo Armado",
     "La Cuneta Son Machín",
-    "Cecilia & The Argonauts"
+    "Cecilia & The Argonauts",
+    "La Renga"
   ],
   "used_poll_indices": [
     1,
@@ -32,10 +33,10 @@
     11,
     8
   ],
-  "original_type_index": 9,
-  "last_updated": "2026-12-11T08:21:10.720876+00:00",
+  "original_type_index": 10,
+  "last_updated": "2026-12-11T10:50:21.380714+00:00",
   "post_type_index": 10,
-  "total_posts": 680,
+  "total_posts": 681,
   "used_event_indices": [
     12,
     11,
@@ -46,11 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "extremoduro|original",
-    "el cuarteto de nos|original",
     "anima mundi|original",
     "fiel a la vega|youtube",
     "anima mundi|original",
@@ -148,11 +147,11 @@
     "amen|poll",
     "la cuneta son machín|original",
     "area 12|poll",
+    "cecilia & the argonauts|youtube",
+    "la renga|original",
     "cecilia & the argonauts|youtube"
   ],
   "used_text_hashes": [
-    "18b89001c0b14b8fa29574249abeb6498dd2e644c775908b1e5eaeeb098f9eeb",
-    "18b89001c0b14b8fa29574249abeb6498dd2e644c775908b1e5eaeeb098f9eeb",
     "465d40062ac0fdb46ed55614f4b39631b04a644beed8d5f438619ef1a9d97055",
     "8954fa9d9420bd9feb5b73b8243e9314669d25a2cf74ee5ded564a0d95e3d580",
     "8954fa9d9420bd9feb5b73b8243e9314669d25a2cf74ee5ded564a0d95e3d580",
@@ -350,9 +349,11 @@
     "084d7b4949caffc11885151f94f8ebc26c82c1ac52b05ec486e53898e70de75d",
     "e17c507c4cd0daf50329a14a8c8891727d7058f48ee6716ad91485d1ace1e1ca",
     "cea75d3769210403da694a40c336f05919226f390b0411a93869679325924d9e",
+    "4b712282434125ccecd43b20ff489a36f04551e1bb8c0b72d5a1010565466266",
+    "a11e0fa87313c44f1397d77c27298b2b149d5a92a3f98c9fd1e7eac45faedff3",
     "4b712282434125ccecd43b20ff489a36f04551e1bb8c0b72d5a1010565466266"
   ],
-  "last_published_id": "post_20261210_145546",
-  "last_published_at": "2026-12-11T06:19:08.627178+00:00",
-  "last_published_topic": "Area 12"
+  "last_published_id": "post_20261211_082100",
+  "last_published_at": "2026-12-11T10:50:04.889824+00:00",
+  "last_published_topic": "Cecilia & The Argonauts"
 }
