@@ -1,29 +1,5 @@
 [
   {
-    "post_id": "post_20261027_210605",
-    "fb_post_id": "1043162839046116_1543416201166254",
-    "ig_post_id": "17964780876078735",
-    "threads_post_id": "18489134371128497",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Gandhi",
-    "image_url": "https://img.youtube.com/vi/NUxgfNwxJi4/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-27T21:06:44.519156+00:00"
-  },
-  {
-    "post_id": "post_20261028_001747",
-    "fb_post_id": "1043162839046116_1543541287820412",
-    "ig_post_id": "17915319855543998",
-    "threads_post_id": "18590259256069952",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Enrique Bunbury",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cafe_Tacuba_1.jpg",
-    "status": "published",
-    "executed_at": "2026-10-28T00:18:29.308032+00:00"
-  },
-  {
     "post_id": "post_20261028_062621",
     "fb_post_id": "1043162839046116_1543812644459943",
     "ig_post_id": "17950911522300509",
@@ -2278,5 +2254,11 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-12T02:01:32.713317+00:00"
+  },
+  {
+    "post_id": "post_20261211_155625",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261102_220134 — not republished",
+    "executed_at": "2026-12-12T06:16:58.266250+00:00"
   }
 ]
