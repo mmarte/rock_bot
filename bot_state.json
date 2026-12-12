@@ -3,7 +3,9 @@
     "Octavia",
     "Fiel a la Vega",
     "Altazores",
-    "Frágil"
+    "Frágil",
+    "Extremoduro",
+    "Caramelos de Cianuro"
   ],
   "used_poll_indices": [
     17,
@@ -17,10 +19,10 @@
     4,
     14
   ],
-  "original_type_index": 4,
-  "last_updated": "2026-12-12T10:56:44.942295+00:00",
+  "original_type_index": 5,
+  "last_updated": "2026-12-12T15:12:25.971819+00:00",
   "post_type_index": 10,
-  "total_posts": 685,
+  "total_posts": 686,
   "used_event_indices": [
     12,
     11,
@@ -31,11 +33,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "la vela puerca|poll",
-    "heroes del silencio|hoy_en_historia",
     "café tacvba|original",
     "la vela puerca|poll",
     "los rabanes|original",
@@ -133,11 +133,11 @@
     "frágil|poll",
     "alvacast|original",
     "altazores|youtube",
-    "frágil|poll"
+    "frágil|poll",
+    "caramelos de cianuro|original",
+    "altazores|youtube"
   ],
   "used_text_hashes": [
-    "bbc721b5aa255edf01a022dd5694648abe62b0fb63d6bb923feca3dce57568f7",
-    "3d7f7369162497a1d19b25096408c2ef2352716962be8c76c3c95d70c46b26d9",
     "704414527e2bd56fd0ee471459388881ee84bb8d2bd045d795d02bb330eb28a4",
     "704414527e2bd56fd0ee471459388881ee84bb8d2bd045d795d02bb330eb28a4",
     "10d9d52397b8a711a7b37f32d40a7630428470c05d9e3cd5ba6c5bd6eacf5e8c",
@@ -335,9 +335,11 @@
     "43316d7d5f23612544916a5a11e86e1f73326fe23bb60f39f81e9f4fef189469",
     "b650a2774babd17e79c4c1575cd5bea2a9ec13613c00df5a805b9aa5a8b697a0",
     "dee2371d3c47e39d6cc3727ccc2d2f25ae54c9dd6d5b793347ccc722f8cc2cda",
-    "43316d7d5f23612544916a5a11e86e1f73326fe23bb60f39f81e9f4fef189469"
+    "43316d7d5f23612544916a5a11e86e1f73326fe23bb60f39f81e9f4fef189469",
+    "09c135b4667957709de2102c5194b3327c6b86e7473f6ce9ff869787b70374d6",
+    "dee2371d3c47e39d6cc3727ccc2d2f25ae54c9dd6d5b793347ccc722f8cc2cda"
   ],
-  "last_published_id": "post_20261212_083413",
-  "last_published_at": "2026-12-12T10:56:02.167855+00:00",
-  "last_published_topic": "Frágil"
+  "last_published_id": "post_20261212_105456",
+  "last_published_at": "2026-12-12T15:12:09.477012+00:00",
+  "last_published_topic": "Altazores"
 }
