@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261028",
-    "post_type": "reel",
-    "topic": "Gustavo Cerati",
-    "reel_path": "reels/reel_20261028.mp4",
-    "fb_reel_id": "1736432184673608",
-    "ig_reel_id": "18098703002656116",
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": null,
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-28T15:35:13.647269+00:00"
-  },
-  {
     "post_id": "post_20261028_183517",
     "fb_post_id": "1043162839046116_1544440254397182",
     "ig_post_id": "17903452428374540",
@@ -2260,5 +2242,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alvacast2.jpg",
     "status": "published",
     "executed_at": "2026-12-12T08:34:54.946089+00:00"
+  },
+  {
+    "post_id": "post_20261212_083413",
+    "fb_post_id": "1043162839046116_1594361636071710",
+    "ig_post_id": "18111398540199715",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Frágil",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/FRAGIL.JPG",
+    "status": "published",
+    "executed_at": "2026-12-12T10:56:02.167855+00:00"
   }
 ]
