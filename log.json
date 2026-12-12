@@ -2260,5 +2260,23 @@
     "status": "failed",
     "error": "FB error 324: Missing or invalid image file",
     "executed_at": "2026-12-11T15:57:13.479594+00:00"
+  },
+  {
+    "post_id": "reel_20261212",
+    "post_type": "reel",
+    "topic": "Mecano",
+    "reel_path": "reels/reel_20261212.mp4",
+    "fb_reel_id": "1895209258276371",
+    "ig_reel_id": null,
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 31457280: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-12T02:01:32.713317+00:00"
   }
 ]
