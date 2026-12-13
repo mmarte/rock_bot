@@ -6,7 +6,10 @@
     "Frágil",
     "Extremoduro",
     "Caramelos de Cianuro",
-    "The Great Wilderness"
+    "The Great Wilderness",
+    "Habana Abierta",
+    "Los Rabanes",
+    "Anima Mundi"
   ],
   "used_poll_indices": [
     9,
@@ -20,10 +23,10 @@
     14,
     2
   ],
-  "original_type_index": 5,
-  "last_updated": "2026-12-13T05:00:38.082004+00:00",
+  "original_type_index": 7,
+  "last_updated": "2026-12-13T06:45:34.890303+00:00",
   "post_type_index": 10,
-  "total_posts": 687,
+  "total_posts": 688,
   "used_event_indices": [
     12,
     11,
@@ -34,11 +37,9 @@
     30,
     23
   ],
-  "last_post_type": "poll",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "los rabanes|original",
-    "café tacvba|original",
     "café tacvba|cover",
     "bohemia suburbana|poll",
     "hombres g|original",
@@ -136,11 +137,11 @@
     "caramelos de cianuro|original",
     "altazores|youtube",
     "the great wilderness|poll",
-    "caramelos de cianuro|original"
+    "caramelos de cianuro|original",
+    "anima mundi|original",
+    "the great wilderness|poll"
   ],
   "used_text_hashes": [
-    "10d9d52397b8a711a7b37f32d40a7630428470c05d9e3cd5ba6c5bd6eacf5e8c",
-    "10d9d52397b8a711a7b37f32d40a7630428470c05d9e3cd5ba6c5bd6eacf5e8c",
     "9fd5408b9c1824bbe592aebd7f69c7776918f865638766a7021ab18b9566cabf",
     "9fd5408b9c1824bbe592aebd7f69c7776918f865638766a7021ab18b9566cabf",
     "7ef81f1710bf29d497dfa1fd6e4ffe7729778632c84b7c95affac407cffb2b14",
@@ -338,9 +339,11 @@
     "09c135b4667957709de2102c5194b3327c6b86e7473f6ce9ff869787b70374d6",
     "dee2371d3c47e39d6cc3727ccc2d2f25ae54c9dd6d5b793347ccc722f8cc2cda",
     "995d10239ca222e767e4b4409c8c90838148239d5b384e9428bacf72c6b71b6b",
-    "09c135b4667957709de2102c5194b3327c6b86e7473f6ce9ff869787b70374d6"
+    "09c135b4667957709de2102c5194b3327c6b86e7473f6ce9ff869787b70374d6",
+    "ce736c909f70954476c4e069e2d4b6527b28b2f3cca594f6d0489939da55864e",
+    "995d10239ca222e767e4b4409c8c90838148239d5b384e9428bacf72c6b71b6b"
   ],
-  "last_published_id": "post_20261212_151123",
-  "last_published_at": "2026-12-13T05:00:03.605834+00:00",
-  "last_published_topic": "Caramelos de Cianuro"
+  "last_published_id": "post_20261213_045929",
+  "last_published_at": "2026-12-13T06:44:37.201741+00:00",
+  "last_published_topic": "The Great Wilderness"
 }

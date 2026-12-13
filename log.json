@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261029_063627",
-    "fb_post_id": "1043162839046116_1544928364348371",
-    "ig_post_id": "17999740398008024",
-    "threads_post_id": "18098106521448009",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Los Tres",
-    "image_url": "https://img.youtube.com/vi/rhEc07uhtig/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-29T06:37:00.804501+00:00"
-  },
-  {
     "post_id": "reel_20261029",
     "post_type": "reel",
     "topic": "Toque Profundo",
@@ -2260,5 +2248,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Caramelos_de_Cianuro_at_Forum_2011.png",
     "status": "published",
     "executed_at": "2026-12-13T05:00:03.605834+00:00"
+  },
+  {
+    "post_id": "post_20261213_045929",
+    "fb_post_id": "1043162839046116_1595315765976297",
+    "ig_post_id": "17874235959692436",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "The Great Wilderness",
+    "image_url": "https://images.pexels.com/photos/210887/pexels-photo-210887.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-13T06:44:37.201741+00:00"
   }
 ]
