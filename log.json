@@ -2254,5 +2254,23 @@
     "image_url": "https://img.youtube.com/vi/B_5HgCKsgDI/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-12T15:12:09.477012+00:00"
+  },
+  {
+    "post_id": "reel_20261213",
+    "post_type": "reel",
+    "topic": "No Te Va Gustar",
+    "reel_path": "reels/reel_20261213.mp4",
+    "fb_reel_id": "1113282418380842",
+    "ig_reel_id": "17921417781264237",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-13T00:45:16.114437+00:00"
   }
 ]
