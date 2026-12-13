@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261029_184458",
-    "fb_post_id": "1043162839046116_1545547384286469",
-    "ig_post_id": "17993405487028379",
-    "threads_post_id": "18133582591665970",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Gandhi",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg",
-    "status": "published",
-    "executed_at": "2026-10-29T18:45:33.520553+00:00"
-  },
-  {
     "post_id": "post_20261029_213130",
     "fb_post_id": "1043162839046116_1545655510942323",
     "ig_post_id": "17928299697441325",
@@ -2248,5 +2236,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261124_225206 — not republished",
     "executed_at": "2026-12-13T09:01:51.763080+00:00"
+  },
+  {
+    "post_id": "post_20261213_090106",
+    "fb_post_id": "1043162839046116_1595690855938788",
+    "ig_post_id": "18131460377316884",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Dedicados",
+    "image_url": "https://images.pexels.com/photos/14456994/pexels-photo-14456994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-13T14:00:06.053671+00:00"
   }
 ]
