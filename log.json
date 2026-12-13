@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261029",
-    "post_type": "reel",
-    "topic": "Toque Profundo",
-    "reel_path": "reels/reel_20261029.mp4",
-    "fb_reel_id": "1825560311808990",
-    "ig_reel_id": "18104866487304456",
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": null,
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-29T15:44:11.552522+00:00"
-  },
-  {
     "post_id": "post_20261029_184458",
     "fb_post_id": "1043162839046116_1545547384286469",
     "ig_post_id": "17993405487028379",
@@ -2260,5 +2242,11 @@
     "image_url": "https://images.pexels.com/photos/210887/pexels-photo-210887.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-13T06:44:37.201741+00:00"
+  },
+  {
+    "post_id": "post_20261213_064332",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261124_225206 — not republished",
+    "executed_at": "2026-12-13T09:01:51.763080+00:00"
   }
 ]

@@ -9,7 +9,9 @@
     "The Great Wilderness",
     "Habana Abierta",
     "Los Rabanes",
-    "Anima Mundi"
+    "Anima Mundi",
+    "Zapato 3",
+    "Dedicados"
   ],
   "used_poll_indices": [
     9,
@@ -23,10 +25,10 @@
     14,
     2
   ],
-  "original_type_index": 7,
-  "last_updated": "2026-12-13T06:45:34.890303+00:00",
+  "original_type_index": 9,
+  "last_updated": "2026-12-13T09:01:26.448879+00:00",
   "post_type_index": 10,
-  "total_posts": 688,
+  "total_posts": 689,
   "used_event_indices": [
     12,
     11,
@@ -40,7 +42,6 @@
   "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "café tacvba|cover",
     "bohemia suburbana|poll",
     "hombres g|original",
     "bohemia suburbana|poll",
@@ -139,10 +140,10 @@
     "the great wilderness|poll",
     "caramelos de cianuro|original",
     "anima mundi|original",
-    "the great wilderness|poll"
+    "the great wilderness|poll",
+    "dedicados|original"
   ],
   "used_text_hashes": [
-    "9fd5408b9c1824bbe592aebd7f69c7776918f865638766a7021ab18b9566cabf",
     "9fd5408b9c1824bbe592aebd7f69c7776918f865638766a7021ab18b9566cabf",
     "7ef81f1710bf29d497dfa1fd6e4ffe7729778632c84b7c95affac407cffb2b14",
     "7ef81f1710bf29d497dfa1fd6e4ffe7729778632c84b7c95affac407cffb2b14",
@@ -341,7 +342,8 @@
     "995d10239ca222e767e4b4409c8c90838148239d5b384e9428bacf72c6b71b6b",
     "09c135b4667957709de2102c5194b3327c6b86e7473f6ce9ff869787b70374d6",
     "ce736c909f70954476c4e069e2d4b6527b28b2f3cca594f6d0489939da55864e",
-    "995d10239ca222e767e4b4409c8c90838148239d5b384e9428bacf72c6b71b6b"
+    "995d10239ca222e767e4b4409c8c90838148239d5b384e9428bacf72c6b71b6b",
+    "b892dd605597628e42f96386b76eca323c3a145a4228cc4453986430dfb4dea8"
   ],
   "last_published_id": "post_20261213_045929",
   "last_published_at": "2026-12-13T06:44:37.201741+00:00",
