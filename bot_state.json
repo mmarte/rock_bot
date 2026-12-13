@@ -5,10 +5,10 @@
     "Altazores",
     "Frágil",
     "Extremoduro",
-    "Caramelos de Cianuro"
+    "Caramelos de Cianuro",
+    "The Great Wilderness"
   ],
   "used_poll_indices": [
-    17,
     9,
     19,
     6,
@@ -17,12 +17,13 @@
     11,
     8,
     4,
-    14
+    14,
+    2
   ],
   "original_type_index": 5,
-  "last_updated": "2026-12-12T15:12:25.971819+00:00",
+  "last_updated": "2026-12-13T05:00:38.082004+00:00",
   "post_type_index": 10,
-  "total_posts": 686,
+  "total_posts": 687,
   "used_event_indices": [
     12,
     11,
@@ -33,11 +34,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "café tacvba|original",
-    "la vela puerca|poll",
     "los rabanes|original",
     "café tacvba|original",
     "café tacvba|cover",
@@ -135,11 +134,11 @@
     "altazores|youtube",
     "frágil|poll",
     "caramelos de cianuro|original",
-    "altazores|youtube"
+    "altazores|youtube",
+    "the great wilderness|poll",
+    "caramelos de cianuro|original"
   ],
   "used_text_hashes": [
-    "704414527e2bd56fd0ee471459388881ee84bb8d2bd045d795d02bb330eb28a4",
-    "704414527e2bd56fd0ee471459388881ee84bb8d2bd045d795d02bb330eb28a4",
     "10d9d52397b8a711a7b37f32d40a7630428470c05d9e3cd5ba6c5bd6eacf5e8c",
     "10d9d52397b8a711a7b37f32d40a7630428470c05d9e3cd5ba6c5bd6eacf5e8c",
     "9fd5408b9c1824bbe592aebd7f69c7776918f865638766a7021ab18b9566cabf",
@@ -337,9 +336,11 @@
     "dee2371d3c47e39d6cc3727ccc2d2f25ae54c9dd6d5b793347ccc722f8cc2cda",
     "43316d7d5f23612544916a5a11e86e1f73326fe23bb60f39f81e9f4fef189469",
     "09c135b4667957709de2102c5194b3327c6b86e7473f6ce9ff869787b70374d6",
-    "dee2371d3c47e39d6cc3727ccc2d2f25ae54c9dd6d5b793347ccc722f8cc2cda"
+    "dee2371d3c47e39d6cc3727ccc2d2f25ae54c9dd6d5b793347ccc722f8cc2cda",
+    "995d10239ca222e767e4b4409c8c90838148239d5b384e9428bacf72c6b71b6b",
+    "09c135b4667957709de2102c5194b3327c6b86e7473f6ce9ff869787b70374d6"
   ],
-  "last_published_id": "post_20261212_105456",
-  "last_published_at": "2026-12-12T15:12:09.477012+00:00",
-  "last_published_topic": "Altazores"
+  "last_published_id": "post_20261212_151123",
+  "last_published_at": "2026-12-13T05:00:03.605834+00:00",
+  "last_published_topic": "Caramelos de Cianuro"
 }

@@ -1,29 +1,5 @@
 [
   {
-    "post_id": "post_20261028_213019",
-    "fb_post_id": "1043162839046116_1544558614385346",
-    "ig_post_id": null,
-    "threads_post_id": "17914304715507368",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Zoé",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Zo%C3%A9-Album-Logo.png/330px-Zo%C3%A9-Album-Logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "status": "published",
-    "executed_at": "2026-10-28T21:31:00.885591+00:00"
-  },
-  {
-    "post_id": "post_20261029_004039",
-    "fb_post_id": "1043162839046116_1544678167706724",
-    "ig_post_id": "18122500417938038",
-    "threads_post_id": "18120843235996846",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Los Fabulosos Cadillacs",
-    "image_url": "https://img1.wsimg.com/isteam/getty/166272871",
-    "status": "published",
-    "executed_at": "2026-10-29T00:41:46.628597+00:00"
-  },
-  {
     "post_id": "post_20261029_063627",
     "fb_post_id": "1043162839046116_1544928364348371",
     "ig_post_id": "17999740398008024",
@@ -2272,5 +2248,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-13T00:45:16.114437+00:00"
+  },
+  {
+    "post_id": "post_20261212_151123",
+    "fb_post_id": "1043162839046116_1595233089317898",
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Caramelos de Cianuro",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Caramelos_de_Cianuro_at_Forum_2011.png",
+    "status": "published",
+    "executed_at": "2026-12-13T05:00:03.605834+00:00"
   }
 ]
