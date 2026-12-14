@@ -2248,5 +2248,23 @@
     "image_url": "https://images.pexels.com/photos/14456994/pexels-photo-14456994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-13T14:00:06.053671+00:00"
+  },
+  {
+    "post_id": "reel_20261214",
+    "post_type": "reel",
+    "topic": "Luis Alberto Spinetta",
+    "reel_path": "reels/reel_20261214.mp4",
+    "fb_reel_id": "1514875827173598",
+    "ig_reel_id": "18158944405529870",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-14T00:17:31.383501+00:00"
   }
 ]
