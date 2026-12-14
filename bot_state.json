@@ -2,7 +2,9 @@
   "used_bands": [
     "Octavia",
     "Revolber",
-    "Dedicados"
+    "Dedicados",
+    "Toque Profundo",
+    "Habana Abierta"
   ],
   "used_poll_indices": [
     9,
@@ -16,10 +18,10 @@
     14,
     2
   ],
-  "original_type_index": 10,
-  "last_updated": "2026-12-13T14:00:48.240454+00:00",
+  "original_type_index": 1,
+  "last_updated": "2026-12-14T06:56:25.480406+00:00",
   "post_type_index": 10,
-  "total_posts": 690,
+  "total_posts": 691,
   "used_event_indices": [
     12,
     11,
@@ -33,8 +35,6 @@
   "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "bohemia suburbana|poll",
-    "bomba estéreo|original",
     "hombres g|original",
     "maná|cover",
     "cinema|poll",
@@ -132,11 +132,11 @@
     "the great wilderness|poll",
     "dedicados|original",
     "revolber|youtube",
-    "dedicados|original"
+    "dedicados|original",
+    "habana abierta|youtube",
+    "revolber|youtube"
   ],
   "used_text_hashes": [
-    "7ef81f1710bf29d497dfa1fd6e4ffe7729778632c84b7c95affac407cffb2b14",
-    "a80bc181d92784084505138215f915fc1b1111b693f01446dba58957d00612bb",
     "a80bc181d92784084505138215f915fc1b1111b693f01446dba58957d00612bb",
     "5d2e92a19be750086a6d2a2ed55ba981d459beddf2188d1d963a509f1703a6a5",
     "5d2e92a19be750086a6d2a2ed55ba981d459beddf2188d1d963a509f1703a6a5",
@@ -334,9 +334,11 @@
     "995d10239ca222e767e4b4409c8c90838148239d5b384e9428bacf72c6b71b6b",
     "b892dd605597628e42f96386b76eca323c3a145a4228cc4453986430dfb4dea8",
     "b2483ff5d94564398bfe5d741c22811cb16f9c6ffe638f638a6e2189d7b0d824",
-    "b892dd605597628e42f96386b76eca323c3a145a4228cc4453986430dfb4dea8"
+    "b892dd605597628e42f96386b76eca323c3a145a4228cc4453986430dfb4dea8",
+    "4ff379e4003c4ca2c88e0762b372f78393797114943783c515a2dc77a285e60c",
+    "b2483ff5d94564398bfe5d741c22811cb16f9c6ffe638f638a6e2189d7b0d824"
   ],
-  "last_published_id": "post_20261213_090106",
-  "last_published_at": "2026-12-13T14:00:06.053671+00:00",
-  "last_published_topic": "Dedicados"
+  "last_published_id": "post_20261213_135922",
+  "last_published_at": "2026-12-14T06:56:12.405082+00:00",
+  "last_published_topic": "Revolber"
 }
