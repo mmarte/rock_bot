@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261030",
-    "post_type": "reel",
-    "topic": "El Tri",
-    "reel_path": "reels/reel_20261030.mp4",
-    "fb_reel_id": "1159246546760001",
-    "ig_reel_id": "18114666626270397",
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": null,
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-30T15:32:01.564654+00:00"
-  },
-  {
     "post_id": "post_20261030_182037",
     "fb_post_id": "1043162839046116_1546582860849588",
     "ig_post_id": "17897787819419468",
@@ -2254,5 +2236,17 @@
     "image_url": "https://img.youtube.com/vi/EpnqJ3Dna8c/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-14T06:56:12.405082+00:00"
+  },
+  {
+    "post_id": "post_20261214_065500",
+    "fb_post_id": "1043162839046116_1596560775851796",
+    "ig_post_id": "18137787556776814",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Habana Abierta",
+    "image_url": "https://img.youtube.com/vi/exIb2tuRYbU/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-14T09:24:49.442460+00:00"
   }
 ]

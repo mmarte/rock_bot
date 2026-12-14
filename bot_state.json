@@ -4,7 +4,8 @@
     "Revolber",
     "Dedicados",
     "Toque Profundo",
-    "Habana Abierta"
+    "Habana Abierta",
+    "Amen"
   ],
   "used_poll_indices": [
     9,
@@ -18,10 +19,10 @@
     14,
     2
   ],
-  "original_type_index": 1,
-  "last_updated": "2026-12-14T06:56:25.480406+00:00",
+  "original_type_index": 2,
+  "last_updated": "2026-12-14T09:25:06.025888+00:00",
   "post_type_index": 10,
-  "total_posts": 691,
+  "total_posts": 692,
   "used_event_indices": [
     12,
     11,
@@ -32,11 +33,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "hombres g|original",
-    "maná|cover",
     "cinema|poll",
     "malacates trébol shop|poll",
     "cinema|poll",
@@ -134,11 +133,11 @@
     "revolber|youtube",
     "dedicados|original",
     "habana abierta|youtube",
-    "revolber|youtube"
+    "revolber|youtube",
+    "amen|original",
+    "habana abierta|youtube"
   ],
   "used_text_hashes": [
-    "a80bc181d92784084505138215f915fc1b1111b693f01446dba58957d00612bb",
-    "5d2e92a19be750086a6d2a2ed55ba981d459beddf2188d1d963a509f1703a6a5",
     "5d2e92a19be750086a6d2a2ed55ba981d459beddf2188d1d963a509f1703a6a5",
     "c5c2b9ea4e43c4e127c5af0e1e1ef5df0eb64bd9941946f98da2e8e8931e520e",
     "c5c2b9ea4e43c4e127c5af0e1e1ef5df0eb64bd9941946f98da2e8e8931e520e",
@@ -336,9 +335,11 @@
     "b2483ff5d94564398bfe5d741c22811cb16f9c6ffe638f638a6e2189d7b0d824",
     "b892dd605597628e42f96386b76eca323c3a145a4228cc4453986430dfb4dea8",
     "4ff379e4003c4ca2c88e0762b372f78393797114943783c515a2dc77a285e60c",
-    "b2483ff5d94564398bfe5d741c22811cb16f9c6ffe638f638a6e2189d7b0d824"
+    "b2483ff5d94564398bfe5d741c22811cb16f9c6ffe638f638a6e2189d7b0d824",
+    "2e9ac295800bbfcb4b35e2cce004d99840c4507519b46eac17dbbb94c7681267",
+    "4ff379e4003c4ca2c88e0762b372f78393797114943783c515a2dc77a285e60c"
   ],
-  "last_published_id": "post_20261213_135922",
-  "last_published_at": "2026-12-14T06:56:12.405082+00:00",
-  "last_published_topic": "Revolber"
+  "last_published_id": "post_20261214_065500",
+  "last_published_at": "2026-12-14T09:24:49.442460+00:00",
+  "last_published_topic": "Habana Abierta"
 }
