@@ -2248,5 +2248,23 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Banda_nacional_Amen_en_el_Acustirock.jpg",
     "status": "published",
     "executed_at": "2026-12-14T15:01:54.287236+00:00"
+  },
+  {
+    "post_id": "reel_20261215",
+    "post_type": "reel",
+    "topic": "Los de Abajo",
+    "reel_path": "reels/reel_20261215.mp4",
+    "fb_reel_id": "2203241920271664",
+    "ig_reel_id": null,
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 15728640: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-15T05:48:44.032242+00:00"
   }
 ]
