@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261031_062535",
-    "fb_post_id": "1043162839046116_1547053480802526",
-    "ig_post_id": "18169783669468864",
-    "threads_post_id": "18131951218827872",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Aterciopelados",
-    "image_url": "https://img.youtube.com/vi/kaJ-FQ0_ksg/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-10-31T06:26:20.872052+00:00"
-  },
-  {
     "post_id": "reel_20261031",
     "post_type": "reel",
     "topic": "Enanitos Verdes",
@@ -2254,5 +2242,17 @@
     "image_url": "https://img.youtube.com/vi/ZQR1ZoHuLWg/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-15T10:27:12.911955+00:00"
+  },
+  {
+    "post_id": "post_20261215_102632",
+    "fb_post_id": "1043162839046116_1597926232381917",
+    "ig_post_id": "18116398655184135",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Altazores",
+    "image_url": "https://images.pexels.com/photos/2601191/pexels-photo-2601191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-15T13:09:45.071244+00:00"
   }
 ]
