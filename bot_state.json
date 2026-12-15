@@ -7,7 +7,8 @@
     "Habana Abierta",
     "Amen",
     "Desorden Público",
-    "Evolución"
+    "Evolución",
+    "Altazores"
   ],
   "used_poll_indices": [
     9,
@@ -21,10 +22,10 @@
     14,
     2
   ],
-  "original_type_index": 2,
-  "last_updated": "2026-12-14T15:02:30.789621+00:00",
+  "original_type_index": 3,
+  "last_updated": "2026-12-15T10:27:32.210758+00:00",
   "post_type_index": 10,
-  "total_posts": 693,
+  "total_posts": 694,
   "used_event_indices": [
     12,
     11,
@@ -35,11 +36,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "cinema|poll",
-    "enrique bunbury|cover",
     "malacates trébol shop|poll",
     "savage|original",
     "café tacvba|cover",
@@ -137,11 +136,11 @@
     "amen|original",
     "habana abierta|youtube",
     "evolución|youtube",
-    "amen|original"
+    "amen|original",
+    "altazores|original",
+    "evolución|youtube"
   ],
   "used_text_hashes": [
-    "c5c2b9ea4e43c4e127c5af0e1e1ef5df0eb64bd9941946f98da2e8e8931e520e",
-    "3276bee744c1002f9d8f10505df64d8c405decaeea83c2eaf89f779d088b9501",
     "3276bee744c1002f9d8f10505df64d8c405decaeea83c2eaf89f779d088b9501",
     "3b8feed796f7fe3625b94887303f8d8606119bcdd5631b3c7e338c3d7b01d634",
     "aa5030f9b99789bba73005389cfff429b5ce5d2fd98ba9c4fa50416be83b5273",
@@ -339,9 +338,11 @@
     "2e9ac295800bbfcb4b35e2cce004d99840c4507519b46eac17dbbb94c7681267",
     "4ff379e4003c4ca2c88e0762b372f78393797114943783c515a2dc77a285e60c",
     "91e072f98d74c588419540fee2591b60430567ebf094506d0422805251b0c57f",
-    "2e9ac295800bbfcb4b35e2cce004d99840c4507519b46eac17dbbb94c7681267"
+    "2e9ac295800bbfcb4b35e2cce004d99840c4507519b46eac17dbbb94c7681267",
+    "5a878b579245162817630f87c24e01e944efd10263f3a506c9953e1f11e09448",
+    "91e072f98d74c588419540fee2591b60430567ebf094506d0422805251b0c57f"
   ],
-  "last_published_id": "post_20261214_092419",
-  "last_published_at": "2026-12-14T15:01:54.287236+00:00",
-  "last_published_topic": "Amen"
+  "last_published_id": "post_20261214_150111",
+  "last_published_at": "2026-12-15T10:27:12.911955+00:00",
+  "last_published_topic": "Evolución"
 }
