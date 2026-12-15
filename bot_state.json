@@ -9,10 +9,13 @@
     "Desorden Público",
     "Evolución",
     "Altazores",
-    "Alux Nahual"
+    "Alux Nahual",
+    "Flou",
+    "Malpaís",
+    "Los Rodríguez",
+    "Café Tacvba"
   ],
   "used_poll_indices": [
-    9,
     19,
     6,
     5,
@@ -21,12 +24,13 @@
     8,
     4,
     14,
-    2
+    2,
+    17
   ],
   "original_type_index": 3,
-  "last_updated": "2026-12-15T13:10:33.444257+00:00",
+  "last_updated": "2026-12-15T15:20:51.882257+00:00",
   "post_type_index": 10,
-  "total_posts": 695,
+  "total_posts": 696,
   "used_event_indices": [
     12,
     11,
@@ -37,11 +41,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "café tacvba|cover",
-    "toque profundo|poll",
     "los piojos|original",
     "zapato 3|original",
     "revolber|poll",
@@ -139,11 +141,11 @@
     "altazores|original",
     "evolución|youtube",
     "alux nahual|youtube",
-    "altazores|original"
+    "altazores|original",
+    "café tacvba|cover",
+    "alux nahual|youtube"
   ],
   "used_text_hashes": [
-    "aa5030f9b99789bba73005389cfff429b5ce5d2fd98ba9c4fa50416be83b5273",
-    "aa5030f9b99789bba73005389cfff429b5ce5d2fd98ba9c4fa50416be83b5273",
     "f3d00a2bded552ef64cfb25d9d1fafadc159d81989432edfaa8da67a8af2fb89",
     "f3d00a2bded552ef64cfb25d9d1fafadc159d81989432edfaa8da67a8af2fb89",
     "3d43eca330808e07b5acfee148970ebd851d5db5acd75d04776a6438cf13ac71",
@@ -341,9 +343,11 @@
     "5a878b579245162817630f87c24e01e944efd10263f3a506c9953e1f11e09448",
     "91e072f98d74c588419540fee2591b60430567ebf094506d0422805251b0c57f",
     "068d8358b2ca06641c18f3e098e88897d7967cbd6507438e5520cb7d41b3499f",
-    "5a878b579245162817630f87c24e01e944efd10263f3a506c9953e1f11e09448"
+    "5a878b579245162817630f87c24e01e944efd10263f3a506c9953e1f11e09448",
+    "d624eaa8c8553c0269581c95ae3ee8510b514799d5baecac8664d6710e80308f",
+    "068d8358b2ca06641c18f3e098e88897d7967cbd6507438e5520cb7d41b3499f"
   ],
-  "last_published_id": "post_20261215_102632",
-  "last_published_at": "2026-12-15T13:09:45.071244+00:00",
-  "last_published_topic": "Altazores"
+  "last_published_id": "post_20261215_130911",
+  "last_published_at": "2026-12-15T15:20:29.956353+00:00",
+  "last_published_topic": "Alux Nahual"
 }

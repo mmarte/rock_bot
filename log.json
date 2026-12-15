@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261031",
-    "post_type": "reel",
-    "topic": "Enanitos Verdes",
-    "reel_path": "reels/reel_20261031.mp4",
-    "fb_reel_id": "1112021761535206",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-10-31T14:59:57.403329+00:00"
-  },
-  {
     "post_id": "post_20261031_172733",
     "fb_post_id": "1043162839046116_1547570964084111",
     "ig_post_id": "17921984499453130",
@@ -2254,5 +2236,17 @@
     "image_url": "https://images.pexels.com/photos/2601191/pexels-photo-2601191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-15T13:09:45.071244+00:00"
+  },
+  {
+    "post_id": "post_20261215_130911",
+    "fb_post_id": "1043162839046116_1598058789035328",
+    "ig_post_id": "18091134464709199",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Alux Nahual",
+    "image_url": "https://img.youtube.com/vi/sq8R-dLqLsg/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-15T15:20:29.956353+00:00"
   }
 ]
