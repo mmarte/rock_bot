@@ -1,22 +1,11 @@
 {
   "used_bands": [
-    "Octavia",
     "Revolber",
-    "Dedicados",
-    "Toque Profundo",
-    "Habana Abierta",
-    "Amen",
-    "Desorden Público",
-    "Evolución",
-    "Altazores",
-    "Alux Nahual",
-    "Flou",
-    "Malpaís",
-    "Los Rodríguez",
+    "Líbido",
+    "Los Chicos",
     "Café Tacvba"
   ],
   "used_poll_indices": [
-    19,
     6,
     5,
     10,
@@ -25,12 +14,13 @@
     4,
     14,
     2,
-    17
+    17,
+    15
   ],
   "original_type_index": 3,
-  "last_updated": "2026-12-15T15:20:51.882257+00:00",
+  "last_updated": "2026-12-15T19:56:18.413971+00:00",
   "post_type_index": 10,
-  "total_posts": 696,
+  "total_posts": 697,
   "used_event_indices": [
     12,
     11,
@@ -41,11 +31,9 @@
     30,
     23
   ],
-  "last_post_type": "cover",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "los piojos|original",
-    "zapato 3|original",
     "revolber|poll",
     "habana abierta|original",
     "revolber|poll",
@@ -143,11 +131,11 @@
     "alux nahual|youtube",
     "altazores|original",
     "café tacvba|cover",
-    "alux nahual|youtube"
+    "alux nahual|youtube",
+    "los chicos|youtube",
+    "café tacvba|cover"
   ],
   "used_text_hashes": [
-    "f3d00a2bded552ef64cfb25d9d1fafadc159d81989432edfaa8da67a8af2fb89",
-    "f3d00a2bded552ef64cfb25d9d1fafadc159d81989432edfaa8da67a8af2fb89",
     "3d43eca330808e07b5acfee148970ebd851d5db5acd75d04776a6438cf13ac71",
     "4b62994b1010d5f606328f4b34d3b63b57307ea2d7b8bc09e1eff039253908db",
     "4b62994b1010d5f606328f4b34d3b63b57307ea2d7b8bc09e1eff039253908db",
@@ -345,9 +333,11 @@
     "068d8358b2ca06641c18f3e098e88897d7967cbd6507438e5520cb7d41b3499f",
     "5a878b579245162817630f87c24e01e944efd10263f3a506c9953e1f11e09448",
     "d624eaa8c8553c0269581c95ae3ee8510b514799d5baecac8664d6710e80308f",
-    "068d8358b2ca06641c18f3e098e88897d7967cbd6507438e5520cb7d41b3499f"
+    "068d8358b2ca06641c18f3e098e88897d7967cbd6507438e5520cb7d41b3499f",
+    "3cb2ff40a0c1a2d6f7784b47bc09812868864467d3736b4d268db3f3fa6f2ad7",
+    "d624eaa8c8553c0269581c95ae3ee8510b514799d5baecac8664d6710e80308f"
   ],
-  "last_published_id": "post_20261215_130911",
-  "last_published_at": "2026-12-15T15:20:29.956353+00:00",
-  "last_published_topic": "Alux Nahual"
+  "last_published_id": "post_20261215_151937",
+  "last_published_at": "2026-12-15T19:55:51.460618+00:00",
+  "last_published_topic": "Café Tacvba"
 }

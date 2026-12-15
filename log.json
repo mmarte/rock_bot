@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261031_172733",
-    "fb_post_id": "1043162839046116_1547570964084111",
-    "ig_post_id": "17921984499453130",
-    "threads_post_id": "17935904631142512",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Habana Abierta",
-    "image_url": "https://www.sodastereo.com/img/image_src.jpg",
-    "status": "published",
-    "executed_at": "2026-10-31T17:28:07.845146+00:00"
-  },
-  {
     "post_id": "post_20261031_235915",
     "fb_post_id": "1043162839046116_1547824284058779",
     "ig_post_id": "18127616507302038",
@@ -2248,5 +2236,17 @@
     "image_url": "https://img.youtube.com/vi/sq8R-dLqLsg/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-15T15:20:29.956353+00:00"
+  },
+  {
+    "post_id": "post_20261215_151937",
+    "fb_post_id": "1043162839046116_1598318995675974",
+    "ig_post_id": "18127238279318267",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "cover",
+    "topic": "Café Tacvba",
+    "image_url": "https://img.youtube.com/vi/3-iLnp_GbUI/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-15T19:55:51.460618+00:00"
   }
 ]
