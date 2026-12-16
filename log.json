@@ -1,29 +1,5 @@
 [
   {
-    "post_id": "post_20261102_065906",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261031_172733 — not republished",
-    "executed_at": "2026-11-02T06:59:57.848638+00:00"
-  },
-  {
-    "post_id": "reel_20261102",
-    "post_type": "reel",
-    "topic": "Babasónicos",
-    "reel_path": "reels/reel_20261102.mp4",
-    "fb_reel_id": "1584306690113505",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-11-02T18:58:46.560786+00:00"
-  },
-  {
     "post_id": "post_20261102_220134",
     "fb_post_id": "1043162839046116_1549842163856991",
     "ig_post_id": "17870394621660339",
@@ -2284,5 +2260,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-16T19:15:17.258159+00:00"
+  },
+  {
+    "post_id": "post_20261216_115945",
+    "fb_post_id": "1043162839046116_1599464515561422",
+    "ig_post_id": "18024951080732022",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "cover",
+    "topic": "Maná",
+    "image_url": "https://img.youtube.com/vi/B64Hp96p3Cc/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-16T21:30:14.773593+00:00"
   }
 ]
