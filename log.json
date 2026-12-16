@@ -1,11 +1,5 @@
 [
   {
-    "post_id": "post_20261101_181244",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20260921_182416 — not republished",
-    "executed_at": "2026-11-01T18:13:43.161664+00:00"
-  },
-  {
     "post_id": "post_20261101_205656",
     "fb_post_id": "1043162839046116_1548771157297425",
     "ig_post_id": "18112099361592396",
@@ -2254,5 +2248,17 @@
     "image_url": "https://img.youtube.com/vi/T5YO0iPA10k/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-16T06:14:34.719434+00:00"
+  },
+  {
+    "post_id": "post_20261216_061340",
+    "fb_post_id": "1043162839046116_1598787542295786",
+    "ig_post_id": "17887921500529438",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Kraken",
+    "image_url": "https://img.youtube.com/vi/DQUyzTDmAj0/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-16T07:52:54.503300+00:00"
   }
 ]

@@ -6,10 +6,11 @@
     "Café Tacvba",
     "Malacates Trébol Shop",
     "Dedicados",
-    "Kraken"
+    "Kraken",
+    "Cascomar",
+    "Bohemia Suburbana"
   ],
   "used_poll_indices": [
-    5,
     10,
     11,
     8,
@@ -18,12 +19,13 @@
     2,
     17,
     15,
-    1
+    1,
+    16
   ],
   "original_type_index": 4,
-  "last_updated": "2026-12-16T06:14:57.567152+00:00",
+  "last_updated": "2026-12-16T07:53:11.210042+00:00",
   "post_type_index": 10,
-  "total_posts": 698,
+  "total_posts": 699,
   "used_event_indices": [
     12,
     11,
@@ -37,8 +39,6 @@
   "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "revolber|poll",
-    "alux nahual|original",
     "la cuneta son machín|original",
     "soda stereo|cover",
     "habana abierta|original",
@@ -136,11 +136,11 @@
     "los chicos|youtube",
     "café tacvba|cover",
     "kraken|youtube",
-    "los chicos|youtube"
+    "los chicos|youtube",
+    "bohemia suburbana|youtube",
+    "kraken|youtube"
   ],
   "used_text_hashes": [
-    "4b62994b1010d5f606328f4b34d3b63b57307ea2d7b8bc09e1eff039253908db",
-    "f11a8416516f788a515d6c189b5bf01803c3ebc29c058e63b6feac24d122c7f3",
     "c78c8adfcf5f2756f9e626623942f986107e3944b69c77f978c3379493627510",
     "c78c8adfcf5f2756f9e626623942f986107e3944b69c77f978c3379493627510",
     "bfe11acfb6427f23be3f14fbb5829a685b7b58c17996d99a22ec3dc9d268ac3c",
@@ -338,9 +338,11 @@
     "3cb2ff40a0c1a2d6f7784b47bc09812868864467d3736b4d268db3f3fa6f2ad7",
     "d624eaa8c8553c0269581c95ae3ee8510b514799d5baecac8664d6710e80308f",
     "7298a771c7299f377d5fa50e29e6b471aff13fd35e2b95f8232cc4f8a689ac5d",
-    "3cb2ff40a0c1a2d6f7784b47bc09812868864467d3736b4d268db3f3fa6f2ad7"
+    "3cb2ff40a0c1a2d6f7784b47bc09812868864467d3736b4d268db3f3fa6f2ad7",
+    "16d6ff4b84ddfc0b2c545121d09b37b45196410e0b9f76e6e418cf272995cdf0",
+    "7298a771c7299f377d5fa50e29e6b471aff13fd35e2b95f8232cc4f8a689ac5d"
   ],
-  "last_published_id": "post_20261215_195507",
-  "last_published_at": "2026-12-16T06:14:34.719434+00:00",
-  "last_published_topic": "Los Chicos"
+  "last_published_id": "post_20261216_061340",
+  "last_published_at": "2026-12-16T07:52:54.503300+00:00",
+  "last_published_topic": "Kraken"
 }
