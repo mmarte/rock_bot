@@ -8,7 +8,9 @@
     "Dedicados",
     "Kraken",
     "Cascomar",
-    "Bohemia Suburbana"
+    "Bohemia Suburbana",
+    "Toque Profundo",
+    "La Vela Puerca"
   ],
   "used_poll_indices": [
     10,
@@ -23,9 +25,9 @@
     16
   ],
   "original_type_index": 4,
-  "last_updated": "2026-12-16T07:53:11.210042+00:00",
+  "last_updated": "2026-12-16T09:29:17.490295+00:00",
   "post_type_index": 10,
-  "total_posts": 699,
+  "total_posts": 700,
   "used_event_indices": [
     12,
     11,
@@ -39,8 +41,6 @@
   "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "la cuneta son machín|original",
-    "soda stereo|cover",
     "habana abierta|original",
     "fito páez|poll",
     "el tri|poll",
@@ -138,11 +138,11 @@
     "kraken|youtube",
     "los chicos|youtube",
     "bohemia suburbana|youtube",
-    "kraken|youtube"
+    "kraken|youtube",
+    "la vela puerca|youtube",
+    "bohemia suburbana|youtube"
   ],
   "used_text_hashes": [
-    "c78c8adfcf5f2756f9e626623942f986107e3944b69c77f978c3379493627510",
-    "c78c8adfcf5f2756f9e626623942f986107e3944b69c77f978c3379493627510",
     "bfe11acfb6427f23be3f14fbb5829a685b7b58c17996d99a22ec3dc9d268ac3c",
     "bfe11acfb6427f23be3f14fbb5829a685b7b58c17996d99a22ec3dc9d268ac3c",
     "828abd0a5305b794dcebdd2fb109391959c3eb8e55dc6830c53b444c6610283d",
@@ -340,9 +340,11 @@
     "7298a771c7299f377d5fa50e29e6b471aff13fd35e2b95f8232cc4f8a689ac5d",
     "3cb2ff40a0c1a2d6f7784b47bc09812868864467d3736b4d268db3f3fa6f2ad7",
     "16d6ff4b84ddfc0b2c545121d09b37b45196410e0b9f76e6e418cf272995cdf0",
-    "7298a771c7299f377d5fa50e29e6b471aff13fd35e2b95f8232cc4f8a689ac5d"
+    "7298a771c7299f377d5fa50e29e6b471aff13fd35e2b95f8232cc4f8a689ac5d",
+    "d0caee075ee3699434c4920e690d3d8686059e8090005a13ef9789586a312e65",
+    "16d6ff4b84ddfc0b2c545121d09b37b45196410e0b9f76e6e418cf272995cdf0"
   ],
-  "last_published_id": "post_20261216_061340",
-  "last_published_at": "2026-12-16T07:52:54.503300+00:00",
-  "last_published_topic": "Kraken"
+  "last_published_id": "post_20261216_075211",
+  "last_published_at": "2026-12-16T09:28:54.857346+00:00",
+  "last_published_topic": "Bohemia Suburbana"
 }

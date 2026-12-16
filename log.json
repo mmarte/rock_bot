@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261101_205656",
-    "fb_post_id": "1043162839046116_1548771157297425",
-    "ig_post_id": "18112099361592396",
-    "threads_post_id": "18641975092019036",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Cecilia & The Argonauts",
-    "image_url": "https://www.sodastereo.com/img/image_src.jpg",
-    "status": "published",
-    "executed_at": "2026-11-01T20:57:28.653405+00:00"
-  },
-  {
     "post_id": "post_20261102_002350",
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261031_003146 — not republished",
@@ -2260,5 +2248,17 @@
     "image_url": "https://img.youtube.com/vi/DQUyzTDmAj0/hqdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-16T07:52:54.503300+00:00"
+  },
+  {
+    "post_id": "post_20261216_075211",
+    "fb_post_id": "1043162839046116_1598864432288097",
+    "ig_post_id": "18005405055010659",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Bohemia Suburbana",
+    "image_url": "https://img.youtube.com/vi/Sybjw3d07wI/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-16T09:28:54.857346+00:00"
   }
 ]
