@@ -3,10 +3,12 @@
     "Revolber",
     "Líbido",
     "Los Chicos",
-    "Café Tacvba"
+    "Café Tacvba",
+    "Malacates Trébol Shop",
+    "Dedicados",
+    "Kraken"
   ],
   "used_poll_indices": [
-    6,
     5,
     10,
     11,
@@ -15,12 +17,13 @@
     14,
     2,
     17,
-    15
+    15,
+    1
   ],
-  "original_type_index": 3,
-  "last_updated": "2026-12-15T19:56:18.413971+00:00",
+  "original_type_index": 4,
+  "last_updated": "2026-12-16T06:14:57.567152+00:00",
   "post_type_index": 10,
-  "total_posts": 697,
+  "total_posts": 698,
   "used_event_indices": [
     12,
     11,
@@ -34,8 +37,6 @@
   "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "revolber|poll",
-    "habana abierta|original",
     "revolber|poll",
     "alux nahual|original",
     "la cuneta son machín|original",
@@ -133,11 +134,11 @@
     "café tacvba|cover",
     "alux nahual|youtube",
     "los chicos|youtube",
-    "café tacvba|cover"
+    "café tacvba|cover",
+    "kraken|youtube",
+    "los chicos|youtube"
   ],
   "used_text_hashes": [
-    "3d43eca330808e07b5acfee148970ebd851d5db5acd75d04776a6438cf13ac71",
-    "4b62994b1010d5f606328f4b34d3b63b57307ea2d7b8bc09e1eff039253908db",
     "4b62994b1010d5f606328f4b34d3b63b57307ea2d7b8bc09e1eff039253908db",
     "f11a8416516f788a515d6c189b5bf01803c3ebc29c058e63b6feac24d122c7f3",
     "c78c8adfcf5f2756f9e626623942f986107e3944b69c77f978c3379493627510",
@@ -335,9 +336,11 @@
     "d624eaa8c8553c0269581c95ae3ee8510b514799d5baecac8664d6710e80308f",
     "068d8358b2ca06641c18f3e098e88897d7967cbd6507438e5520cb7d41b3499f",
     "3cb2ff40a0c1a2d6f7784b47bc09812868864467d3736b4d268db3f3fa6f2ad7",
-    "d624eaa8c8553c0269581c95ae3ee8510b514799d5baecac8664d6710e80308f"
+    "d624eaa8c8553c0269581c95ae3ee8510b514799d5baecac8664d6710e80308f",
+    "7298a771c7299f377d5fa50e29e6b471aff13fd35e2b95f8232cc4f8a689ac5d",
+    "3cb2ff40a0c1a2d6f7784b47bc09812868864467d3736b4d268db3f3fa6f2ad7"
   ],
-  "last_published_id": "post_20261215_151937",
-  "last_published_at": "2026-12-15T19:55:51.460618+00:00",
-  "last_published_topic": "Café Tacvba"
+  "last_published_id": "post_20261215_195507",
+  "last_published_at": "2026-12-16T06:14:34.719434+00:00",
+  "last_published_topic": "Los Chicos"
 }
