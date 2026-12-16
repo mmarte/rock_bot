@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261102_220134",
-    "fb_post_id": "1043162839046116_1549842163856991",
-    "ig_post_id": "17870394621660339",
-    "threads_post_id": "18665119411016285",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Black Guayaba",
-    "image_url": "https://images.pexels.com/photos/10293280/pexels-photo-10293280.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-11-02T22:02:12.063560+00:00"
-  },
-  {
     "post_id": "post_20261102_234724",
     "fb_post_id": "1043162839046116_1549904110517463",
     "ig_post_id": "18081308150743708",
@@ -2272,5 +2260,17 @@
     "image_url": "https://img.youtube.com/vi/B64Hp96p3Cc/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-16T21:30:14.773593+00:00"
+  },
+  {
+    "post_id": "post_20261216_212945",
+    "fb_post_id": "1043162839046116_1599532478887959",
+    "ig_post_id": "18113685713213766",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Aguaturbia",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aguaturbia_20180127_154104.jpg",
+    "status": "published",
+    "executed_at": "2026-12-16T23:21:06.873876+00:00"
   }
 ]
