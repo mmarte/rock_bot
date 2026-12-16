@@ -1,11 +1,5 @@
 [
   {
-    "post_id": "post_20261102_002350",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261031_003146 — not republished",
-    "executed_at": "2026-11-02T00:24:47.264368+00:00"
-  },
-  {
     "post_id": "post_20261102_065906",
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261031_172733 — not republished",
@@ -2260,5 +2254,17 @@
     "image_url": "https://img.youtube.com/vi/Sybjw3d07wI/hqdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-16T09:28:54.857346+00:00"
+  },
+  {
+    "post_id": "post_20261216_092805",
+    "fb_post_id": "1043162839046116_1598993325608541",
+    "ig_post_id": "18582644938073885",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "La Vela Puerca",
+    "image_url": "https://img.youtube.com/vi/dDsed9Bj8tg/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-16T12:00:57.742863+00:00"
   }
 ]

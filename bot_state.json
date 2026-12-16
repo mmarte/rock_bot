@@ -10,10 +10,13 @@
     "Cascomar",
     "Bohemia Suburbana",
     "Toque Profundo",
-    "La Vela Puerca"
+    "La Vela Puerca",
+    "Fiel a la Vega",
+    "Octavia",
+    "Flou",
+    "Maná"
   ],
   "used_poll_indices": [
-    10,
     11,
     8,
     4,
@@ -22,12 +25,13 @@
     17,
     15,
     1,
-    16
+    16,
+    5
   ],
-  "original_type_index": 4,
-  "last_updated": "2026-12-16T09:29:17.490295+00:00",
+  "original_type_index": 5,
+  "last_updated": "2026-12-16T12:01:13.021648+00:00",
   "post_type_index": 10,
-  "total_posts": 700,
+  "total_posts": 701,
   "used_event_indices": [
     12,
     11,
@@ -38,11 +42,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "habana abierta|original",
-    "fito páez|poll",
     "el tri|poll",
     "fito páez|poll",
     "burbles|youtube",
@@ -140,11 +142,11 @@
     "bohemia suburbana|youtube",
     "kraken|youtube",
     "la vela puerca|youtube",
-    "bohemia suburbana|youtube"
+    "bohemia suburbana|youtube",
+    "maná|cover",
+    "la vela puerca|youtube"
   ],
   "used_text_hashes": [
-    "bfe11acfb6427f23be3f14fbb5829a685b7b58c17996d99a22ec3dc9d268ac3c",
-    "bfe11acfb6427f23be3f14fbb5829a685b7b58c17996d99a22ec3dc9d268ac3c",
     "828abd0a5305b794dcebdd2fb109391959c3eb8e55dc6830c53b444c6610283d",
     "828abd0a5305b794dcebdd2fb109391959c3eb8e55dc6830c53b444c6610283d",
     "f6c89434e35343482c307a4ddd3e54f36b1f676679f42f7d7f8100529317c3f7",
@@ -342,9 +344,11 @@
     "16d6ff4b84ddfc0b2c545121d09b37b45196410e0b9f76e6e418cf272995cdf0",
     "7298a771c7299f377d5fa50e29e6b471aff13fd35e2b95f8232cc4f8a689ac5d",
     "d0caee075ee3699434c4920e690d3d8686059e8090005a13ef9789586a312e65",
-    "16d6ff4b84ddfc0b2c545121d09b37b45196410e0b9f76e6e418cf272995cdf0"
+    "16d6ff4b84ddfc0b2c545121d09b37b45196410e0b9f76e6e418cf272995cdf0",
+    "16001f7c7630d32387e4ac2195a68f75d9058d7b116e5f9c0239c2a9b09a2d4f",
+    "d0caee075ee3699434c4920e690d3d8686059e8090005a13ef9789586a312e65"
   ],
-  "last_published_id": "post_20261216_075211",
-  "last_published_at": "2026-12-16T09:28:54.857346+00:00",
-  "last_published_topic": "Bohemia Suburbana"
+  "last_published_id": "post_20261216_092805",
+  "last_published_at": "2026-12-16T12:00:57.742863+00:00",
+  "last_published_topic": "La Vela Puerca"
 }
