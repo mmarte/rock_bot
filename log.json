@@ -2248,5 +2248,23 @@
     "image_url": "https://img.youtube.com/vi/3-iLnp_GbUI/hqdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-15T19:55:51.460618+00:00"
+  },
+  {
+    "post_id": "reel_20261216",
+    "post_type": "reel",
+    "topic": "Jarabe de Palo",
+    "reel_path": "reels/reel_20261216.mp4",
+    "fb_reel_id": "1815545132850932",
+    "ig_reel_id": "18002869830021643",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-16T04:02:26.114909+00:00"
   }
 ]
