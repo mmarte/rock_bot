@@ -2266,5 +2266,23 @@
     "image_url": "https://img.youtube.com/vi/dDsed9Bj8tg/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-16T12:00:57.742863+00:00"
+  },
+  {
+    "post_id": "reel_20261216",
+    "post_type": "reel",
+    "topic": "Zoé",
+    "reel_path": "reels/reel_20261216.mp4",
+    "fb_reel_id": "2467572413773807",
+    "ig_reel_id": "17911331679603560",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-16T19:15:17.258159+00:00"
   }
 ]
