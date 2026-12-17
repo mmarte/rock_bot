@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261103_072140",
-    "fb_post_id": "1043162839046116_1550210997153441",
-    "ig_post_id": "18130552408869955",
-    "threads_post_id": "18639925177037238",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Caifanes",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/MX_TV_CAIFANES_Z%C3%93CALO_%2838305781132%29.jpg",
-    "status": "published",
-    "executed_at": "2026-11-03T07:22:20.528142+00:00"
-  },
-  {
     "post_id": "reel_20261103",
     "post_type": "reel",
     "topic": "Radio Futura",
@@ -2266,5 +2254,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261102_220134 — not republished",
     "executed_at": "2026-12-17T01:45:30.722400+00:00"
+  },
+  {
+    "post_id": "post_20261217_014440",
+    "fb_post_id": "1043162839046116_1599852295522644",
+    "ig_post_id": "18391600906228147",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Héroes del Silencio",
+    "image_url": "https://img.youtube.com/vi/Y6kxJNJkV3s/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-17T06:46:31.725039+00:00"
   }
 ]
