@@ -2266,5 +2266,23 @@
     "image_url": "https://img.youtube.com/vi/Y6kxJNJkV3s/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-17T06:46:31.725039+00:00"
+  },
+  {
+    "post_id": "reel_20261217",
+    "post_type": "reel",
+    "topic": "Los Tres",
+    "reel_path": "reels/reel_20261217.mp4",
+    "fb_reel_id": "912428598595373",
+    "ig_reel_id": "17995005243119254",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-17T15:30:13.737724+00:00"
   }
 ]
