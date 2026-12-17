@@ -1,6 +1,5 @@
 {
   "used_bands": [
-    "Revolber",
     "Líbido",
     "Los Chicos",
     "Café Tacvba",
@@ -18,7 +17,9 @@
     "Aguaturbia",
     "Caifanes",
     "La Máquina Camaleón",
-    "Black Guayaba"
+    "Black Guayaba",
+    "Alux Nahual",
+    "Héroes del Silencio"
   ],
   "used_poll_indices": [
     11,
@@ -32,10 +33,10 @@
     16,
     5
   ],
-  "original_type_index": 8,
-  "last_updated": "2026-12-16T23:21:53.707799+00:00",
+  "original_type_index": 9,
+  "last_updated": "2026-12-17T01:45:05.223951+00:00",
   "post_type_index": 10,
-  "total_posts": 703,
+  "total_posts": 704,
   "used_event_indices": [
     12,
     11,
@@ -46,10 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "concert",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "rucks parker|original",
     "burbles|youtube",
     "café tacvba|cover",
     "rucks parker|original",
@@ -148,10 +148,10 @@
     "aguaturbia|original",
     "maná|cover",
     "black guayaba|original",
-    "aguaturbia|original"
+    "aguaturbia|original",
+    "héroes del silencio|youtube"
   ],
   "used_text_hashes": [
-    "be84c0df4154c623564c0e6f743525a64fe005e086c1ad2b5e2b3281e9a76f71",
     "be84c0df4154c623564c0e6f743525a64fe005e086c1ad2b5e2b3281e9a76f71",
     "9a3f1432754598338fcc2f77cc70ac79c974a06da1f21666f5e3585977c513a2",
     "f6c89434e35343482c307a4ddd3e54f36b1f676679f42f7d7f8100529317c3f7",
@@ -350,7 +350,8 @@
     "6b28fcc0145e0e5c99b4159115ffce6ca1204dea7c97b762e13ba88c56289b2b",
     "16001f7c7630d32387e4ac2195a68f75d9058d7b116e5f9c0239c2a9b09a2d4f",
     "dcaaee2f1c575b4f999116e7e6ec2570d45ee613396dca0c69591844757ba9b6",
-    "6b28fcc0145e0e5c99b4159115ffce6ca1204dea7c97b762e13ba88c56289b2b"
+    "6b28fcc0145e0e5c99b4159115ffce6ca1204dea7c97b762e13ba88c56289b2b",
+    "1822949650599942b58ef3840cd902953f8ddf54c8399619e06dc90f06f15586"
   ],
   "last_published_id": "post_20261216_212945",
   "last_published_at": "2026-12-16T23:21:06.873876+00:00",

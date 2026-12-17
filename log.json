@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261102_234724",
-    "fb_post_id": "1043162839046116_1549904110517463",
-    "ig_post_id": "18081308150743708",
-    "threads_post_id": "17912752242510383",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Los Chicos",
-    "image_url": "https://images.pexels.com/photos/32447923/pexels-photo-32447923.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-11-02T23:47:57.132968+00:00"
-  },
-  {
     "post_id": "post_20261103_072140",
     "fb_post_id": "1043162839046116_1550210997153441",
     "ig_post_id": "18130552408869955",
@@ -2272,5 +2260,11 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aguaturbia_20180127_154104.jpg",
     "status": "published",
     "executed_at": "2026-12-16T23:21:06.873876+00:00"
+  },
+  {
+    "post_id": "post_20261216_231945",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261102_220134 — not republished",
+    "executed_at": "2026-12-17T01:45:30.722400+00:00"
   }
 ]
