@@ -1,35 +1,5 @@
 [
   {
-    "post_id": "reel_20261103",
-    "post_type": "reel",
-    "topic": "Radio Futura",
-    "reel_path": "reels/reel_20261103.mp4",
-    "fb_reel_id": "1140888738447072",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-11-03T16:44:35.378927+00:00"
-  },
-  {
-    "post_id": "post_20261103_195447",
-    "fb_post_id": "1043162839046116_1550809490426925",
-    "ig_post_id": "18121093543965093",
-    "threads_post_id": "17962463994080107",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Cecilia & The Argonauts",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Argo-0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "status": "published",
-    "executed_at": "2026-11-03T19:55:14.901116+00:00"
-  },
-  {
     "post_id": "post_20261103_221120",
     "fb_post_id": "1043162839046116_1550900070417867",
     "ig_post_id": "17952591330323603",
@@ -2284,5 +2254,11 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-17T15:30:13.737724+00:00"
+  },
+  {
+    "post_id": "post_20261217_064547",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261215_102632 — not republished",
+    "executed_at": "2026-12-17T18:10:35.668568+00:00"
   }
 ]
