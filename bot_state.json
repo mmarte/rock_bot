@@ -4,10 +4,10 @@
     "Alux Nahual",
     "Altazores",
     "Héroes del Silencio",
-    "No Te Va Gustar"
+    "No Te Va Gustar",
+    "AppleTree"
   ],
   "used_poll_indices": [
-    8,
     4,
     14,
     2,
@@ -16,12 +16,13 @@
     1,
     16,
     5,
-    13
+    13,
+    9
   ],
   "original_type_index": 10,
-  "last_updated": "2026-12-17T18:10:15.477772+00:00",
+  "last_updated": "2026-12-17T20:56:03.916694+00:00",
   "post_type_index": 10,
-  "total_posts": 706,
+  "total_posts": 707,
   "used_event_indices": [
     12,
     11,
@@ -32,11 +33,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "bohemia suburbana|poll",
-    "maná|cover",
     "hombres g|youtube",
     "los mojarras|poll",
     "hombres g|youtube",
@@ -134,11 +133,11 @@
     "héroes del silencio|youtube",
     "altazores|original",
     "héroes del silencio|youtube",
+    "no te va gustar|youtube",
+    "appletree|poll",
     "no te va gustar|youtube"
   ],
   "used_text_hashes": [
-    "55ca148d1a64d22895ab24498c206444622f281edec4e0e065ee3c0ac5bbd199",
-    "9a3f1432754598338fcc2f77cc70ac79c974a06da1f21666f5e3585977c513a2",
     "fb6b4395dbca77bff587816750b32b6d17c289d43ffda712ba8e692471404598",
     "55ca148d1a64d22895ab24498c206444622f281edec4e0e065ee3c0ac5bbd199",
     "67a044cc791ef1e461e1244cbd8807fc9ecf19461daba2461cd9b15fee80a80b",
@@ -336,9 +335,11 @@
     "1822949650599942b58ef3840cd902953f8ddf54c8399619e06dc90f06f15586",
     "c05b4dc2d3a61df78fd9ddfa4a1e6e4fa022ad665f2f28b7373f014c40166e2e",
     "1822949650599942b58ef3840cd902953f8ddf54c8399619e06dc90f06f15586",
+    "ff63190907d42cb73c620e43804ac372989ca8d2083736fbd5ba658ea9da53e9",
+    "411bb246bf1d391d998a9724ecf88a07fc4fb220c9c39d69f68b32e4de58a2a1",
     "ff63190907d42cb73c620e43804ac372989ca8d2083736fbd5ba658ea9da53e9"
   ],
-  "last_published_id": "post_20261217_014440",
-  "last_published_at": "2026-12-17T06:46:31.725039+00:00",
-  "last_published_topic": "Héroes del Silencio"
+  "last_published_id": "post_20261217_181002",
+  "last_published_at": "2026-12-17T20:55:39.456690+00:00",
+  "last_published_topic": "No Te Va Gustar"
 }
