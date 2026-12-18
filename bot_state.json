@@ -11,7 +11,8 @@
     "Frágil",
     "Cecilia & The Argonauts",
     "Zapato 3",
-    "Soda Stereo"
+    "Soda Stereo",
+    "Kraken"
   ],
   "used_poll_indices": [
     4,
@@ -25,10 +26,10 @@
     13,
     9
   ],
-  "original_type_index": 2,
-  "last_updated": "2026-12-18T17:58:44.967381+00:00",
+  "original_type_index": 3,
+  "last_updated": "2026-12-18T20:57:26.216789+00:00",
   "post_type_index": 10,
-  "total_posts": 710,
+  "total_posts": 711,
   "used_event_indices": [
     12,
     11,
@@ -39,11 +40,9 @@
     30,
     23
   ],
-  "last_post_type": "cover",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "octavia|poll",
-    "cascomar|youtube",
     "la cuneta son machín|original",
     "enrique bunbury|cover",
     "malpaís|original",
@@ -141,11 +140,11 @@
     "frágil|youtube",
     "aguaturbia|youtube",
     "soda stereo|cover",
-    "frágil|youtube"
+    "frágil|youtube",
+    "kraken|original",
+    "soda stereo|cover"
   ],
   "used_text_hashes": [
-    "e9641c4703cea62fa9dd2970547292f2753ece18bb703af30314a3548af3f0ac",
-    "13fa6f22e079f549f03693d9cc7ad04f6825f669e22ff18a87aacd9bdb30f5a7",
     "6bf430e28fa25cda0c66ec5a113c755f91dbd7fd80e395e4bafc4cb99528950c",
     "13fa6f22e079f549f03693d9cc7ad04f6825f669e22ff18a87aacd9bdb30f5a7",
     "f913bbfbd2dc0e114388678d7c90636926ebfac8be7a54938f7c3cab248791ab",
@@ -343,9 +342,11 @@
     "8c81f300297a8a9cfe003d413fb3a8314dd0d964cf1e986c32cc93dd3be5336c",
     "ef9f22b3b0e171c85f69d8a27bfd868e96876c0f322126e4da1a9f24fb0969e1",
     "5d7c93249c7badd1a82641943da2edcdac611790326c12390b9c4e50f2b04de8",
-    "8c81f300297a8a9cfe003d413fb3a8314dd0d964cf1e986c32cc93dd3be5336c"
+    "8c81f300297a8a9cfe003d413fb3a8314dd0d964cf1e986c32cc93dd3be5336c",
+    "622736805fc018f6d9c5fae8aed0f0659e5852e5260bded31e11e6af730dfb27",
+    "5d7c93249c7badd1a82641943da2edcdac611790326c12390b9c4e50f2b04de8"
   ],
-  "last_published_id": "post_20261218_060107",
-  "last_published_at": "2026-12-18T17:58:21.102873+00:00",
-  "last_published_topic": "Frágil"
+  "last_published_id": "post_20261218_175738",
+  "last_published_at": "2026-12-18T20:57:00.273120+00:00",
+  "last_published_topic": "Soda Stereo"
 }
