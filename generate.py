@@ -175,10 +175,11 @@ def _load_pool_additions():
         _p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pool_additions.json")
         with open(_p, encoding="utf-8") as _f:
             _data = json.load(_f)
+        _pruned = {str(b).lower() for b in (_data.get("pruned") or [])}
         for _country, _bands in (_data.get("text") or {}).items():
             _existing = {b.lower() for b in COUNTRY_BAND_POOLS.get(_country, [])}
             for _b in _bands:
-                if _b and _b.lower() not in _existing:
+                if _b and _b.lower() not in _existing and _b.lower() not in _pruned:
                     COUNTRY_BAND_POOLS.setdefault(_country, []).append(_b)
                     _existing.add(_b.lower())
     except FileNotFoundError:

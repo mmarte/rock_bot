@@ -206,6 +206,7 @@ def main():
     text_pools, reel_bands, additions = existing_pools()
     known = {norm(b) for bands in text_pools.values() for b in bands}
     known |= {norm(b) for b in reel_bands}
+    known |= {norm(b) for b in (additions.get("pruned") or [])}
 
     print("== pool refresh ==")
     used = usage_report()
