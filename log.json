@@ -1,29 +1,5 @@
 [
   {
-    "post_id": "reel_20261104",
-    "post_type": "reel",
-    "topic": "Fito Páez",
-    "reel_path": "reels/reel_20261104.mp4",
-    "fb_reel_id": "969900395744552",
-    "ig_reel_id": "18026442185868620",
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": null,
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-11-04T16:42:47.481588+00:00"
-  },
-  {
-    "post_id": "post_20261104_200944",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261031_003146 — not republished",
-    "executed_at": "2026-11-04T20:10:54.071191+00:00"
-  },
-  {
     "post_id": "post_20261104_222224",
     "fb_post_id": "1043162839046116_1552005866973954",
     "ig_post_id": "18125928013908043",
@@ -2278,5 +2254,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-18T15:30:49.097604+00:00"
+  },
+  {
+    "post_id": "post_20261218_060107",
+    "fb_post_id": "1043162839046116_1601507162023824",
+    "ig_post_id": "18041402480909169",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Frágil",
+    "image_url": "https://img.youtube.com/vi/NTafCbcobpA/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-18T17:58:21.102873+00:00"
   }
 ]

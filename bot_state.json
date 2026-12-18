@@ -8,7 +8,10 @@
     "AppleTree",
     "Aguaturbia",
     "Savage",
-    "Frágil"
+    "Frágil",
+    "Cecilia & The Argonauts",
+    "Zapato 3",
+    "Soda Stereo"
   ],
   "used_poll_indices": [
     4,
@@ -22,10 +25,10 @@
     13,
     9
   ],
-  "original_type_index": 1,
-  "last_updated": "2026-12-18T06:02:07.695743+00:00",
+  "original_type_index": 2,
+  "last_updated": "2026-12-18T17:58:44.967381+00:00",
   "post_type_index": 10,
-  "total_posts": 709,
+  "total_posts": 710,
   "used_event_indices": [
     12,
     11,
@@ -36,11 +39,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "los mojarras|poll",
-    "cascomar|youtube",
     "octavia|poll",
     "cascomar|youtube",
     "la cuneta son machín|original",
@@ -138,11 +139,11 @@
     "aguaturbia|youtube",
     "appletree|poll",
     "frágil|youtube",
-    "aguaturbia|youtube"
+    "aguaturbia|youtube",
+    "soda stereo|cover",
+    "frágil|youtube"
   ],
   "used_text_hashes": [
-    "58889c6d7568ca0f76bb6597eafe08bad1e3ae128aac370ff5c8034f695e2f66",
-    "a47d795bc05ed70c81c4683bea52f9a42d8ef823dbfe8f4a8fe7140ea1a3cc4d",
     "e9641c4703cea62fa9dd2970547292f2753ece18bb703af30314a3548af3f0ac",
     "13fa6f22e079f549f03693d9cc7ad04f6825f669e22ff18a87aacd9bdb30f5a7",
     "6bf430e28fa25cda0c66ec5a113c755f91dbd7fd80e395e4bafc4cb99528950c",
@@ -340,9 +341,11 @@
     "ef9f22b3b0e171c85f69d8a27bfd868e96876c0f322126e4da1a9f24fb0969e1",
     "411bb246bf1d391d998a9724ecf88a07fc4fb220c9c39d69f68b32e4de58a2a1",
     "8c81f300297a8a9cfe003d413fb3a8314dd0d964cf1e986c32cc93dd3be5336c",
-    "ef9f22b3b0e171c85f69d8a27bfd868e96876c0f322126e4da1a9f24fb0969e1"
+    "ef9f22b3b0e171c85f69d8a27bfd868e96876c0f322126e4da1a9f24fb0969e1",
+    "5d7c93249c7badd1a82641943da2edcdac611790326c12390b9c4e50f2b04de8",
+    "8c81f300297a8a9cfe003d413fb3a8314dd0d964cf1e986c32cc93dd3be5336c"
   ],
-  "last_published_id": "post_20261218_001703",
-  "last_published_at": "2026-12-18T06:01:49.058044+00:00",
-  "last_published_topic": "Aguaturbia"
+  "last_published_id": "post_20261218_060107",
+  "last_published_at": "2026-12-18T17:58:21.102873+00:00",
+  "last_published_topic": "Frágil"
 }
