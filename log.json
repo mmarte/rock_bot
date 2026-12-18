@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261104_070326",
-    "fb_post_id": "1043162839046116_1551267470381127",
-    "ig_post_id": "18018594425748007",
-    "threads_post_id": "18191225194407664",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "No Te Va Gustar",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/No_Te_Va_Gustar_-_Suenan_Las_Alarmas.jpg",
-    "status": "published",
-    "executed_at": "2026-11-04T07:04:01.016225+00:00"
-  },
-  {
     "post_id": "reel_20261104",
     "post_type": "reel",
     "topic": "Fito Páez",
@@ -2260,5 +2248,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/AppleTree.jpg",
     "status": "published",
     "executed_at": "2026-12-18T00:17:36.562548+00:00"
+  },
+  {
+    "post_id": "post_20261218_001703",
+    "fb_post_id": "1043162839046116_1600906442083896",
+    "ig_post_id": "17880327807637808",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Aguaturbia",
+    "image_url": "https://img.youtube.com/vi/c-FmeYR06fU/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-18T06:01:49.058044+00:00"
   }
 ]

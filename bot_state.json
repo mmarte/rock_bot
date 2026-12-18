@@ -6,7 +6,9 @@
     "Héroes del Silencio",
     "No Te Va Gustar",
     "AppleTree",
-    "Aguaturbia"
+    "Aguaturbia",
+    "Savage",
+    "Frágil"
   ],
   "used_poll_indices": [
     4,
@@ -20,10 +22,10 @@
     13,
     9
   ],
-  "original_type_index": 10,
-  "last_updated": "2026-12-18T00:18:32.568050+00:00",
+  "original_type_index": 1,
+  "last_updated": "2026-12-18T06:02:07.695743+00:00",
   "post_type_index": 10,
-  "total_posts": 708,
+  "total_posts": 709,
   "used_event_indices": [
     12,
     11,
@@ -37,8 +39,6 @@
   "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "hombres g|youtube",
-    "octavia|original",
     "los mojarras|poll",
     "cascomar|youtube",
     "octavia|poll",
@@ -136,11 +136,11 @@
     "appletree|poll",
     "no te va gustar|youtube",
     "aguaturbia|youtube",
-    "appletree|poll"
+    "appletree|poll",
+    "frágil|youtube",
+    "aguaturbia|youtube"
   ],
   "used_text_hashes": [
-    "67a044cc791ef1e461e1244cbd8807fc9ecf19461daba2461cd9b15fee80a80b",
-    "a47d795bc05ed70c81c4683bea52f9a42d8ef823dbfe8f4a8fe7140ea1a3cc4d",
     "58889c6d7568ca0f76bb6597eafe08bad1e3ae128aac370ff5c8034f695e2f66",
     "a47d795bc05ed70c81c4683bea52f9a42d8ef823dbfe8f4a8fe7140ea1a3cc4d",
     "e9641c4703cea62fa9dd2970547292f2753ece18bb703af30314a3548af3f0ac",
@@ -338,9 +338,11 @@
     "411bb246bf1d391d998a9724ecf88a07fc4fb220c9c39d69f68b32e4de58a2a1",
     "ff63190907d42cb73c620e43804ac372989ca8d2083736fbd5ba658ea9da53e9",
     "ef9f22b3b0e171c85f69d8a27bfd868e96876c0f322126e4da1a9f24fb0969e1",
-    "411bb246bf1d391d998a9724ecf88a07fc4fb220c9c39d69f68b32e4de58a2a1"
+    "411bb246bf1d391d998a9724ecf88a07fc4fb220c9c39d69f68b32e4de58a2a1",
+    "8c81f300297a8a9cfe003d413fb3a8314dd0d964cf1e986c32cc93dd3be5336c",
+    "ef9f22b3b0e171c85f69d8a27bfd868e96876c0f322126e4da1a9f24fb0969e1"
   ],
-  "last_published_id": "post_20261217_205508",
-  "last_published_at": "2026-12-18T00:17:36.562548+00:00",
-  "last_published_topic": "AppleTree"
+  "last_published_id": "post_20261218_001703",
+  "last_published_at": "2026-12-18T06:01:49.058044+00:00",
+  "last_published_topic": "Aguaturbia"
 }
