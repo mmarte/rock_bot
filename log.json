@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261105_223018",
-    "fb_post_id": "1043162839046116_1553124166862124",
-    "ig_post_id": "18104803118634962",
-    "threads_post_id": "18042527225842206",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "La Vela Puerca",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Vamoslavela.jpg",
-    "status": "published",
-    "executed_at": "2026-11-05T22:30:50.300213+00:00"
-  },
-  {
     "post_id": "post_20261106_012602",
     "fb_post_id": "1043162839046116_1553262023515005",
     "ig_post_id": "18100306628436177",
@@ -2266,5 +2254,11 @@
     "image_url": "https://img.youtube.com/vi/u8T5KHHvnno/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-19T17:26:41.990908+00:00"
+  },
+  {
+    "post_id": "post_20261219_172552",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261115_072015 — not republished",
+    "executed_at": "2026-12-19T20:02:19.548062+00:00"
   }
 ]
