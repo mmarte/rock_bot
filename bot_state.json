@@ -12,7 +12,9 @@
     "Cecilia & The Argonauts",
     "Zapato 3",
     "Soda Stereo",
-    "Kraken"
+    "Kraken",
+    "Caifanes",
+    "Flou"
   ],
   "used_poll_indices": [
     4,
@@ -26,10 +28,10 @@
     13,
     9
   ],
-  "original_type_index": 3,
-  "last_updated": "2026-12-18T20:57:26.216789+00:00",
+  "original_type_index": 4,
+  "last_updated": "2026-12-19T00:11:48.893192+00:00",
   "post_type_index": 10,
-  "total_posts": 711,
+  "total_posts": 712,
   "used_event_indices": [
     12,
     11,
@@ -40,11 +42,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "concert",
   "curation_year": 2024,
   "used_topics": [
-    "la cuneta son machín|original",
-    "enrique bunbury|cover",
     "malpaís|original",
     "panteon rococo|poll",
     "malpaís|original",
@@ -142,11 +142,11 @@
     "soda stereo|cover",
     "frágil|youtube",
     "kraken|original",
-    "soda stereo|cover"
+    "soda stereo|cover",
+    "flou|original",
+    "kraken|original"
   ],
   "used_text_hashes": [
-    "6bf430e28fa25cda0c66ec5a113c755f91dbd7fd80e395e4bafc4cb99528950c",
-    "13fa6f22e079f549f03693d9cc7ad04f6825f669e22ff18a87aacd9bdb30f5a7",
     "f913bbfbd2dc0e114388678d7c90636926ebfac8be7a54938f7c3cab248791ab",
     "22b4ea03e870423910c674ad45ff5e68646654877c482d56507780452924b419",
     "f913bbfbd2dc0e114388678d7c90636926ebfac8be7a54938f7c3cab248791ab",
@@ -344,9 +344,11 @@
     "5d7c93249c7badd1a82641943da2edcdac611790326c12390b9c4e50f2b04de8",
     "8c81f300297a8a9cfe003d413fb3a8314dd0d964cf1e986c32cc93dd3be5336c",
     "622736805fc018f6d9c5fae8aed0f0659e5852e5260bded31e11e6af730dfb27",
-    "5d7c93249c7badd1a82641943da2edcdac611790326c12390b9c4e50f2b04de8"
+    "5d7c93249c7badd1a82641943da2edcdac611790326c12390b9c4e50f2b04de8",
+    "e92464f22549d1e77531fdbc8250cd124c9d75e0e910a768291f4c2a75289c55",
+    "622736805fc018f6d9c5fae8aed0f0659e5852e5260bded31e11e6af730dfb27"
   ],
-  "last_published_id": "post_20261218_175738",
-  "last_published_at": "2026-12-18T20:57:00.273120+00:00",
-  "last_published_topic": "Soda Stereo"
+  "last_published_id": "post_20261218_205623",
+  "last_published_at": "2026-12-19T00:11:03.889202+00:00",
+  "last_published_topic": "Kraken"
 }
