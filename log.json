@@ -2266,5 +2266,23 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Slider-frf-4.jpg",
     "status": "published",
     "executed_at": "2026-12-19T05:50:25.112026+00:00"
+  },
+  {
+    "post_id": "reel_20261219",
+    "post_type": "reel",
+    "topic": "Alux Nahual",
+    "reel_path": "reels/reel_20261219.mp4",
+    "fb_reel_id": "2268537100714529",
+    "ig_reel_id": "18093720953700097",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-19T14:49:22.023859+00:00"
   }
 ]
