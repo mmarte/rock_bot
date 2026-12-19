@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261105_073039",
-    "fb_post_id": "1043162839046116_1552408510267023",
-    "ig_post_id": "17960136168264367",
-    "threads_post_id": "17957050155278440",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Los Chicos",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Los_Chicos_1.jpg/330px-Los_Chicos_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "status": "published",
-    "executed_at": "2026-11-05T07:31:09.456142+00:00"
-  },
-  {
     "post_id": "reel_20261105",
     "post_type": "reel",
     "topic": "Heroes del Silencio",
@@ -2266,5 +2254,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/ElkinRamirez2015.png",
     "status": "published",
     "executed_at": "2026-12-19T00:11:03.889202+00:00"
+  },
+  {
+    "post_id": "post_20261219_001020",
+    "fb_post_id": "1043162839046116_1602005188640688",
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Flou",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Slider-frf-4.jpg",
+    "status": "published",
+    "executed_at": "2026-12-19T05:50:25.112026+00:00"
   }
 ]
