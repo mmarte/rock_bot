@@ -1,7 +1,9 @@
 {
   "used_bands": [
     "Savage",
-    "Zoé"
+    "Zoé",
+    "Area 12",
+    "Los Mojarras"
   ],
   "used_poll_indices": [
     14,
@@ -15,10 +17,10 @@
     9,
     19
   ],
-  "original_type_index": 7,
-  "last_updated": "2026-12-19T20:01:54.146333+00:00",
+  "original_type_index": 8,
+  "last_updated": "2026-12-19T23:47:49.374688+00:00",
   "post_type_index": 10,
-  "total_posts": 715,
+  "total_posts": 716,
   "used_event_indices": [
     12,
     11,
@@ -29,11 +31,9 @@
     30,
     23
   ],
-  "last_post_type": "poll",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "café tacvba|cover",
-    "ádammo|original",
     "aterciopelados|cover",
     "dedicados|poll",
     "aterciopelados|cover",
@@ -131,11 +131,11 @@
     "flou|original",
     "malacates trébol shop|original",
     "el cuarteto de nos|youtube",
+    "zoé|poll",
+    "los mojarras|original",
     "zoé|poll"
   ],
   "used_text_hashes": [
-    "0ce08abff3a73e677da688a7f0428ec2e5fd0e89acff408a14c40328484d83df",
-    "0cdef675c82be5f6681b55e35a3f83133dfbfd53e5f4e5828ffcc31736eca728",
     "c3cc3a9b81201feb430d5796fc347c0ee6031703024e72911824d2eb167ae738",
     "0ce08abff3a73e677da688a7f0428ec2e5fd0e89acff408a14c40328484d83df",
     "45c001c197d0fe8cb92eab021557f5a143f332ea9cf0c6531f7d1f00e9170645",
@@ -333,9 +333,11 @@
     "e92464f22549d1e77531fdbc8250cd124c9d75e0e910a768291f4c2a75289c55",
     "8434c26918b9f6b5e3b227bb320c2de8ef1d4b991f2f2e7bf8095f4f7c89e58a",
     "6f36f52c6573ab0238e3fea11311ae78f594c7be6a3b5351fd5e85d31177c9c5",
+    "1e29d8021ecff736214530841bce04987ec9ecddf697876ea7b06d47cf4dc965",
+    "7426ba546bcfe2ebbbbdabc6177ae4dfaaac1dd77dd5facc486e5fb4500bccc7",
     "1e29d8021ecff736214530841bce04987ec9ecddf697876ea7b06d47cf4dc965"
   ],
-  "last_published_id": "post_20261219_054952",
-  "last_published_at": "2026-12-19T17:26:41.990908+00:00",
-  "last_published_topic": "El Cuarteto de Nos"
+  "last_published_id": "post_20261219_200140",
+  "last_published_at": "2026-12-19T23:47:03.969856+00:00",
+  "last_published_topic": "Zoé"
 }
