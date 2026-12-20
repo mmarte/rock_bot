@@ -3,7 +3,9 @@
     "Savage",
     "Zoé",
     "Area 12",
-    "Los Mojarras"
+    "Los Mojarras",
+    "Caramelos de Cianuro",
+    "Flou"
   ],
   "used_poll_indices": [
     14,
@@ -17,10 +19,10 @@
     9,
     19
   ],
-  "original_type_index": 8,
-  "last_updated": "2026-12-19T23:47:49.374688+00:00",
+  "original_type_index": 9,
+  "last_updated": "2026-12-20T05:48:58.707600+00:00",
   "post_type_index": 10,
-  "total_posts": 716,
+  "total_posts": 717,
   "used_event_indices": [
     12,
     11,
@@ -31,11 +33,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "aterciopelados|cover",
-    "dedicados|poll",
     "aterciopelados|cover",
     "radio futura|youtube",
     "dedicados|poll",
@@ -133,11 +133,11 @@
     "el cuarteto de nos|youtube",
     "zoé|poll",
     "los mojarras|original",
-    "zoé|poll"
+    "zoé|poll",
+    "flou|youtube",
+    "los mojarras|original"
   ],
   "used_text_hashes": [
-    "c3cc3a9b81201feb430d5796fc347c0ee6031703024e72911824d2eb167ae738",
-    "0ce08abff3a73e677da688a7f0428ec2e5fd0e89acff408a14c40328484d83df",
     "45c001c197d0fe8cb92eab021557f5a143f332ea9cf0c6531f7d1f00e9170645",
     "789a7a5e4de03cc6a976266e981f9f98c05a320e7eca5afd62d06b36769ae78a",
     "45c001c197d0fe8cb92eab021557f5a143f332ea9cf0c6531f7d1f00e9170645",
@@ -335,9 +335,11 @@
     "6f36f52c6573ab0238e3fea11311ae78f594c7be6a3b5351fd5e85d31177c9c5",
     "1e29d8021ecff736214530841bce04987ec9ecddf697876ea7b06d47cf4dc965",
     "7426ba546bcfe2ebbbbdabc6177ae4dfaaac1dd77dd5facc486e5fb4500bccc7",
-    "1e29d8021ecff736214530841bce04987ec9ecddf697876ea7b06d47cf4dc965"
+    "1e29d8021ecff736214530841bce04987ec9ecddf697876ea7b06d47cf4dc965",
+    "5103e3f120fe4d0fbfe2be55410949221f8aeb3d88272c8e8fff59473aeb7513",
+    "7426ba546bcfe2ebbbbdabc6177ae4dfaaac1dd77dd5facc486e5fb4500bccc7"
   ],
-  "last_published_id": "post_20261219_200140",
-  "last_published_at": "2026-12-19T23:47:03.969856+00:00",
-  "last_published_topic": "Zoé"
+  "last_published_id": "post_20261219_234624",
+  "last_published_at": "2026-12-20T05:48:14.157183+00:00",
+  "last_published_topic": "Los Mojarras"
 }

@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261106_072951",
-    "fb_post_id": "1043162839046116_1553554763485731",
-    "ig_post_id": "17960160657258306",
-    "threads_post_id": "18128930065950637",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "La Ley",
-    "image_url": "https://img.youtube.com/vi/9uVuodKHkko/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-06T07:30:24.274424+00:00"
-  },
-  {
     "post_id": "reel_20261106",
     "post_type": "reel",
     "topic": "Alaska y Dinarama",
@@ -2260,5 +2248,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Zo%C3%A9_Bluebird_Theater_08.11.11.jpg",
     "status": "published",
     "executed_at": "2026-12-19T23:47:03.969856+00:00"
+  },
+  {
+    "post_id": "post_20261219_234624",
+    "fb_post_id": "1043162839046116_1603083025199571",
+    "ig_post_id": "18134544211695288",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Los Mojarras",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Los_Mojarras_08.jpg",
+    "status": "published",
+    "executed_at": "2026-12-20T05:48:14.157183+00:00"
   }
 ]
