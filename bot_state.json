@@ -6,10 +6,11 @@
     "Los Mojarras",
     "Caramelos de Cianuro",
     "Flou",
-    "Líbido"
+    "Líbido",
+    "Black Guayaba",
+    "Kraken"
   ],
   "used_poll_indices": [
-    2,
     17,
     15,
     1,
@@ -18,12 +19,13 @@
     13,
     9,
     19,
-    8
+    8,
+    12
   ],
-  "original_type_index": 9,
-  "last_updated": "2026-12-20T17:35:53.578276+00:00",
+  "original_type_index": 10,
+  "last_updated": "2026-12-20T20:26:34.656191+00:00",
   "post_type_index": 10,
-  "total_posts": 718,
+  "total_posts": 719,
   "used_event_indices": [
     12,
     11,
@@ -37,8 +39,6 @@
   "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "dedicados|poll",
-    "la máquina camaleón|poll",
     "radio futura|youtube",
     "alvacast|poll",
     "la máquina camaleón|poll",
@@ -136,11 +136,11 @@
     "flou|youtube",
     "los mojarras|original",
     "líbido|poll",
-    "flou|youtube"
+    "flou|youtube",
+    "kraken|poll",
+    "líbido|poll"
   ],
   "used_text_hashes": [
-    "45c001c197d0fe8cb92eab021557f5a143f332ea9cf0c6531f7d1f00e9170645",
-    "24aa69fb4c230b5d522fd56ae8b5e67e6a92727142f9ef31f75be4f53f9d32e2",
     "789a7a5e4de03cc6a976266e981f9f98c05a320e7eca5afd62d06b36769ae78a",
     "4fe981558af87acbc3adb86f7acc68b1140925e3a0993193647c83748400d789",
     "4e6f00e10041409953968d391b651fbb8589d433fff9ab8d4ba6d089f2f5ea96",
@@ -338,9 +338,11 @@
     "5103e3f120fe4d0fbfe2be55410949221f8aeb3d88272c8e8fff59473aeb7513",
     "7426ba546bcfe2ebbbbdabc6177ae4dfaaac1dd77dd5facc486e5fb4500bccc7",
     "2adf3ecf171fd1aee8aaf5304e9036e1909ee1b887e60efde0dd3229acc1e5f5",
-    "5103e3f120fe4d0fbfe2be55410949221f8aeb3d88272c8e8fff59473aeb7513"
+    "5103e3f120fe4d0fbfe2be55410949221f8aeb3d88272c8e8fff59473aeb7513",
+    "adbe6275e014375b8f5492634ec0c8775b3af73b1a4a5dfb98737ef483721ca3",
+    "2adf3ecf171fd1aee8aaf5304e9036e1909ee1b887e60efde0dd3229acc1e5f5"
   ],
-  "last_published_id": "post_20261220_054720",
-  "last_published_at": "2026-12-20T17:35:40.091778+00:00",
-  "last_published_topic": "Flou"
+  "last_published_id": "post_20261220_173507",
+  "last_published_at": "2026-12-20T20:25:59.067243+00:00",
+  "last_published_topic": "Líbido"
 }

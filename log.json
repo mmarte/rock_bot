@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261106_215544",
-    "fb_post_id": "1043162839046116_1554295440078330",
-    "ig_post_id": "18132466783773563",
-    "threads_post_id": "18173236006462212",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Black Guayaba",
-    "image_url": "https://img.youtube.com/vi/aX9mPaPNVxE/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-06T21:56:22.593061+00:00"
-  },
-  {
     "post_id": "post_20261107_004131",
     "fb_post_id": "1043162839046116_1554403183400889",
     "ig_post_id": "18113987914888133",
@@ -2260,5 +2248,17 @@
     "image_url": "https://img.youtube.com/vi/RM5pdn-e2Ps/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-20T17:35:40.091778+00:00"
+  },
+  {
+    "post_id": "post_20261220_173507",
+    "fb_post_id": "1043162839046116_1603779505129923",
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Líbido",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/L%C3%ADbido_band_in_2009.jpg",
+    "status": "published",
+    "executed_at": "2026-12-20T20:25:59.067243+00:00"
   }
 ]
