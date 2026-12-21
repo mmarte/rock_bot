@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261108_001555",
-    "fb_post_id": "1043162839046116_1555489569958917",
-    "ig_post_id": "17930571642184177",
-    "threads_post_id": "18118900010059342",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Dedicados",
-    "image_url": "https://img.youtube.com/vi/mUdm1nAxN6o/hqdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-08T00:16:26.441394+00:00"
-  },
-  {
     "post_id": "post_20261108_064826",
     "fb_post_id": "1043162839046116_1555775059930368",
     "ig_post_id": "18097826555670174",
@@ -2266,5 +2254,17 @@
     "image_url": "https://img.youtube.com/vi/w6SYORcIEwE/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-21T21:24:22.323500+00:00"
+  },
+  {
+    "post_id": "post_20261221_212350",
+    "fb_post_id": "1043162839046116_1604962085011665",
+    "ig_post_id": "18120251618144440",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Savage",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Loosenlethal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "status": "published",
+    "executed_at": "2026-12-21T23:25:51.389974+00:00"
   }
 ]
