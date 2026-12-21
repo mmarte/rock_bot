@@ -9,7 +9,10 @@
     "Líbido",
     "Black Guayaba",
     "Kraken",
-    "Octavia"
+    "Octavia",
+    "Los Rabanes",
+    "Revolber",
+    "Cinema"
   ],
   "used_poll_indices": [
     17,
@@ -23,10 +26,10 @@
     8,
     12
   ],
-  "original_type_index": 1,
-  "last_updated": "2026-12-21T00:17:27.288509+00:00",
+  "original_type_index": 2,
+  "last_updated": "2026-12-21T06:38:07.087828+00:00",
   "post_type_index": 10,
-  "total_posts": 720,
+  "total_posts": 721,
   "used_event_indices": [
     12,
     11,
@@ -37,11 +40,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "la máquina camaleón|poll",
-    "charly garcía|original",
     "alvacast|poll",
     "rucks parker|poll",
     "charly garcía|original",
@@ -139,11 +140,11 @@
     "kraken|poll",
     "líbido|poll",
     "octavia|original",
-    "kraken|poll"
+    "kraken|poll",
+    "cinema|youtube",
+    "octavia|original"
   ],
   "used_text_hashes": [
-    "4e6f00e10041409953968d391b651fbb8589d433fff9ab8d4ba6d089f2f5ea96",
-    "88c0df4b7c74586030483e3107d683501c9ee204d11217028d12142de5836016",
     "dc4bd12f82aad019406ed729d1ebf994141ad804c8f259a0b642f18e8a2b36bf",
     "88c0df4b7c74586030483e3107d683501c9ee204d11217028d12142de5836016",
     "36590959887f6d1c548c66515a836d403cad0bd9ffb5e8bb9c67bacb0c370fbc",
@@ -341,9 +342,11 @@
     "adbe6275e014375b8f5492634ec0c8775b3af73b1a4a5dfb98737ef483721ca3",
     "2adf3ecf171fd1aee8aaf5304e9036e1909ee1b887e60efde0dd3229acc1e5f5",
     "9251198de356b0207ea563a9116a535cfa93ad92c03c9c2bad62c822e6765925",
-    "adbe6275e014375b8f5492634ec0c8775b3af73b1a4a5dfb98737ef483721ca3"
+    "adbe6275e014375b8f5492634ec0c8775b3af73b1a4a5dfb98737ef483721ca3",
+    "2d22a82b753f27127eaec66b7097f789266c280652e5f0a1060895c94bf08437",
+    "9251198de356b0207ea563a9116a535cfa93ad92c03c9c2bad62c822e6765925"
   ],
-  "last_published_id": "post_20261220_202519",
-  "last_published_at": "2026-12-21T00:16:42.791124+00:00",
-  "last_published_topic": "Kraken"
+  "last_published_id": "post_20261221_001614",
+  "last_published_at": "2026-12-21T06:37:25.582792+00:00",
+  "last_published_topic": "Octavia"
 }
