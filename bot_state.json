@@ -2,10 +2,10 @@
   "used_bands": [
     "Savage",
     "Cinema",
-    "Rucks Parker"
+    "Rucks Parker",
+    "Grupo Armado"
   ],
   "used_poll_indices": [
-    15,
     1,
     16,
     5,
@@ -14,12 +14,13 @@
     19,
     8,
     12,
-    14
+    14,
+    6
   ],
   "original_type_index": 2,
-  "last_updated": "2026-12-21T23:26:37.511177+00:00",
+  "last_updated": "2026-12-22T02:37:05.378839+00:00",
   "post_type_index": 10,
-  "total_posts": 723,
+  "total_posts": 724,
   "used_event_indices": [
     12,
     11,
@@ -30,11 +31,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "rucks parker|poll",
-    "bomba estéreo|poll",
     "appletree|original",
     "maná|original",
     "bomba estéreo|poll",
@@ -132,11 +131,11 @@
     "savage|poll",
     "cinema|youtube",
     "rucks parker|youtube",
-    "savage|poll"
+    "savage|poll",
+    "grupo armado|poll",
+    "rucks parker|youtube"
   ],
   "used_text_hashes": [
-    "06c85c71d24ebe420e0b1e795e6c06e1dac73d8ab4c499c6a95b0d7b3dc13e72",
-    "d7cca4facc89262d43438e573cf6f2424837c9ac6882d7b00c25fb9876931101",
     "a22766a3ec6d43edff65c0d1f4ac854d1e970f2e8fa78bd2bc565ce7941eab29",
     "d7cca4facc89262d43438e573cf6f2424837c9ac6882d7b00c25fb9876931101",
     "8ebe28c16d4e8faa073a83bd181cbf148da3fd62a4b9514d1a88093c9c6c409d",
@@ -334,9 +333,11 @@
     "29dcca64e79e9bce93966f23a32e1195963e532504590ac7726c0e7468f0f989",
     "2d22a82b753f27127eaec66b7097f789266c280652e5f0a1060895c94bf08437",
     "7ca4a9962a8aa19ca0a90fa35232016973b6b8571baa253d6d0a628b4fa0e6db",
-    "29dcca64e79e9bce93966f23a32e1195963e532504590ac7726c0e7468f0f989"
+    "29dcca64e79e9bce93966f23a32e1195963e532504590ac7726c0e7468f0f989",
+    "1b8410b9cf82af272228743fcb9c916efd8f53ee76a7dd135c558dc3801db716",
+    "7ca4a9962a8aa19ca0a90fa35232016973b6b8571baa253d6d0a628b4fa0e6db"
   ],
-  "last_published_id": "post_20261221_212350",
-  "last_published_at": "2026-12-21T23:25:51.389974+00:00",
-  "last_published_topic": "Savage"
+  "last_published_id": "post_20261221_232514",
+  "last_published_at": "2026-12-22T02:36:49.658609+00:00",
+  "last_published_topic": "Rucks Parker"
 }
