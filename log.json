@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "post_20261108_181024",
-    "fb_post_id": "1043162839046116_1556379836536557",
-    "ig_post_id": "18158335504459930",
-    "threads_post_id": "17961490512252151",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Caifanes",
-    "image_url": "https://www.sodastereo.com/img/image_src.jpg",
-    "status": "published",
-    "executed_at": "2026-11-08T18:11:00.029622+00:00"
-  },
-  {
-    "post_id": "post_20261108_205712",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20260922_233249 — not republished",
-    "executed_at": "2026-11-08T20:58:23.132026+00:00"
-  },
-  {
     "post_id": "post_20261109_003749",
     "fb_post_id": "1043162839046116_1556634993177708",
     "ig_post_id": "18140952472622482",
@@ -2278,5 +2260,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-22T16:20:04.790262+00:00"
+  },
+  {
+    "post_id": "post_20261222_071005",
+    "fb_post_id": "1043162839046116_1605997008241506",
+    "ig_post_id": "18132763645882088",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Area 12",
+    "image_url": "https://img.youtube.com/vi/Lhhag0ZLgFA/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-22T19:47:15.343413+00:00"
   }
 ]
