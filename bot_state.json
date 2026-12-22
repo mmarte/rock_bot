@@ -4,10 +4,12 @@
     "Area 12",
     "Grupo Armado",
     "AppleTree",
-    "La Triple Nelson"
+    "La Triple Nelson",
+    "Cecilia & The Argonauts",
+    "Octavia",
+    "Extremoduro"
   ],
   "used_poll_indices": [
-    16,
     5,
     13,
     9,
@@ -16,12 +18,13 @@
     12,
     14,
     6,
-    3
+    3,
+    4
   ],
   "original_type_index": 3,
-  "last_updated": "2026-12-22T19:47:32.041356+00:00",
+  "last_updated": "2026-12-22T21:50:15.833419+00:00",
   "post_type_index": 10,
-  "total_posts": 726,
+  "total_posts": 727,
   "used_event_indices": [
     12,
     11,
@@ -35,8 +38,6 @@
   "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "maná|original",
-    "radicales51|youtube",
     "enrique bunbury|cover",
     "radicales51|youtube",
     "altazores|poll",
@@ -134,11 +135,11 @@
     "area 12|youtube",
     "grupo armado|poll",
     "la triple nelson|youtube",
-    "area 12|youtube"
+    "area 12|youtube",
+    "extremoduro|youtube",
+    "la triple nelson|youtube"
   ],
   "used_text_hashes": [
-    "0c5681bb4634730a17afa6cfade3108b0a305a0c1e78221658b43c63bf9a556a",
-    "8ebe28c16d4e8faa073a83bd181cbf148da3fd62a4b9514d1a88093c9c6c409d",
     "bcd4601cc619bc45c439946951e5a680a3468b0dbad6c1cc79092126a7ec1756",
     "98d4e8a6e03b756a9142322dfab3c3e057c867fd35cd058a1d52960045961773",
     "28e374ef965c1d3f4985bbb19f16608037da90a5fcb59c561d61cfa1d6e305be",
@@ -336,9 +337,11 @@
     "ae37dc64e3b5ce0409b2cee17d575eeec5ca33006219822d616feda2054a9985",
     "1b8410b9cf82af272228743fcb9c916efd8f53ee76a7dd135c558dc3801db716",
     "ca247fe31d1d5c448a49cb02463f2d1382f1593054739609affbd05f57c9e0ca",
-    "ae37dc64e3b5ce0409b2cee17d575eeec5ca33006219822d616feda2054a9985"
+    "ae37dc64e3b5ce0409b2cee17d575eeec5ca33006219822d616feda2054a9985",
+    "312cdc92e182c107882d5e11012f0ee50ee8c5f96a6453c779576340ba611b47",
+    "ca247fe31d1d5c448a49cb02463f2d1382f1593054739609affbd05f57c9e0ca"
   ],
-  "last_published_id": "post_20261222_071005",
-  "last_published_at": "2026-12-22T19:47:15.343413+00:00",
-  "last_published_topic": "Area 12"
+  "last_published_id": "post_20261222_194632",
+  "last_published_at": "2026-12-22T21:49:58.013628+00:00",
+  "last_published_topic": "La Triple Nelson"
 }
