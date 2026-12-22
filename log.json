@@ -2260,5 +2260,23 @@
     "image_url": "https://images.pexels.com/photos/5476178/pexels-photo-5476178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-22T07:10:47.952825+00:00"
+  },
+  {
+    "post_id": "reel_20261222",
+    "post_type": "reel",
+    "topic": "Los Rabanes",
+    "reel_path": "reels/reel_20261222.mp4",
+    "fb_reel_id": "1553502379954172",
+    "ig_reel_id": "18082634630422016",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-22T16:20:04.790262+00:00"
   }
 ]
