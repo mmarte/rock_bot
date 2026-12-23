@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "post_20261109_224844",
-    "fb_post_id": "1043162839046116_1557652826409258",
-    "ig_post_id": "17890894530474761",
-    "threads_post_id": "17919674703259126",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Grupo Armado",
-    "image_url": "https://images.pexels.com/photos/5476178/pexels-photo-5476178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-11-09T22:49:14.241906+00:00"
-  },
-  {
-    "post_id": "post_20261110_003250",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261028_213019 — not republished",
-    "executed_at": "2026-11-10T00:33:53.904120+00:00"
-  },
-  {
     "post_id": "post_20261110_031732",
     "fb_post_id": "1043162839046116_1557840943057113",
     "ig_post_id": "18120734387060257",
@@ -2284,5 +2266,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-23T16:06:58.135030+00:00"
+  },
+  {
+    "post_id": "post_20261223_064319",
+    "fb_post_id": "1043162839046116_1607075211467019",
+    "ig_post_id": "18152161981567128",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Líbido",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/L%C3%ADbido_band_in_2009.jpg",
+    "status": "published",
+    "executed_at": "2026-12-23T19:25:47.675239+00:00"
   }
 ]
