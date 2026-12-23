@@ -1,16 +1,6 @@
 {
   "used_bands": [
-    "Savage",
-    "Area 12",
-    "Grupo Armado",
-    "AppleTree",
-    "La Triple Nelson",
-    "Cecilia & The Argonauts",
     "Octavia",
-    "Extremoduro",
-    "No Te Va Gustar",
-    "Cinema",
-    "Líbido",
     "Toque Profundo"
   ],
   "used_poll_indices": [
@@ -25,10 +15,10 @@
     3,
     4
   ],
-  "original_type_index": 5,
-  "last_updated": "2026-12-23T19:26:36.969329+00:00",
+  "original_type_index": 7,
+  "last_updated": "2026-12-23T21:50:40.977074+00:00",
   "post_type_index": 10,
-  "total_posts": 730,
+  "total_posts": 731,
   "used_event_indices": [
     12,
     11,
@@ -39,11 +29,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "hoy_en_historia",
   "curation_year": 2024,
   "used_topics": [
-    "ádammo|poll",
-    "area 12|poll",
     "amen|poll",
     "la cuneta son machín|original",
     "area 12|poll",
@@ -141,11 +129,11 @@
     "líbido|original",
     "cinema|original",
     "toque profundo|youtube",
-    "líbido|original"
+    "líbido|original",
+    "octavia|original",
+    "toque profundo|youtube"
   ],
   "used_text_hashes": [
-    "34ccf850a3575e835fcce62ad48b5dfacf0893d0cf9c95f1a1f6ef8284b77e14",
-    "002b09154bbe08c892fbda33a8ea428c85a0c31c1b39a138111fb974917e5878",
     "3a541babf4762521e08cb39a2e041f34b01a8aa7e3b8b712eb4466a4502e34e8",
     "34ccf850a3575e835fcce62ad48b5dfacf0893d0cf9c95f1a1f6ef8284b77e14",
     "a4d1e41579042f17e9fe8a438b59294784e7fe5613093b179493bcb417b1ad0e",
@@ -343,9 +331,11 @@
     "76bd52cac44d2576450f91c4661d9f26283f973deef4611962aaa91b91c243a2",
     "608ffe0a476dafada3ea0e5b8fb518a2f68022bee27fc82bb7cf4a1760bd0bb6",
     "8a77e6a2aa8f0b0bc8eb0038d1fef68c601a21fbab1e9e817d010ea9bd738cff",
-    "76bd52cac44d2576450f91c4661d9f26283f973deef4611962aaa91b91c243a2"
+    "76bd52cac44d2576450f91c4661d9f26283f973deef4611962aaa91b91c243a2",
+    "f35d28f23e427aab0be4eed7079d6884f584508a887d662ccaf8e6ebb2056c09",
+    "8a77e6a2aa8f0b0bc8eb0038d1fef68c601a21fbab1e9e817d010ea9bd738cff"
   ],
-  "last_published_id": "post_20261223_064319",
-  "last_published_at": "2026-12-23T19:25:47.675239+00:00",
-  "last_published_topic": "Líbido"
+  "last_published_id": "post_20261223_192519",
+  "last_published_at": "2026-12-23T21:50:23.285869+00:00",
+  "last_published_topic": "Toque Profundo"
 }
