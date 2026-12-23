@@ -7,6 +7,8 @@ Returns video metadata for use in generate.py.
 
 import os
 import random
+import re
+import unicodedata
 import requests
 from dotenv import load_dotenv
 
@@ -50,7 +52,57 @@ FALLBACK_TERMS = [
 ]
 
 
-def search_youtube(query: str, used_ids: list | None = None) -> dict | None:
+def _norm(text: str) -> str:
+    text = unicodedata.normalize("NFKD", text or "")
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def _artist_variants(artist: str) -> list[str]:
+    """Normalized artist name, plus the same name without a leading article
+    (titles often drop it: "Cuarteto de Nos" for El Cuarteto de Nos)."""
+    name = _norm(artist)
+    variants = [name]
+    for article in ("los ", "las ", "la ", "el "):
+        if name.startswith(article):
+            variants.append(name[len(article):])
+    return [v for v in variants if v]
+
+
+def video_matches_artist(title: str, channel: str, artists) -> bool:
+    """True only when the video is plausibly BY one of `artists`.
+
+    2026-12-21: a pending Cinema post linked "Harry Styles - Cinema
+    (Acoustic Lyric Video)" — the band name matched a song title, and
+    search_youtube picked randomly from the top results with no artist
+    check at all. Recent published posts show the same species (a Café
+    Tacvba post linking a Los Fabulosos Cadillacs video, Soda Stereo
+    linking Rolling Stones, Flou linking Ñengo Flow).
+
+    Multi-word names are distinctive enough anywhere in the title or
+    channel. Single-word names (Cinema, Flou, Kraken) must lead the
+    title or appear in the channel name, so a same-named song by
+    someone else cannot pass. Spacing is ignored (Radicales51 vs
+    "Radicales 51"). No match means no video: callers fall back to a
+    text post instead of publishing the wrong artist.
+    """
+    if isinstance(artists, str):
+        artists = [artists]
+    title_n, channel_n = _norm(title), _norm(channel)
+    title_sq, channel_sq = title_n.replace(" ", ""), channel_n.replace(" ", "")
+    for artist in artists:
+        for name in _artist_variants(artist):
+            squashed = name.replace(" ", "")
+            if " " in name:
+                if name in title_n or name in channel_n or squashed in title_sq:
+                    return True
+            else:
+                if title_n == name or title_n.startswith(name + " ") or title_sq.startswith(squashed) or squashed in channel_sq:
+                    return True
+    return False
+
+
+def search_youtube(query: str, used_ids: list | None = None, artists=None) -> dict | None:
     if not YOUTUBE_API_KEY:
         return None
     used_ids = used_ids or []
@@ -78,7 +130,18 @@ def search_youtube(query: str, used_ids: list | None = None) -> dict | None:
             if i["id"]["videoId"] not in used_ids
             and not any(kw in i["snippet"]["title"].lower() for kw in SKIP_KEYWORDS)
         ]
-        if not filtered:
+        if artists:
+            # Artist gate: never fall back to an unmatched video. The old
+            # fallback below (any unused result) is what let a Harry Styles
+            # song through as the band Cinema.
+            filtered = [
+                i for i in filtered
+                if video_matches_artist(i["snippet"]["title"],
+                                        i["snippet"]["channelTitle"], artists)
+            ]
+            if not filtered:
+                return None
+        elif not filtered:
             filtered = [i for i in items if i["id"]["videoId"] not in used_ids]
         if not filtered:
             return None
@@ -95,7 +158,7 @@ def search_youtube(query: str, used_ids: list | None = None) -> dict | None:
         return None
 
 
-def get_video_for_topic(topic: str, used_ids: list | None = None) -> dict | None:
+def get_video_for_topic(topic: str, used_ids: list | None = None, artists=None) -> dict | None:
     """
     Find a YouTube video for a specific topic (e.g. 'Soda Stereo', 'Heroes del Silencio').
     Tries topic + suffix first, then fallback pool.
@@ -106,10 +169,11 @@ def get_video_for_topic(topic: str, used_ids: list | None = None) -> dict | None
 
     # Try topic-specific search with a random suffix
     suffix = random.choice(VIDEO_SUFFIXES)
-    video  = search_youtube(f"{topic} {suffix}", used_ids)
+    video  = search_youtube(f"{topic} {suffix}", used_ids, artists=artists)
 
-    # Fallback to general pool
-    if not video:
+    # Fallback to general pool — only when no artist gate is set. With a
+    # gate, a general-pool video is by definition the wrong artist.
+    if not video and not artists:
         video = search_youtube(random.choice(FALLBACK_TERMS), used_ids)
 
     return video

@@ -704,6 +704,32 @@ def clean_json(raw):
         raise original_error
 
 
+_META_LEAK_PHRASES = (
+    "proporcione el texto", "proporciona el texto", "texto original para poder",
+    "please provide the original", "provide the original text",
+    "como modelo de lenguaje", "as an ai language model",
+    "no puedo corregir", "no puedo generar", "i cannot generate",
+    "i can't generate", "lo siento, no puedo", "sorry, i cannot",
+    # Dec 22 pending Cinema post: model pleading no verifiable data
+    # instead of writing the post ("En este momento no tengo datos
+    # verificables... Si dispones de informacion concreta, estare
+    # encantado de ayudarte...").
+    "no tengo datos verificables", "no tengo informacion verificable",
+    "no tengo datos suficientes", "si dispones de informacion",
+    "estare encantado de ayudarte", "encantada de ayudarte a",
+    "i don't have verifiable", "i do not have verifiable",
+)
+
+
+def _is_meta_leak(text: str) -> bool:
+    """True if the model answered the editorial prompt instead of writing
+    the post (Dec 21 Octavia post published verbatim: 'Por favor,
+    proporcione el texto original para poder corregirlo...')."""
+    low = unicodedata.normalize("NFKD", text or "")
+    low = "".join(c for c in low if not unicodedata.combining(c)).lower()
+    return any(p in low for p in _META_LEAK_PHRASES)
+
+
 def verify_and_normalize_post(client, topic: str, post_type: str, text: str, facts: str = "") -> str:
     """
     Lightweight reliability pass:
@@ -756,6 +782,13 @@ def verify_and_normalize_post(client, topic: str, post_type: str, text: str, fac
         base = out if len(out) >= 40 else text
     except Exception:
         base = text
+    if _is_meta_leak(base):
+        if base != text and not _is_meta_leak(text) and len(text.strip()) >= 40:
+            print("  Meta-leak gate: verifier answered the prompt — keeping original draft.")
+            base = text
+        else:
+            print("  Meta-leak gate: draft is a prompt reply — using safe fallback post.")
+            return _safe_post_from_facts(topic, facts)
     bad = _unsupported_date_claims(base, facts) if post_type != "hoy_en_historia" else []
     # "hoy_en_historia" is exempt: its date is injected from the curated
     # HISTORICAL_EVENTS list (corrected against Wikipedia 2026-11-04),
@@ -1268,9 +1301,9 @@ def gen_cover(client, state, band):
     data["topic"]       = seed["cover"]
     data["post_type"]   = "cover"
 
-    video = get_video_for_topic(seed["cover"] + " " + seed["song"])
+    video = get_video_for_topic(seed["cover"] + " " + seed["song"], artists=[seed["cover"], seed["original"]])
     if not video:
-        video = get_video_for_topic(seed["original"] + " " + seed["song"])
+        video = get_video_for_topic(seed["original"] + " " + seed["song"], artists=[seed["cover"], seed["original"]])
     if video:
         data["video_url"] = video["url"]
         if video["url"] not in data.get("text", ""):
@@ -1280,7 +1313,7 @@ def gen_cover(client, state, band):
 
 
 def gen_youtube(client, band):
-    video = get_video_for_topic(band, [])
+    video = get_video_for_topic(band, [], artists=[band])
     if not video:
         return None
     image_query = get_image_query(band)
