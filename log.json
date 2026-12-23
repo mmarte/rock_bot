@@ -2266,5 +2266,23 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Cinema-banda_chilena-LN_1987_02_15.jpg",
     "status": "published",
     "executed_at": "2026-12-23T06:43:51.117618+00:00"
+  },
+  {
+    "post_id": "reel_20261223",
+    "post_type": "reel",
+    "topic": "La Máquina Camaleón",
+    "reel_path": "reels/reel_20261223.mp4",
+    "fb_reel_id": "1887224435877933",
+    "ig_reel_id": "17988870651129511",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-23T16:06:58.135030+00:00"
   }
 ]
