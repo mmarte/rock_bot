@@ -9,7 +9,8 @@
     "Octavia",
     "Extremoduro",
     "No Te Va Gustar",
-    "Cinema"
+    "Cinema",
+    "Líbido"
   ],
   "used_poll_indices": [
     5,
@@ -23,10 +24,10 @@
     3,
     4
   ],
-  "original_type_index": 4,
-  "last_updated": "2026-12-23T01:08:11.550493+00:00",
+  "original_type_index": 5,
+  "last_updated": "2026-12-23T06:44:24.861021+00:00",
   "post_type_index": 10,
-  "total_posts": 728,
+  "total_posts": 729,
   "used_event_indices": [
     12,
     11,
@@ -37,11 +38,9 @@
     30,
     23
   ],
-  "last_post_type": "concert",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "altazores|poll",
-    "ádammo|poll",
     "altazores|poll",
     "amen|poll",
     "ádammo|poll",
@@ -139,11 +138,11 @@
     "extremoduro|youtube",
     "la triple nelson|youtube",
     "cinema|original",
-    "extremoduro|youtube"
+    "extremoduro|youtube",
+    "líbido|original",
+    "cinema|original"
   ],
   "used_text_hashes": [
-    "28e374ef965c1d3f4985bbb19f16608037da90a5fcb59c561d61cfa1d6e305be",
-    "98d4e8a6e03b756a9142322dfab3c3e057c867fd35cd058a1d52960045961773",
     "002b09154bbe08c892fbda33a8ea428c85a0c31c1b39a138111fb974917e5878",
     "28e374ef965c1d3f4985bbb19f16608037da90a5fcb59c561d61cfa1d6e305be",
     "34ccf850a3575e835fcce62ad48b5dfacf0893d0cf9c95f1a1f6ef8284b77e14",
@@ -341,9 +340,11 @@
     "312cdc92e182c107882d5e11012f0ee50ee8c5f96a6453c779576340ba611b47",
     "ca247fe31d1d5c448a49cb02463f2d1382f1593054739609affbd05f57c9e0ca",
     "608ffe0a476dafada3ea0e5b8fb518a2f68022bee27fc82bb7cf4a1760bd0bb6",
-    "312cdc92e182c107882d5e11012f0ee50ee8c5f96a6453c779576340ba611b47"
+    "312cdc92e182c107882d5e11012f0ee50ee8c5f96a6453c779576340ba611b47",
+    "76bd52cac44d2576450f91c4661d9f26283f973deef4611962aaa91b91c243a2",
+    "608ffe0a476dafada3ea0e5b8fb518a2f68022bee27fc82bb7cf4a1760bd0bb6"
   ],
-  "last_published_id": "post_20261222_214906",
-  "last_published_at": "2026-12-23T01:07:48.497169+00:00",
-  "last_published_topic": "Extremoduro"
+  "last_published_id": "post_20261223_010713",
+  "last_published_at": "2026-12-23T06:43:51.117618+00:00",
+  "last_published_topic": "Cinema"
 }
