@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261109_072231",
-    "fb_post_id": "1043162839046116_1556916163149591",
-    "ig_post_id": "18101695535666756",
-    "threads_post_id": "18107299592626978",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Desorden Público",
-    "image_url": "https://www.sodastereo.com/img/image_src.jpg",
-    "status": "published",
-    "executed_at": "2026-11-09T07:23:03.908825+00:00"
-  },
-  {
     "post_id": "reel_20261109",
     "post_type": "reel",
     "topic": "Alux Nahual",
@@ -2272,5 +2260,17 @@
     "image_url": "https://img.youtube.com/vi/j8nF1xZDQcU/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-22T21:49:58.013628+00:00"
+  },
+  {
+    "post_id": "post_20261222_214906",
+    "fb_post_id": "1043162839046116_1606213954886478",
+    "ig_post_id": "17951614809362495",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Extremoduro",
+    "image_url": "https://img.youtube.com/vi/uhT28QqfreU/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-23T01:07:48.497169+00:00"
   }
 ]
