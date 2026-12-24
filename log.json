@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261110_075255",
-    "fb_post_id": "1043162839046116_1558043889703485",
-    "ig_post_id": "18007380273005971",
-    "threads_post_id": "17898895260610826",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Evolución",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Tree_of_Living_Organisms_2.png/330px-Tree_of_Living_Organisms_2.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "status": "published",
-    "executed_at": "2026-11-10T07:53:29.015170+00:00"
-  },
-  {
     "post_id": "post_20261110_200659",
     "fb_post_id": "1043162839046116_1558682586306282",
     "ig_post_id": "18073726976768235",
@@ -2278,5 +2266,11 @@
     "image_url": "https://img.youtube.com/vi/54KP_NEZHks/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-23T21:50:23.285869+00:00"
+  },
+  {
+    "post_id": "post_20261223_214845",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261221_001614 — not republished",
+    "executed_at": "2026-12-24T01:15:22.345662+00:00"
   }
 ]
