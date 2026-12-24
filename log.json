@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261110_200659",
-    "fb_post_id": "1043162839046116_1558682586306282",
-    "ig_post_id": "18073726976768235",
-    "threads_post_id": "17963602454998672",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "The Great Wilderness",
-    "image_url": "https://images.pexels.com/photos/7513465/pexels-photo-7513465.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-11-10T20:07:42.657496+00:00"
-  },
-  {
     "post_id": "post_20261110_220801",
     "fb_post_id": "1043162839046116_1558767296297811",
     "ig_post_id": "18137640712737201",
@@ -2272,5 +2260,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261221_001614 — not republished",
     "executed_at": "2026-12-24T01:15:22.345662+00:00"
+  },
+  {
+    "post_id": "post_20261224_011447",
+    "fb_post_id": "1043162839046116_1607552974752576",
+    "ig_post_id": "18108833978023398",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "La Triple Nelson",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Christian_Cary.jpg",
+    "status": "published",
+    "executed_at": "2026-12-24T06:54:31.370745+00:00"
   }
 ]

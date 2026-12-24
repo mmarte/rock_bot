@@ -2,7 +2,9 @@
   "used_bands": [
     "Octavia",
     "Toque Profundo",
-    "La Triple Nelson"
+    "La Triple Nelson",
+    "Los Rodríguez",
+    "Bomba Estéreo"
   ],
   "used_poll_indices": [
     5,
@@ -16,10 +18,10 @@
     3,
     4
   ],
-  "original_type_index": 8,
-  "last_updated": "2026-12-24T01:14:57.037232+00:00",
+  "original_type_index": 9,
+  "last_updated": "2026-12-24T06:55:10.981274+00:00",
   "post_type_index": 10,
-  "total_posts": 732,
+  "total_posts": 733,
   "used_event_indices": [
     12,
     11,
@@ -33,8 +35,6 @@
   "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "la cuneta son machín|original",
-    "area 12|poll",
     "cecilia & the argonauts|youtube",
     "la renga|original",
     "cecilia & the argonauts|youtube",
@@ -132,11 +132,11 @@
     "líbido|original",
     "octavia|original",
     "toque profundo|youtube",
+    "la triple nelson|original",
+    "bomba estéreo|original",
     "la triple nelson|original"
   ],
   "used_text_hashes": [
-    "34ccf850a3575e835fcce62ad48b5dfacf0893d0cf9c95f1a1f6ef8284b77e14",
-    "a4d1e41579042f17e9fe8a438b59294784e7fe5613093b179493bcb417b1ad0e",
     "3a541babf4762521e08cb39a2e041f34b01a8aa7e3b8b712eb4466a4502e34e8",
     "c024d62f44b80040f22994eb26c239010edf51866b8cff66890552b7482dad13",
     "a4d1e41579042f17e9fe8a438b59294784e7fe5613093b179493bcb417b1ad0e",
@@ -334,9 +334,11 @@
     "76bd52cac44d2576450f91c4661d9f26283f973deef4611962aaa91b91c243a2",
     "f35d28f23e427aab0be4eed7079d6884f584508a887d662ccaf8e6ebb2056c09",
     "8a77e6a2aa8f0b0bc8eb0038d1fef68c601a21fbab1e9e817d010ea9bd738cff",
+    "af3570d97363a422a05ac2da5614ad6f29207ee96ce18542f67d18581d836cd9",
+    "91c47867bbbfb58025ed58b76baa04101c16155b1c9d7e5dd3ed1e3bf64460fd",
     "af3570d97363a422a05ac2da5614ad6f29207ee96ce18542f67d18581d836cd9"
   ],
-  "last_published_id": "post_20261223_192519",
-  "last_published_at": "2026-12-23T21:50:23.285869+00:00",
-  "last_published_topic": "Toque Profundo"
+  "last_published_id": "post_20261224_011447",
+  "last_published_at": "2026-12-24T06:54:31.370745+00:00",
+  "last_published_topic": "La Triple Nelson"
 }
