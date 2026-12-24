@@ -4,7 +4,8 @@
     "Toque Profundo",
     "La Triple Nelson",
     "Los Rodríguez",
-    "Bomba Estéreo"
+    "Bomba Estéreo",
+    "Fiel a la Vega"
   ],
   "used_poll_indices": [
     5,
@@ -18,10 +19,10 @@
     3,
     4
   ],
-  "original_type_index": 9,
-  "last_updated": "2026-12-24T06:55:10.981274+00:00",
+  "original_type_index": 10,
+  "last_updated": "2026-12-24T21:48:53.459724+00:00",
   "post_type_index": 10,
-  "total_posts": 733,
+  "total_posts": 734,
   "used_event_indices": [
     12,
     11,
@@ -32,10 +33,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "concert",
   "curation_year": 2024,
   "used_topics": [
-    "cecilia & the argonauts|youtube",
     "la renga|original",
     "cecilia & the argonauts|youtube",
     "black guayaba|original",
@@ -134,10 +134,10 @@
     "toque profundo|youtube",
     "la triple nelson|original",
     "bomba estéreo|original",
-    "la triple nelson|original"
+    "la triple nelson|original",
+    "fiel a la vega|original"
   ],
   "used_text_hashes": [
-    "3a541babf4762521e08cb39a2e041f34b01a8aa7e3b8b712eb4466a4502e34e8",
     "c024d62f44b80040f22994eb26c239010edf51866b8cff66890552b7482dad13",
     "a4d1e41579042f17e9fe8a438b59294784e7fe5613093b179493bcb417b1ad0e",
     "304e0a292199b1c97f731f354f8f765cb1b593234dcc97fc4f9b152210a2559f",
@@ -336,7 +336,8 @@
     "8a77e6a2aa8f0b0bc8eb0038d1fef68c601a21fbab1e9e817d010ea9bd738cff",
     "af3570d97363a422a05ac2da5614ad6f29207ee96ce18542f67d18581d836cd9",
     "91c47867bbbfb58025ed58b76baa04101c16155b1c9d7e5dd3ed1e3bf64460fd",
-    "af3570d97363a422a05ac2da5614ad6f29207ee96ce18542f67d18581d836cd9"
+    "af3570d97363a422a05ac2da5614ad6f29207ee96ce18542f67d18581d836cd9",
+    "338a4be95bbe41cfa07cdbb34e630313b818345ab964d311eda2aca1ae7f6f8d"
   ],
   "last_published_id": "post_20261224_011447",
   "last_published_at": "2026-12-24T06:54:31.370745+00:00",

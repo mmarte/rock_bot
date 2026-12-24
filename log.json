@@ -1,29 +1,5 @@
 [
   {
-    "post_id": "post_20261110_220801",
-    "fb_post_id": "1043162839046116_1558767296297811",
-    "ig_post_id": "18137640712737201",
-    "threads_post_id": "18148758541576189",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Cascomar",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gustavo_Cerati%2C_Madrid%2C_2006.10.10_retouched.jpg",
-    "status": "published",
-    "executed_at": "2026-11-10T22:08:35.246026+00:00"
-  },
-  {
-    "post_id": "post_20261111_010702",
-    "fb_post_id": "1043162839046116_1558885459619328",
-    "ig_post_id": "18120902945008837",
-    "threads_post_id": "17913990312487926",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Los Rabanes",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rabanes-foto_1-alta.tif",
-    "status": "published",
-    "executed_at": "2026-11-11T01:07:38.254655+00:00"
-  },
-  {
     "post_id": "post_20261111_072020",
     "fb_post_id": "1043162839046116_1559182322922975",
     "ig_post_id": "18159381022518695",
@@ -2290,5 +2266,11 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-24T16:03:19.645401+00:00"
+  },
+  {
+    "post_id": "post_20261224_065350",
+    "status": "failed",
+    "error": "FB error 324: Missing or invalid image file",
+    "executed_at": "2026-12-24T21:49:18.819207+00:00"
   }
 ]
