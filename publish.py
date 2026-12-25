@@ -682,6 +682,14 @@ def post_to_facebook_single(text, image_url):
     r      = requests.post(endpoint, data=payload, timeout=15)
     result = r.json()
     if "error" in result:
+        # FB error 324 (missing/invalid image file) means Facebook
+        # rejected the image URL itself — the post was not created.
+        # Retry once text-only so a bad image costs the photo, not
+        # the whole post (Bomba Estéreo, 2026-12-24; Soda Stereo and
+        # La Renga hit the same error earlier).
+        if image_url and str(result["error"].get("code", "")) == "324":
+            print("  FB rejected the image (error 324) — retrying text-only")
+            return post_to_facebook_single(text, None)
         raise RuntimeError("FB error " + str(result["error"].get("code","?")) + ": " + result["error"].get("message","?"))
     return result.get("post_id") or result.get("id")
 
