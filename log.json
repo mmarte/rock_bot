@@ -2272,5 +2272,23 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Zapato_3_merida_2012.jpg",
     "status": "published",
     "executed_at": "2026-12-25T07:12:27.276493+00:00"
+  },
+  {
+    "post_id": "reel_20261225",
+    "post_type": "reel",
+    "topic": "Miranda!",
+    "reel_path": "reels/reel_20261225.mp4",
+    "fb_reel_id": "1911483453417150",
+    "ig_reel_id": null,
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 26214400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-25T16:05:11.245514+00:00"
   }
 ]
