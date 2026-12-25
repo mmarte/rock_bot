@@ -1,15 +1,9 @@
 {
   "used_bands": [
-    "Octavia",
     "Toque Profundo",
-    "La Triple Nelson",
-    "Los Rodríguez",
-    "Bomba Estéreo",
-    "Fiel a la Vega",
     "Zapato 3"
   ],
   "used_poll_indices": [
-    5,
     13,
     9,
     19,
@@ -18,12 +12,13 @@
     14,
     6,
     3,
-    4
+    4,
+    1
   ],
   "original_type_index": 1,
-  "last_updated": "2026-12-25T01:09:59.842511+00:00",
+  "last_updated": "2026-12-25T07:13:10.073425+00:00",
   "post_type_index": 10,
-  "total_posts": 735,
+  "total_posts": 736,
   "used_event_indices": [
     12,
     11,
@@ -34,11 +29,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "black guayaba|original",
-    "alvacast|original",
     "frágil|poll",
     "alvacast|original",
     "altazores|youtube",
@@ -136,11 +129,11 @@
     "la triple nelson|original",
     "fiel a la vega|original",
     "zapato 3|original",
-    "fiel a la vega|original"
+    "fiel a la vega|original",
+    "toque profundo|poll",
+    "zapato 3|original"
   ],
   "used_text_hashes": [
-    "304e0a292199b1c97f731f354f8f765cb1b593234dcc97fc4f9b152210a2559f",
-    "ee92ac5728737299e3c8c1eaa3b76301566f190b7c57281dc4477c9636ffa183",
     "304e0a292199b1c97f731f354f8f765cb1b593234dcc97fc4f9b152210a2559f",
     "df0478c3a12d9c05cad2bcec67804906de7778104ed6bb4e4fcbed810970c4ec",
     "ee92ac5728737299e3c8c1eaa3b76301566f190b7c57281dc4477c9636ffa183",
@@ -338,9 +331,11 @@
     "af3570d97363a422a05ac2da5614ad6f29207ee96ce18542f67d18581d836cd9",
     "338a4be95bbe41cfa07cdbb34e630313b818345ab964d311eda2aca1ae7f6f8d",
     "fb51e44c0a30d0f851c745f3d7ce200e809076df1faa1dd90e023ac7b8802795",
-    "338a4be95bbe41cfa07cdbb34e630313b818345ab964d311eda2aca1ae7f6f8d"
+    "338a4be95bbe41cfa07cdbb34e630313b818345ab964d311eda2aca1ae7f6f8d",
+    "aa16f72d7ea71ea791c671120a2473f7776eb8b6cbfc3c8657d6ede7dfc8ec08",
+    "fb51e44c0a30d0f851c745f3d7ce200e809076df1faa1dd90e023ac7b8802795"
   ],
-  "last_published_id": "post_20261224_214847",
-  "last_published_at": "2026-12-25T01:09:18.790310+00:00",
-  "last_published_topic": "Fiel a la Vega"
+  "last_published_id": "post_20261225_010843",
+  "last_published_at": "2026-12-25T07:12:27.276493+00:00",
+  "last_published_topic": "Zapato 3"
 }

@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261111_195723",
-    "fb_post_id": "1043162839046116_1559845112856696",
-    "ig_post_id": "18340283569256128",
-    "threads_post_id": "18062035982557119",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Frágil",
-    "image_url": "https://images.pexels.com/photos/17249634/pexels-photo-17249634.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-11-11T19:58:01.241731+00:00"
-  },
-  {
     "post_id": "post_20261111_231706",
     "fb_post_id": "1043162839046116_1559965986177942",
     "ig_post_id": "18132391135838802",
@@ -2272,5 +2260,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Fiel_A_La_Vega.jpg",
     "status": "published",
     "executed_at": "2026-12-25T01:09:18.790310+00:00"
+  },
+  {
+    "post_id": "post_20261225_010843",
+    "fb_post_id": "1043162839046116_1608693457971861",
+    "ig_post_id": "18166524445501571",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Zapato 3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Zapato_3_merida_2012.jpg",
+    "status": "published",
+    "executed_at": "2026-12-25T07:12:27.276493+00:00"
   }
 ]
