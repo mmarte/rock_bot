@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "post_20261111_231706",
-    "fb_post_id": "1043162839046116_1559965986177942",
-    "ig_post_id": "18132391135838802",
-    "threads_post_id": "18104248475563258",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Malpaís",
-    "image_url": "https://images.pexels.com/photos/11156173/pexels-photo-11156173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-11-11T23:17:58.027693+00:00"
-  },
-  {
-    "post_id": "post_20261112_020919",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261003_055351 — not republished",
-    "executed_at": "2026-11-12T02:10:32.961299+00:00"
-  },
-  {
     "post_id": "post_20261112_075122",
     "fb_post_id": "1043162839046116_1560338076140733",
     "ig_post_id": "18179321269449383",
@@ -2290,5 +2272,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-25T16:05:11.245514+00:00"
+  },
+  {
+    "post_id": "post_20261225_071156",
+    "fb_post_id": "1043162839046116_1609440211230519",
+    "ig_post_id": "18190541278424156",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Toque Profundo",
+    "image_url": "https://images.pexels.com/photos/5476178/pexels-photo-5476178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-25T21:50:18.988662+00:00"
   }
 ]
