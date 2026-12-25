@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261111_072020",
-    "fb_post_id": "1043162839046116_1559182322922975",
-    "ig_post_id": "18159381022518695",
-    "threads_post_id": "17911758774580473",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Los Piojos",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/LosPiojosRiverPlate.jpg",
-    "status": "published",
-    "executed_at": "2026-11-11T07:21:06.090999+00:00"
-  },
-  {
     "post_id": "post_20261111_195723",
     "fb_post_id": "1043162839046116_1559845112856696",
     "ig_post_id": "18340283569256128",
@@ -2272,5 +2260,17 @@
     "status": "failed",
     "error": "FB error 324: Missing or invalid image file",
     "executed_at": "2026-12-24T21:49:18.819207+00:00"
+  },
+  {
+    "post_id": "post_20261224_214847",
+    "fb_post_id": "1043162839046116_1608397714668102",
+    "ig_post_id": "17880645243585374",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Fiel a la Vega",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Fiel_A_La_Vega.jpg",
+    "status": "published",
+    "executed_at": "2026-12-25T01:09:18.790310+00:00"
   }
 ]
