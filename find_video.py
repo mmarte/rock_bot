@@ -102,6 +102,59 @@ def video_matches_artist(title: str, channel: str, artists) -> bool:
     return False
 
 
+# Spanish-context markers: whole normalized tokens that show up in a
+# Spanish-language rock video's title/description (song titles, "en vivo",
+# "video oficial", lyrics, credits). Strong markers are Spanish content
+# words; weak markers are function words that need corroboration.
+# Deliberately excludes tokens common in other languages ("a", unaccented
+# "album", "music", "video").
+_SPANISH_STRONG = {
+    "vivo", "oficial", "concierto", "cancion", "banda", "presentacion",
+    "grabado", "directo", "acustico", "musica", "espanol", "disco",
+    "guitarra", "letra", "pais", "corazon", "noche", "amor", "quiero",
+    "siempre", "nunca", "historia", "nuevo", "nueva", "tema", "voz",
+}
+_SPANISH_WEAK = {
+    "de", "la", "el", "los", "las", "en", "un", "una", "con", "por",
+    "para", "del", "al", "su", "es", "rock", "como", "cuando", "donde",
+    "todo", "toda", "esta", "este", "ese", "esa", "mi", "tu", "me",
+    "te", "se", "lo", "le", "ya", "mas", "muy", "sin", "sobre",
+}
+
+
+def video_has_spanish_context(title: str, channel: str, description: str, artists=None) -> bool:
+    """Second identity signal beyond the artist name (2026-12-26).
+
+    The Dec 23 artist gate cannot tell homonyms apart: a pending Anima
+    Mundi post (Cuban prog band) linked "Anima mundi - Treasure
+    (Official Video, 2026)", a Serbian jazz project — the multi-word
+    name was in the title, so it passed, and the generated text never
+    named the band and invented "los hermanos Cárdenas". That video's
+    title/description contain no Spanish at all; a real rock-en-español
+    video almost always carries Spanish in its song title, credits or
+    description. Pass on one strong Spanish marker, two weak ones, or
+    one weak marker plus the artist named in the channel (official
+    channel with a terse title, e.g. "Area 12 - Enrique el Punk").
+    Honest limit: a homonym with Spanish text (e.g. another Spanish-
+    speaking act with the same name) still passes; this catches the
+    foreign-language species that actually occurred.
+    """
+    tokens = set(_norm(f"{title} {channel} {description}").split())
+    if tokens & _SPANISH_STRONG:
+        return True
+    weak = tokens & _SPANISH_WEAK
+    if len(weak) >= 2:
+        return True
+    if weak and artists:
+        if isinstance(artists, str):
+            artists = [artists]
+        channel_n = _norm(channel)
+        return any(name in channel_n
+                   for artist in artists
+                   for name in _artist_variants(artist))
+    return False
+
+
 def search_youtube(query: str, used_ids: list | None = None, artists=None) -> dict | None:
     if not YOUTUBE_API_KEY:
         return None
@@ -138,6 +191,10 @@ def search_youtube(query: str, used_ids: list | None = None, artists=None) -> di
                 i for i in filtered
                 if video_matches_artist(i["snippet"]["title"],
                                         i["snippet"]["channelTitle"], artists)
+                and video_has_spanish_context(
+                    i["snippet"]["title"],
+                    i["snippet"]["channelTitle"],
+                    i["snippet"].get("description", ""), artists)
             ]
             if not filtered:
                 return None

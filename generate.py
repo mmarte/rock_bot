@@ -1317,12 +1317,34 @@ def gen_youtube(client, band):
     if not video:
         return None
     image_query = get_image_query(band)
+    # 2026-12-26: ground the YouTube draft in the same Wikipedia facts as
+    # every other post type. Before this, gen_youtube wrote from the
+    # video description alone, so a wrong-artist video (Anima Mundi /
+    # Serbian jazz homonym) produced a post about that other act, with
+    # invented members, that never named the topic band.
+    facts = get_wikipedia_facts(band)
+    if facts:
+        facts_block = (
+            "DATOS VERIFICADOS sobre " + band + " (fuente: Wikipedia — tu ÚNICA fuente de hechos):\n"
+            + facts + "\n"
+            "REGLA: todo nombre, fecha, álbum, canción e integrante debe salir de estos datos. "
+            "Lo que no aparezca aquí, NO lo inventes: usa frases generales sin datos concretos. "
+            "Si la descripción del video contradice estos datos, ignora la descripción.\n\n"
+        )
+    else:
+        facts_block = (
+            "No se encontraron datos verificados sobre " + band + ". "
+            "REGLA: NO inventes nombres, fechas, álbumes, canciones ni integrantes. "
+            "Escribe solo afirmaciones generales y verdaderas.\n\n"
+        )
     prompt = (
         "Video de YouTube:\n"
         "  Título: " + video["title"] + "\n"
         "  Canal: " + video["channel"] + "\n"
         "  Descripción: " + video["description"] + "\n\n"
         "Banda: " + band + "\n\n"
+        + facts_block +
+        "Nombra a " + band + " explícitamente en el texto. "
         "Escribe el comentario apasionado. NO incluyas el link.\n"
         "image_query: '" + image_query + "'\n\n"
         "Responde ÚNICAMENTE con JSON válido."
