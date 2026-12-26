@@ -4335,7 +4335,7 @@
   },
   {
     "id": "post_20261226_005907",
-    "status": "pending",
+    "status": "failed",
     "created_at": "2026-12-26T00:59:07.930244+00:00",
     "post_type": "youtube",
     "topic": "Anima Mundi",
@@ -4352,6 +4352,6 @@
     "threads_post_id": null,
     "youtube_post_url": null,
     "published_at": null,
-    "error": null
+    "error": "Pulled before publish: linked video is a Serbian jazz project also named Anima mundi, not the Cuban band; post text invented los hermanos Cárdenas"
   }
 ]
