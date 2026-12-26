@@ -6,10 +6,11 @@
     "El Cuarteto de Nos",
     "Cascomar",
     "Cinema",
-    "Anima Mundi"
+    "Anima Mundi",
+    "Malacates Trébol Shop",
+    "Cecilia & The Argonauts"
   ],
   "used_poll_indices": [
-    13,
     9,
     19,
     8,
@@ -18,12 +19,13 @@
     6,
     3,
     4,
-    1
+    1,
+    17
   ],
-  "original_type_index": 4,
-  "last_updated": "2026-12-26T01:00:31.178564+00:00",
+  "original_type_index": 5,
+  "last_updated": "2026-12-26T17:55:37.247610+00:00",
   "post_type_index": 10,
-  "total_posts": 738,
+  "total_posts": 739,
   "used_event_indices": [
     12,
     11,
@@ -34,11 +36,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "caramelos de cianuro|original",
-    "altazores|youtube",
     "the great wilderness|poll",
     "caramelos de cianuro|original",
     "anima mundi|original",
@@ -136,11 +136,11 @@
     "cascomar|original",
     "toque profundo|poll",
     "anima mundi|youtube",
-    "cascomar|original"
+    "cascomar|original",
+    "cecilia & the argonauts|poll",
+    "cecilia & the argonauts|poll"
   ],
   "used_text_hashes": [
-    "f8fd3794f931117f82df62009f314452cc10a4f8c702bdf85dc045253b434487",
-    "266be17212f0df021c3a059ffa533b0022a486ba880abba264c0c2c203324f7f",
     "1ccefb2fd9edac0457adbb43920b791183928333071f744724676992685ee9be",
     "f8fd3794f931117f82df62009f314452cc10a4f8c702bdf85dc045253b434487",
     "7cb42ad9f4dfcc4066546158906189817f17dbd5951ee938dc8e1ba9784ec446",
@@ -338,9 +338,11 @@
     "1fd835079ed14d991189ed1b16220b658eb2812e8dc32d7283538f242900d01c",
     "aa16f72d7ea71ea791c671120a2473f7776eb8b6cbfc3c8657d6ede7dfc8ec08",
     "716e2822bacfbb37ba035ed3040c32b1cf29b54afd747348ff1d3020cac5f1e0",
-    "1fd835079ed14d991189ed1b16220b658eb2812e8dc32d7283538f242900d01c"
+    "1fd835079ed14d991189ed1b16220b658eb2812e8dc32d7283538f242900d01c",
+    "fd88d423fe85656acef7ec422852fb226aa0cef542620f40c14d6a1a9a1ee61e",
+    "fd88d423fe85656acef7ec422852fb226aa0cef542620f40c14d6a1a9a1ee61e"
   ],
-  "last_published_id": "post_20261225_214917",
-  "last_published_at": "2026-12-26T00:59:47.607409+00:00",
-  "last_published_topic": "Cascomar"
+  "last_published_id": "post_20261226_175422",
+  "last_published_at": "2026-12-26T17:55:00.630163+00:00",
+  "last_published_topic": "Cecilia & The Argonauts"
 }
