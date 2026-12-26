@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261113_072823",
-    "fb_post_id": "1043162839046116_1561555526018988",
-    "ig_post_id": "18117377291585109",
-    "threads_post_id": "18134123353704573",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Los Rodríguez",
-    "image_url": "https://img.youtube.com/vi/EmTHRdo8hmI/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-13T07:28:57.691685+00:00"
-  },
-  {
     "post_id": "reel_20261113",
     "post_type": "reel",
     "topic": "Fiel a la Vega",
@@ -2296,5 +2284,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Argo-0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "status": "published",
     "executed_at": "2026-12-26T17:55:00.630163+00:00"
+  },
+  {
+    "post_id": "post_20261226_203831",
+    "fb_post_id": "1043162839046116_1610454641129076",
+    "ig_post_id": "18115312592305271",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Malpaís",
+    "image_url": "https://img.youtube.com/vi/ttt6JLpM5bg/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-26T20:39:04.681866+00:00"
   }
 ]
