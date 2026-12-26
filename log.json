@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261112_075122",
-    "fb_post_id": "1043162839046116_1560338076140733",
-    "ig_post_id": "18179321269449383",
-    "threads_post_id": "18239184478321750",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Mecano",
-    "image_url": "https://img.youtube.com/vi/r33yywGj58U/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-12T07:51:55.834839+00:00"
-  },
-  {
     "post_id": "post_20261112_223315",
     "fb_post_id": "1043162839046116_1561115622729645",
     "ig_post_id": "17892335517653267",
@@ -2284,5 +2272,17 @@
     "image_url": "https://images.pexels.com/photos/5476178/pexels-photo-5476178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-25T21:50:18.988662+00:00"
+  },
+  {
+    "post_id": "post_20261225_214917",
+    "fb_post_id": "1043162839046116_1609573314550542",
+    "ig_post_id": "17986179450129173",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Cascomar",
+    "image_url": "https://images.pexels.com/photos/210887/pexels-photo-210887.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-26T00:59:47.607409+00:00"
   }
 ]

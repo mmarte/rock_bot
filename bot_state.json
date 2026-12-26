@@ -4,7 +4,9 @@
     "Zapato 3",
     "Juanes",
     "El Cuarteto de Nos",
-    "Cascomar"
+    "Cascomar",
+    "Cinema",
+    "Anima Mundi"
   ],
   "used_poll_indices": [
     13,
@@ -18,10 +20,10 @@
     4,
     1
   ],
-  "original_type_index": 3,
-  "last_updated": "2026-12-25T21:51:05.428610+00:00",
+  "original_type_index": 4,
+  "last_updated": "2026-12-26T01:00:31.178564+00:00",
   "post_type_index": 10,
-  "total_posts": 737,
+  "total_posts": 738,
   "used_event_indices": [
     12,
     11,
@@ -35,8 +37,6 @@
   "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "altazores|youtube",
-    "frágil|poll",
     "caramelos de cianuro|original",
     "altazores|youtube",
     "the great wilderness|poll",
@@ -134,11 +134,11 @@
     "toque profundo|poll",
     "zapato 3|original",
     "cascomar|original",
-    "toque profundo|poll"
+    "toque profundo|poll",
+    "anima mundi|youtube",
+    "cascomar|original"
   ],
   "used_text_hashes": [
-    "ee92ac5728737299e3c8c1eaa3b76301566f190b7c57281dc4477c9636ffa183",
-    "266be17212f0df021c3a059ffa533b0022a486ba880abba264c0c2c203324f7f",
     "f8fd3794f931117f82df62009f314452cc10a4f8c702bdf85dc045253b434487",
     "266be17212f0df021c3a059ffa533b0022a486ba880abba264c0c2c203324f7f",
     "1ccefb2fd9edac0457adbb43920b791183928333071f744724676992685ee9be",
@@ -336,9 +336,11 @@
     "aa16f72d7ea71ea791c671120a2473f7776eb8b6cbfc3c8657d6ede7dfc8ec08",
     "fb51e44c0a30d0f851c745f3d7ce200e809076df1faa1dd90e023ac7b8802795",
     "1fd835079ed14d991189ed1b16220b658eb2812e8dc32d7283538f242900d01c",
-    "aa16f72d7ea71ea791c671120a2473f7776eb8b6cbfc3c8657d6ede7dfc8ec08"
+    "aa16f72d7ea71ea791c671120a2473f7776eb8b6cbfc3c8657d6ede7dfc8ec08",
+    "716e2822bacfbb37ba035ed3040c32b1cf29b54afd747348ff1d3020cac5f1e0",
+    "1fd835079ed14d991189ed1b16220b658eb2812e8dc32d7283538f242900d01c"
   ],
-  "last_published_id": "post_20261225_071156",
-  "last_published_at": "2026-12-25T21:50:18.988662+00:00",
-  "last_published_topic": "Toque Profundo"
+  "last_published_id": "post_20261225_214917",
+  "last_published_at": "2026-12-26T00:59:47.607409+00:00",
+  "last_published_topic": "Cascomar"
 }
