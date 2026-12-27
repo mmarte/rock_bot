@@ -9,7 +9,10 @@
     "Anima Mundi",
     "Malacates Trébol Shop",
     "Cecilia & The Argonauts",
-    "Malpaís"
+    "Malpaís",
+    "Rucks Parker",
+    "La Vela Puerca",
+    "Alux Nahual"
   ],
   "used_poll_indices": [
     9,
@@ -23,10 +26,10 @@
     1,
     17
   ],
-  "original_type_index": 5,
-  "last_updated": "2026-12-26T20:39:26.510457+00:00",
+  "original_type_index": 6,
+  "last_updated": "2026-12-27T00:26:12.252366+00:00",
   "post_type_index": 10,
-  "total_posts": 740,
+  "total_posts": 741,
   "used_event_indices": [
     12,
     11,
@@ -40,7 +43,6 @@
   "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "anima mundi|original",
     "the great wilderness|poll",
     "dedicados|original",
     "revolber|youtube",
@@ -139,10 +141,10 @@
     "cecilia & the argonauts|poll",
     "cecilia & the argonauts|poll",
     "malpaís|youtube",
-    "malpaís|youtube"
+    "malpaís|youtube",
+    "alux nahual|youtube"
   ],
   "used_text_hashes": [
-    "7cb42ad9f4dfcc4066546158906189817f17dbd5951ee938dc8e1ba9784ec446",
     "1ccefb2fd9edac0457adbb43920b791183928333071f744724676992685ee9be",
     "013b6e1180bbf842c1b1e27e0899cf6d88c06870b50acce7964637160e8507ab",
     "88395bf563cd749c804ae90caeb40d7eb23d6bae7998ce7da0d08d46f7760d4f",
@@ -341,7 +343,8 @@
     "fd88d423fe85656acef7ec422852fb226aa0cef542620f40c14d6a1a9a1ee61e",
     "fd88d423fe85656acef7ec422852fb226aa0cef542620f40c14d6a1a9a1ee61e",
     "5da3599f21d418bdd1c492c63a0f9e408cf07e98b10c83bb4e273c37919690db",
-    "5da3599f21d418bdd1c492c63a0f9e408cf07e98b10c83bb4e273c37919690db"
+    "5da3599f21d418bdd1c492c63a0f9e408cf07e98b10c83bb4e273c37919690db",
+    "60d30b7206c523ac36036a521bd5833355c08c5f30a923db3879e34c46f4f39f"
   ],
   "last_published_id": "post_20261226_203831",
   "last_published_at": "2026-12-26T20:39:04.681866+00:00",

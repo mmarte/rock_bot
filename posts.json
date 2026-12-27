@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261104_070326",
-    "status": "published",
-    "created_at": "2026-11-04T07:03:26.344845+00:00",
-    "post_type": "poll",
-    "topic": "No Te Va Gustar",
-    "text": "Ocho años de estudio audiovisual sobre la escena underground de la capital chilena muestran que, aunque no hay un acuerdo único, tres nombres destacan en la historia del rock en español. Hablamos de la banda que ayudó a popularizar el rock en América Latina con su sonido basado en la pentatónica, del trío que hizo de la flauta un elemento central para expresar una nostalgia existencial, y del colectivo que ganó gran notoriedad tras triunfar en el Festival de Viña del Mar en 1994. Cada uno tiene su propio universo sonoro y su impacto social documentado. ¿Quién, según tú, merece el trono indiscutible?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #NoTeVaGustar #LaLey #LosPrisioneros\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "118407522e886d10dfd16a38a41ba68ac520b1f2dd695d5b306916edc62f6ed0",
-    "image_query": "No Te Va Gustar Uruguay rock band",
-    "extra_topics": [],
-    "post_year": "1994",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1551267470381127",
-    "ig_post_id": "18018594425748007",
-    "threads_post_id": "18191225194407664",
-    "youtube_post_url": null,
-    "published_at": "2026-11-04T07:04:01.016225+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261104_200944",
     "status": "skipped_duplicate",
     "created_at": "2026-11-04T20:09:44.262058+00:00",
@@ -4356,5 +4335,26 @@
     "youtube_post_url": null,
     "published_at": "2026-12-26T20:39:04.681866+00:00",
     "error": null
+  },
+  {
+    "id": "post_20261227_002549",
+    "status": "skipped_duplicate",
+    "created_at": "2026-12-27T00:25:49.170910+00:00",
+    "post_type": "youtube",
+    "topic": "Alux Nahual",
+    "text": "¿Qué tan electrizante puede ser una presentación en vivo cuando el escenario se convierte en un tributo a grandes figuras del folklore? En esta actuación completa de Alux Nahual en el Parque Central, la banda guatemalteca despliega la fuerza que los ha convertido en un referente cultural del istmo. Cada acorde de sus canciones y la intensidad de sus interpretaciones se sienten como una conversación íntima con el público, mientras los aplausos reverberan por toda la plaza. La manera en que el grupo mezcla sus raíces progresivas con la emotividad del homenaje crea un momento único, difícil de replicar en estudio. No es solo un concierto, es una declaración de respeto y una muestra de por qué Alux Nahual sigue siendo esencial en la historia del rock centroamericano. ¿Cuál es tu parte favorita de este espectáculo y qué recuerdo te trae a la mente?\n\nhttps://www.youtube.com/watch?v=EqK0fJIPk_A\n\nLo Mejor del Rock en Español les presenta: #AluxNahual\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #AluxNahual\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "60d30b7206c523ac36036a521bd5833355c08c5f30a923db3879e34c46f4f39f",
+    "image_query": "Alux Nahual rock band concert",
+    "extra_topics": [],
+    "post_year": "",
+    "curation_year": "2024",
+    "video_url": "https://www.youtube.com/watch?v=EqK0fJIPk_A",
+    "concert_url": null,
+    "fb_post_id": null,
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": null,
+    "error": "Duplicate of post_20261215_130911 — not republished"
   }
 ]

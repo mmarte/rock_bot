@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261113",
-    "post_type": "reel",
-    "topic": "Fiel a la Vega",
-    "reel_path": "reels/reel_20261113.mp4",
-    "fb_reel_id": "1002513888924617",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 15728640: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-11-13T16:51:58.892439+00:00"
-  },
-  {
     "post_id": "post_20261113_201049",
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261110_200659 — not republished",
@@ -2296,5 +2278,11 @@
     "image_url": "https://img.youtube.com/vi/ttt6JLpM5bg/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-26T20:39:04.681866+00:00"
+  },
+  {
+    "post_id": "post_20261227_002549",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261215_130911 — not republished",
+    "executed_at": "2026-12-27T00:26:37.577422+00:00"
   }
 ]
