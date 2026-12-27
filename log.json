@@ -1,11 +1,5 @@
 [
   {
-    "post_id": "post_20261113_201049",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261110_200659 — not republished",
-    "executed_at": "2026-11-13T20:11:59.371178+00:00"
-  },
-  {
     "post_id": "post_20261113_222207",
     "fb_post_id": "1043162839046116_1562345005940040",
     "ig_post_id": "18078485705744236",
@@ -2284,5 +2278,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261215_130911 — not republished",
     "executed_at": "2026-12-27T00:26:37.577422+00:00"
+  },
+  {
+    "post_id": "post_20261227_064351",
+    "fb_post_id": "1043162839046116_1610837791090761",
+    "ig_post_id": "17980165047153347",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Gandhi",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Grupo_gandhi.jpg",
+    "status": "published",
+    "executed_at": "2026-12-27T06:44:27.328662+00:00"
   }
 ]

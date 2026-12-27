@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261104_200944",
-    "status": "skipped_duplicate",
-    "created_at": "2026-11-04T20:09:44.262058+00:00",
-    "post_type": "original",
-    "topic": "Cinema",
-    "text": "⚡ Sonido: Cinema fusiona la crudeza del post-punk con sintetizadores new-wave, creando atmósferas densas y coros melódicos. La guitarra de Luis Ochoa evoca sonidos oscuros mientras la voz rasgada de Alejandro Gutiérrez le da un toque distintivo. 🎸\n\n📜 Historia: La agrupación surgió en Monterrey a finales de la década de 2000, cuando Gutiérrez y Ochoa se reunieron con el baterista Carlos Méndez. Su trayectoria los llevó a lanzar varios trabajos que consolidaron su presencia en la escena indie mexicana, ganando un amplio reconocimiento por su propuesta sonora.\n\n🚀 Momento decisivo: Sus presentaciones en grandes festivales marcaron un antes y un después para la banda; la respuesta del público impulsó la popularidad de su discografía y les valió reconocimientos en la industria. ¿Cuál de sus canciones crees que mejor representa esa explosión de energía?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Cinema\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "fefe166b10a6ecd3f5c9aeea7f951731762e66d8dbddbba7662f0551e5821168",
-    "image_query": "Cinema rock band concert",
-    "extra_topics": [],
-    "post_year": "2008",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": null,
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "published_at": null,
-    "error": "Duplicate of post_20261031_003146 — not republished"
-  },
-  {
     "id": "post_20261104_222224",
     "status": "published",
     "created_at": "2026-11-04T22:22:24.796353+00:00",
@@ -4356,5 +4335,31 @@
     "youtube_post_url": null,
     "published_at": null,
     "error": "Duplicate of post_20261215_130911 — not republished"
+  },
+  {
+    "id": "post_20261227_064351",
+    "status": "published",
+    "created_at": "2026-12-27T06:43:51.011266+00:00",
+    "post_type": "original",
+    "topic": "Gandhi",
+    "text": "La escena del rock costarricense cuenta con un referente de excelencia técnica que trasciende fronteras: Gandhi. Formada en 1993 en San José, la banda ha destacado por su capacidad para mezclar influencias diversas, desde rock y reggae hasta jazz, ritmos latinos, metal y música electrónica, logrando una cohesión sonora única. Su trayectoria incluye colaboraciones con productores destacados como Tweety González (conocido por su trabajo con Fito Páez y Soda Stereo), Sabo Romo (Caifanes, Jaguares) y Stevie Salas (Mick Jagger, Rod Stewart, Dave Grohl). Además, su participación en el disco 'Tributo a Soda Stereo' y sus conciertos compartidos con grupos como Deep Purple, Aerosmith, Guns N' Roses, La Ley, Aterciopelados y Café Tacvba confirman su solidez en el género. A día de hoy, su estatus como leyenda del rock nacional e internacional se sustenta en la precisión de sus ejecuciones y la energía de sus presentaciones. ¿Qué canción de Gandhi consideras la que mejor representa esa versatilidad musical?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Gandhi #SodaStereo #CafeTacvba #Caifanes\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "a7388ed087289d82ac6ac716da56c5228dd446e3d38719487bc53e86fbfaf970",
+    "image_query": "Gandhi rock band concert",
+    "extra_topics": [
+      "Soda Stereo",
+      "Café Tacvba",
+      "Caifanes",
+      "La Ley"
+    ],
+    "post_year": "1993",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1610837791090761",
+    "ig_post_id": "17980165047153347",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-27T06:44:27.328662+00:00",
+    "error": null
   }
 ]
