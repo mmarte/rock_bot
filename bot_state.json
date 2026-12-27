@@ -14,10 +14,12 @@
     "La Vela Puerca",
     "Alux Nahual",
     "Gandhi",
-    "Amen"
+    "Amen",
+    "Revolber",
+    "Mecano",
+    "Bohemia Suburbana"
   ],
   "used_poll_indices": [
-    9,
     19,
     8,
     12,
@@ -26,12 +28,13 @@
     3,
     4,
     1,
-    17
+    17,
+    18
   ],
-  "original_type_index": 7,
-  "last_updated": "2026-12-27T18:19:59.444912+00:00",
+  "original_type_index": 8,
+  "last_updated": "2026-12-27T21:19:08.051235+00:00",
   "post_type_index": 10,
-  "total_posts": 743,
+  "total_posts": 744,
   "used_event_indices": [
     12,
     11,
@@ -42,10 +45,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "habana abierta|youtube",
     "revolber|youtube",
     "amen|original",
     "habana abierta|youtube",
@@ -144,10 +146,10 @@
     "gandhi|original",
     "gandhi|original",
     "amen|youtube",
-    "amen|youtube"
+    "amen|youtube",
+    "bohemia suburbana|poll"
   ],
   "used_text_hashes": [
-    "88395bf563cd749c804ae90caeb40d7eb23d6bae7998ce7da0d08d46f7760d4f",
     "ceb97407ebd4c2a01e9c005805581f938a402ccd501acdd4d5e9618c92b0f55a",
     "c6b84ed33c3f0f8c4adfa0cd0908f5ad610afe257ec1425058db154541ceafb1",
     "aa309333f3fbefb23417117e84abaa83bfa320b8611e0c586dbc34a57f1b2de9",
@@ -346,7 +348,8 @@
     "a7388ed087289d82ac6ac716da56c5228dd446e3d38719487bc53e86fbfaf970",
     "a7388ed087289d82ac6ac716da56c5228dd446e3d38719487bc53e86fbfaf970",
     "8553a5ba511586788c2ad2766f6958abc1a1f79e9046d46d1146729e685d94b9",
-    "8553a5ba511586788c2ad2766f6958abc1a1f79e9046d46d1146729e685d94b9"
+    "8553a5ba511586788c2ad2766f6958abc1a1f79e9046d46d1146729e685d94b9",
+    "67d02fd402168de4e114339dc0398553307d90ec780fe63fa90ac327cbfb7dad"
   ],
   "last_published_id": "post_20261227_181906",
   "last_published_at": "2026-12-27T18:19:39.454003+00:00",
