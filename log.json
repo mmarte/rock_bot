@@ -2290,5 +2290,23 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Grupo_gandhi.jpg",
     "status": "published",
     "executed_at": "2026-12-27T06:44:27.328662+00:00"
+  },
+  {
+    "post_id": "reel_20261227",
+    "post_type": "reel",
+    "topic": "Fito Páez",
+    "reel_path": "reels/reel_20261227.mp4",
+    "fb_reel_id": "1670276238175057",
+    "ig_reel_id": "18045825545894508",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-27T15:49:24.909925+00:00"
   }
 ]
