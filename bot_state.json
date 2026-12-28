@@ -1,6 +1,5 @@
 {
   "used_bands": [
-    "Zapato 3",
     "Juanes",
     "El Cuarteto de Nos",
     "Cascomar",
@@ -19,7 +18,8 @@
     "Bohemia Suburbana",
     "Frágil",
     "No Te Va Gustar",
-    "Los Rabanes"
+    "Los Rabanes",
+    "Habana Abierta"
   ],
   "used_poll_indices": [
     19,
@@ -33,10 +33,10 @@
     17,
     18
   ],
-  "original_type_index": 10,
-  "last_updated": "2026-12-28T00:44:45.371871+00:00",
+  "original_type_index": 1,
+  "last_updated": "2026-12-28T07:35:53.530582+00:00",
   "post_type_index": 10,
-  "total_posts": 745,
+  "total_posts": 746,
   "used_event_indices": [
     12,
     11,
@@ -47,11 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "hoy_en_historia",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "amen|original",
-    "habana abierta|youtube",
     "evolución|youtube",
     "amen|original",
     "altazores|original",
@@ -149,11 +147,11 @@
     "amen|youtube",
     "amen|youtube",
     "bohemia suburbana|poll",
-    "los rabanes|original"
+    "los rabanes|original",
+    "habana abierta|original",
+    "habana abierta|original"
   ],
   "used_text_hashes": [
-    "c6b84ed33c3f0f8c4adfa0cd0908f5ad610afe257ec1425058db154541ceafb1",
-    "aa309333f3fbefb23417117e84abaa83bfa320b8611e0c586dbc34a57f1b2de9",
     "47a333cae5956c09c5e561a01af0915980984b09f1dd7371462181290ef407d7",
     "2e88d70dbbbcc082452c97c5c6d5e65ac7d4a1c2817948a8f7e73374c3c799bb",
     "47a333cae5956c09c5e561a01af0915980984b09f1dd7371462181290ef407d7",
@@ -351,9 +349,11 @@
     "8553a5ba511586788c2ad2766f6958abc1a1f79e9046d46d1146729e685d94b9",
     "8553a5ba511586788c2ad2766f6958abc1a1f79e9046d46d1146729e685d94b9",
     "67d02fd402168de4e114339dc0398553307d90ec780fe63fa90ac327cbfb7dad",
-    "25b2d1e832d8083bbe27cf0dd80176e8d52d19fb62fb28c20af156ae52581d74"
+    "25b2d1e832d8083bbe27cf0dd80176e8d52d19fb62fb28c20af156ae52581d74",
+    "6afea47e5652e43a2a8b26d4561dfc2ad91ccf52d2b518ff5bec707de7f074a3",
+    "6afea47e5652e43a2a8b26d4561dfc2ad91ccf52d2b518ff5bec707de7f074a3"
   ],
-  "last_published_id": "post_20261227_181906",
-  "last_published_at": "2026-12-27T18:19:39.454003+00:00",
-  "last_published_topic": "Amen"
+  "last_published_id": "post_20261228_073439",
+  "last_published_at": "2026-12-28T07:35:13.302896+00:00",
+  "last_published_topic": "Habana Abierta"
 }

@@ -1,11 +1,5 @@
 [
   {
-    "post_id": "post_20261114_183642",
-    "status": "failed",
-    "error": "FB error 1: Please reduce the amount of data you're asking for, then retry your request",
-    "executed_at": "2026-11-14T18:37:13.326594+00:00"
-  },
-  {
     "post_id": "post_20261114_210451",
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260915_053424 — not republished",
@@ -2278,5 +2272,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261111_010702 — not republished",
     "executed_at": "2026-12-28T00:45:10.812365+00:00"
+  },
+  {
+    "post_id": "post_20261228_073439",
+    "fb_post_id": "1043162839046116_1611944740980066",
+    "ig_post_id": "18190021744422445",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Habana Abierta",
+    "image_url": "https://images.pexels.com/photos/5476178/pexels-photo-5476178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2026-12-28T07:35:13.302896+00:00"
   }
 ]
