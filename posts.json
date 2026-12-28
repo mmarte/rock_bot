@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261105_223018",
-    "status": "published",
-    "created_at": "2026-11-05T22:30:18.961112+00:00",
-    "post_type": "original",
-    "topic": "La Vela Puerca",
-    "text": "¿Quién diría que una banda que cambió el panorama del rock uruguayo nació en plena Navidad? El 24 de diciembre de 1995, un grupo de amigos decidió armar lo que hoy conocemos como La Vela Puerca. No fue un ensayo técnico ni una reunión formal; fue un encuentro entre Sebastián Teysera, alias el Enano, Sebastián Cebolla Cebreiro, Nicolás Mandril Lieutier, José Pepe Canedo, Rafael Di Bello, Santiago Butler, Carlos Coli Quijano, Alejandro Piccone y Diego Méndez. Esta formación inicial mezclaba voces potentes con una base rítmica firme, sentando las bases de un sonido que se destacaría en la segunda mitad de los noventa.\n\nHay un dato que mucha gente olvida: la estabilidad de la batería fue un factor crítico en su consolidación. Lucas De Azevedo estuvo al frente de la batería hasta mediados de 2004, momento en el que debió abandonar el proyecto por motivos de salud. Su salida marcó un punto de inflexión en la estructura interna de la banda, obligando a reelaborar la dinámica en vivo de una agrupación que ya venía ganando reconocencia internacional. No se trataba solo de tocar juntos, sino de sostener una identidad propia en medio de la explosión del nuevo rock uruguayo. ¿Crees que mantener esa esencia desde los inicios fue clave para su éxito?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #LaVelaPuerca\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "44d1f0eaf6b625adcda90f745343d848a14e5d333315a9bac105d680f13859e5",
-    "image_query": "La Vela Puerca rock band concert",
-    "extra_topics": [],
-    "post_year": "1995",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1553124166862124",
-    "ig_post_id": "18104803118634962",
-    "threads_post_id": "18042527225842206",
-    "youtube_post_url": null,
-    "published_at": "2026-11-05T22:30:50.300213+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261106_012602",
     "status": "published",
     "created_at": "2026-11-06T01:26:02.859291+00:00",
@@ -4359,6 +4338,27 @@
     "threads_post_id": null,
     "youtube_post_url": null,
     "published_at": "2026-12-28T07:35:13.302896+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261228_230753",
+    "status": "published",
+    "created_at": "2026-12-28T23:07:53.287717+00:00",
+    "post_type": "youtube",
+    "topic": "Los Fabulosos Cadillacs",
+    "text": "Hay una potencia en Los Fabulosos Cadillacs que no se diluye con los años, sino que se condensa en algo más denso y descomunal. Desde que fundaron el grupo en Buenos Aires en 1984, han construido una discografía de 16 discos que desafía las etiquetas, mezclando ska, rock y ritmos alterlatinos con una precisión que pocos logran. No se trata de nostalgia barata, sino de una vigencia demoledora que se apoya en hits reconocidos por críticos y premiados con galardones de la Fundación Konex y MTV Latinoamérica. Incluso promocionando trabajos posteriores como La salvación de Solo y Juan, su capacidad para conectar con el público en festivales masivos sigue siendo un fenómeno aparte. La autoridad de este conjunto no busca aprobación, simplemente impone su estándar. ¿Qué momento específico de este setlist te hizo sentir que la banda está en su mejor momento creativo?\n\nhttps://www.youtube.com/watch?v=9XUxdBeU3I0\n\nLo Mejor del Rock en Español les presenta: #LosFabulososCadillacs\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #LosFabulososCadillacs\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "70829e45b999d505f292efebe21a372e24fe9997aec6d782a20075bde77bdd55",
+    "image_query": "Los Fabulosos Cadillacs Argentina ska rock",
+    "extra_topics": [],
+    "post_year": "2022",
+    "curation_year": "2024",
+    "video_url": "https://www.youtube.com/watch?v=9XUxdBeU3I0",
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1612662834241590",
+    "ig_post_id": "18022745801971467",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-28T23:08:39.744287+00:00",
     "error": null
   }
 ]

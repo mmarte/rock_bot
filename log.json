@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "post_20261114_210451",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20260915_053424 — not republished",
-    "executed_at": "2026-11-14T21:06:31.235735+00:00"
-  },
-  {
-    "post_id": "post_20261115_005100",
-    "fb_post_id": "1043162839046116_1563584005816140",
-    "ig_post_id": "18014603958000740",
-    "threads_post_id": "18032291678858643",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Extremoduro",
-    "image_url": "https://images.pexels.com/photos/29872936/pexels-photo-29872936.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-11-15T00:51:33.815347+00:00"
-  },
-  {
     "post_id": "post_20261114_183642",
     "fb_post_id": "1043162839046116_1563898579118016",
     "ig_post_id": "18122233286281669",
@@ -2302,5 +2284,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-28T19:34:43.102186+00:00"
+  },
+  {
+    "post_id": "post_20261228_230753",
+    "fb_post_id": "1043162839046116_1612662834241590",
+    "ig_post_id": "18022745801971467",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Los Fabulosos Cadillacs",
+    "image_url": "https://img.youtube.com/vi/9XUxdBeU3I0/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-28T23:08:39.744287+00:00"
   }
 ]
