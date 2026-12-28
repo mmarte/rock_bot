@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261114",
-    "post_type": "reel",
-    "topic": "El Cuarteto de Nos",
-    "reel_path": "reels/reel_20261114.mp4",
-    "fb_reel_id": "1875675536940372",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 26214400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-11-14T15:27:04.464521+00:00"
-  },
-  {
     "post_id": "post_20261114_183642",
     "status": "failed",
     "error": "FB error 1: Please reduce the amount of data you're asking for, then retry your request",
@@ -2290,5 +2272,11 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261126_220240 — not republished",
     "executed_at": "2026-12-27T21:19:33.314324+00:00"
+  },
+  {
+    "post_id": "post_20261228_004347",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261111_010702 — not republished",
+    "executed_at": "2026-12-28T00:45:10.812365+00:00"
   }
 ]

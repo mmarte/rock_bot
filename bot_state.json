@@ -1,6 +1,5 @@
 {
   "used_bands": [
-    "Toque Profundo",
     "Zapato 3",
     "Juanes",
     "El Cuarteto de Nos",
@@ -17,7 +16,10 @@
     "Amen",
     "Revolber",
     "Mecano",
-    "Bohemia Suburbana"
+    "Bohemia Suburbana",
+    "Frágil",
+    "No Te Va Gustar",
+    "Los Rabanes"
   ],
   "used_poll_indices": [
     19,
@@ -31,10 +33,10 @@
     17,
     18
   ],
-  "original_type_index": 8,
-  "last_updated": "2026-12-27T21:19:08.051235+00:00",
+  "original_type_index": 10,
+  "last_updated": "2026-12-28T00:44:45.371871+00:00",
   "post_type_index": 10,
-  "total_posts": 744,
+  "total_posts": 745,
   "used_event_indices": [
     12,
     11,
@@ -45,10 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "poll",
+  "last_post_type": "hoy_en_historia",
   "curation_year": 2024,
   "used_topics": [
-    "revolber|youtube",
     "amen|original",
     "habana abierta|youtube",
     "evolución|youtube",
@@ -147,10 +148,10 @@
     "gandhi|original",
     "amen|youtube",
     "amen|youtube",
-    "bohemia suburbana|poll"
+    "bohemia suburbana|poll",
+    "los rabanes|original"
   ],
   "used_text_hashes": [
-    "ceb97407ebd4c2a01e9c005805581f938a402ccd501acdd4d5e9618c92b0f55a",
     "c6b84ed33c3f0f8c4adfa0cd0908f5ad610afe257ec1425058db154541ceafb1",
     "aa309333f3fbefb23417117e84abaa83bfa320b8611e0c586dbc34a57f1b2de9",
     "47a333cae5956c09c5e561a01af0915980984b09f1dd7371462181290ef407d7",
@@ -349,7 +350,8 @@
     "a7388ed087289d82ac6ac716da56c5228dd446e3d38719487bc53e86fbfaf970",
     "8553a5ba511586788c2ad2766f6958abc1a1f79e9046d46d1146729e685d94b9",
     "8553a5ba511586788c2ad2766f6958abc1a1f79e9046d46d1146729e685d94b9",
-    "67d02fd402168de4e114339dc0398553307d90ec780fe63fa90ac327cbfb7dad"
+    "67d02fd402168de4e114339dc0398553307d90ec780fe63fa90ac327cbfb7dad",
+    "25b2d1e832d8083bbe27cf0dd80176e8d52d19fb62fb28c20af156ae52581d74"
   ],
   "last_published_id": "post_20261227_181906",
   "last_published_at": "2026-12-27T18:19:39.454003+00:00",
