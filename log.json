@@ -2284,5 +2284,23 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Vamoslavela.jpg",
     "status": "published",
     "executed_at": "2026-12-29T07:49:17.990817+00:00"
+  },
+  {
+    "post_id": "reel_20261229",
+    "post_type": "reel",
+    "topic": "Zapato 3",
+    "reel_path": "reels/reel_20261229.mp4",
+    "fb_reel_id": "1689086032682678",
+    "ig_reel_id": "18084134606737524",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-29T16:54:52.464322+00:00"
   }
 ]
