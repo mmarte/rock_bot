@@ -718,6 +718,12 @@ _META_LEAK_PHRASES = (
     "no tengo datos suficientes", "si dispones de informacion",
     "estare encantado de ayudarte", "encantada de ayudarte a",
     "i don't have verifiable", "i do not have verifiable",
+    # Dec 29 La Vela Puerca post: model apologising that it could not
+    # offer a ranking because it did not have the titles/dates, instead
+    # of writing the post. Page copy never speaks in this voice.
+    "lamento no poder", "no poder ofrecer", "no dispongo de",
+    "no cuento con los datos", "no cuento con informacion",
+    "i don't have the titles", "i do not have the titles",
 )
 
 
