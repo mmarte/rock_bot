@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261115",
-    "post_type": "reel",
-    "topic": "Hombres G",
-    "reel_path": "reels/reel_20261115.mp4",
-    "fb_reel_id": "4539030136352534",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 10485760: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-11-15T15:58:09.814712+00:00"
-  },
-  {
     "post_id": "post_20261115_072015",
     "fb_post_id": "1043162839046116_1564516872389520",
     "ig_post_id": "18151276297545573",
@@ -2296,5 +2278,11 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/La_Ley_Chile_2016.png",
     "status": "published",
     "executed_at": "2026-12-29T01:47:37.464277+00:00"
+  },
+  {
+    "post_id": "post_20261229_033109",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261215_151937 — not republished",
+    "executed_at": "2026-12-29T03:32:15.427544+00:00"
   }
 ]
