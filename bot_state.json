@@ -1,7 +1,8 @@
 {
   "used_bands": [
     "Revolber",
-    "Café Tacvba"
+    "Café Tacvba",
+    "La Vela Puerca"
   ],
   "used_poll_indices": [
     8,
@@ -15,10 +16,10 @@
     18,
     7
   ],
-  "original_type_index": 3,
-  "last_updated": "2026-12-29T03:31:50.042300+00:00",
+  "original_type_index": 4,
+  "last_updated": "2026-12-29T07:49:59.047787+00:00",
   "post_type_index": 10,
-  "total_posts": 749,
+  "total_posts": 750,
   "used_event_indices": [
     12,
     11,
@@ -29,11 +30,9 @@
     30,
     23
   ],
-  "last_post_type": "cover",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "altazores|original",
-    "café tacvba|cover",
     "alux nahual|youtube",
     "los chicos|youtube",
     "café tacvba|cover",
@@ -131,11 +130,11 @@
     "los fabulosos cadillacs|youtube",
     "la ley|original",
     "la ley|original",
-    "café tacvba|cover"
+    "café tacvba|cover",
+    "la vela puerca|original",
+    "la vela puerca|original"
   ],
   "used_text_hashes": [
-    "cb070e98e07ef2f83a29caab5d3c42b959db36fb44117426f108d31e1689cf05",
-    "b6b6cf9f3b27ee083003ca521eac1fbe3d0e3f6bd76914ff06537bc8c3aa6eed",
     "70bf2d9d6733d02381f65f0ac62ff1f7c316c21b3a0586e182abc9e3d294b5d9",
     "5904a3b0a309adcb1ae79393fbc8b9047ae4327fef67becf3247d9c2c61f35cd",
     "51ddacf15a57bd4ea2bae7bfe6b05162000aa808c214e853dca9e02b5d3304ab",
@@ -333,9 +332,11 @@
     "70829e45b999d505f292efebe21a372e24fe9997aec6d782a20075bde77bdd55",
     "c83cd89d9bc42427e669d3e85e6fe01ea9ae3a8916c60fa856139e770af0bb03",
     "c83cd89d9bc42427e669d3e85e6fe01ea9ae3a8916c60fa856139e770af0bb03",
-    "dffd033968a82189bca0f9b7d415a0fa4e5a5589a1c6a181d27174b8b66b97b3"
+    "dffd033968a82189bca0f9b7d415a0fa4e5a5589a1c6a181d27174b8b66b97b3",
+    "ca6620c9e7edd0ce708293c9432be08ccdf6c1ad365b854d5ff4bcef92aa2513",
+    "ca6620c9e7edd0ce708293c9432be08ccdf6c1ad365b854d5ff4bcef92aa2513"
   ],
-  "last_published_id": "post_20261229_014612",
-  "last_published_at": "2026-12-29T01:47:37.464277+00:00",
-  "last_published_topic": "La Ley"
+  "last_published_id": "post_20261229_074846",
+  "last_published_at": "2026-12-29T07:49:17.990817+00:00",
+  "last_published_topic": "La Vela Puerca"
 }

@@ -1,29 +1,5 @@
 [
   {
-    "id": "post_20261106_194712",
-    "status": "published",
-    "created_at": "2026-11-06T19:47:12.922788+00:00",
-    "post_type": "poll",
-    "topic": "Los Prisioneros",
-    "text": "En el rock en español, el amor no siempre es un cuento de hadas; a veces es herida abierta, a veces es la canción que cantas a gritos en la soledad de tu habitación. Soda Stereo definió la melancolía ochentera con producción impecable y letras que duelen bonito, mientras Maná llevó esa rabia romántica a estadios enteros donde todos coreaban la misma frustración. No hay empatía como la de quienes cantaban 'Me Necesito' con los ojos cerrados en 1990.\n\n👍 Ella Usó Mi Cabeza - Soda Stereo\n❤️ De Música Ligera - Soda Stereo\n😮 Me Necesito - Maná\n\n¿Cuál te destripó el corazón?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #LosPrisioneros #SodaStereo #Mana\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "fcb3525bbf5d6e20dee1e0eba185e4b1f4af72c86fddf8e74422dad0208253d1",
-    "image_query": "Los Prisioneros Chile rock band",
-    "extra_topics": [
-      "Soda Stereo",
-      "Maná"
-    ],
-    "post_year": "1990",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1554205893420618",
-    "ig_post_id": "17997989649013377",
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "published_at": "2026-11-06T19:47:50.763306+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261106_215544",
     "status": "published",
     "created_at": "2026-11-06T21:55:44.463569+00:00",
@@ -4357,5 +4333,26 @@
     "youtube_post_url": null,
     "published_at": null,
     "error": "Duplicate of post_20261215_151937 — not republished"
+  },
+  {
+    "id": "post_20261229_074846",
+    "status": "published",
+    "created_at": "2026-12-29T07:48:46.961175+00:00",
+    "post_type": "original",
+    "topic": "La Vela Puerca",
+    "text": "Lamento no poder ofrecer un ranking de álbumes o canciones de La Vela Puerca con explicaciones detalladas, ya que en este momento no dispongo de los títulos ni de las fechas de lanzamiento. ¡Tengo muchísima energía para compartir su música! ¿Qué álbum de La Vela Puerca te gustaría que analicemos?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #LaVelaPuerca\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "ca6620c9e7edd0ce708293c9432be08ccdf6c1ad365b854d5ff4bcef92aa2513",
+    "image_query": "La Vela Puerca rock band concert",
+    "extra_topics": [],
+    "post_year": "",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1613016577539549",
+    "ig_post_id": "17918383677565025",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-29T07:49:17.990817+00:00",
+    "error": null
   }
 ]

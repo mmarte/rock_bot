@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261115_072015",
-    "fb_post_id": "1043162839046116_1564516872389520",
-    "ig_post_id": "18151276297545573",
-    "threads_post_id": "18120108352814669",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Malacates Trébol Shop",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Shery_con_Malacates_Trebol_Shop.jpg/330px-Shery_con_Malacates_Trebol_Shop.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "status": "published",
-    "executed_at": "2026-11-15T19:13:23.054827+00:00"
-  },
-  {
     "post_id": "post_20261115_191235",
     "fb_post_id": "1043162839046116_1564601719047702",
     "ig_post_id": "18128848720671569",
@@ -2284,5 +2272,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261215_151937 — not republished",
     "executed_at": "2026-12-29T03:32:15.427544+00:00"
+  },
+  {
+    "post_id": "post_20261229_074846",
+    "fb_post_id": "1043162839046116_1613016577539549",
+    "ig_post_id": "17918383677565025",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "La Vela Puerca",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Vamoslavela.jpg",
+    "status": "published",
+    "executed_at": "2026-12-29T07:49:17.990817+00:00"
   }
 ]
