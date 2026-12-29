@@ -1,8 +1,5 @@
 {
   "used_bands": [
-    "Cascomar",
-    "Cinema",
-    "Anima Mundi",
     "Malacates Trébol Shop",
     "Cecilia & The Argonauts",
     "Malpaís",
@@ -19,7 +16,10 @@
     "Los Rabanes",
     "Habana Abierta",
     "Ádammo",
-    "Los Fabulosos Cadillacs"
+    "Los Fabulosos Cadillacs",
+    "Grupo Armado",
+    "Flou",
+    "La Ley"
   ],
   "used_poll_indices": [
     8,
@@ -33,10 +33,10 @@
     18,
     7
   ],
-  "original_type_index": 1,
-  "last_updated": "2026-12-28T23:08:51.964221+00:00",
+  "original_type_index": 2,
+  "last_updated": "2026-12-29T01:48:07.417172+00:00",
   "post_type_index": 10,
-  "total_posts": 747,
+  "total_posts": 748,
   "used_event_indices": [
     12,
     11,
@@ -47,11 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "altazores|original",
-    "evolución|youtube",
     "alux nahual|youtube",
     "altazores|original",
     "café tacvba|cover",
@@ -149,11 +147,11 @@
     "habana abierta|original",
     "habana abierta|original",
     "los fabulosos cadillacs|youtube",
-    "los fabulosos cadillacs|youtube"
+    "los fabulosos cadillacs|youtube",
+    "la ley|original",
+    "la ley|original"
   ],
   "used_text_hashes": [
-    "47a333cae5956c09c5e561a01af0915980984b09f1dd7371462181290ef407d7",
-    "eecd71c9fb9c0c06720489f9a9a8f93de882f920ccba0e072b03c5337329ccdd",
     "2e88d70dbbbcc082452c97c5c6d5e65ac7d4a1c2817948a8f7e73374c3c799bb",
     "cb070e98e07ef2f83a29caab5d3c42b959db36fb44117426f108d31e1689cf05",
     "b6b6cf9f3b27ee083003ca521eac1fbe3d0e3f6bd76914ff06537bc8c3aa6eed",
@@ -351,9 +349,11 @@
     "6afea47e5652e43a2a8b26d4561dfc2ad91ccf52d2b518ff5bec707de7f074a3",
     "6afea47e5652e43a2a8b26d4561dfc2ad91ccf52d2b518ff5bec707de7f074a3",
     "70829e45b999d505f292efebe21a372e24fe9997aec6d782a20075bde77bdd55",
-    "70829e45b999d505f292efebe21a372e24fe9997aec6d782a20075bde77bdd55"
+    "70829e45b999d505f292efebe21a372e24fe9997aec6d782a20075bde77bdd55",
+    "c83cd89d9bc42427e669d3e85e6fe01ea9ae3a8916c60fa856139e770af0bb03",
+    "c83cd89d9bc42427e669d3e85e6fe01ea9ae3a8916c60fa856139e770af0bb03"
   ],
-  "last_published_id": "post_20261228_230753",
-  "last_published_at": "2026-12-28T23:08:39.744287+00:00",
-  "last_published_topic": "Los Fabulosos Cadillacs"
+  "last_published_id": "post_20261229_014612",
+  "last_published_at": "2026-12-29T01:47:37.464277+00:00",
+  "last_published_topic": "La Ley"
 }

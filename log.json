@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261114_183642",
-    "fb_post_id": "1043162839046116_1563898579118016",
-    "ig_post_id": "18122233286281669",
-    "threads_post_id": "17975238753177778",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Grupo Armado",
-    "image_url": "https://img.youtube.com/vi/7Aq4HjupW4E/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-15T07:21:17.360965+00:00"
-  },
-  {
     "post_id": "reel_20261115",
     "post_type": "reel",
     "topic": "Hombres G",
@@ -2296,5 +2284,17 @@
     "image_url": "https://img.youtube.com/vi/9XUxdBeU3I0/maxresdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-28T23:08:39.744287+00:00"
+  },
+  {
+    "post_id": "post_20261229_014612",
+    "fb_post_id": "1043162839046116_1612762957564911",
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "La Ley",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/La_Ley_Chile_2016.png",
+    "status": "published",
+    "executed_at": "2026-12-29T01:47:37.464277+00:00"
   }
 ]

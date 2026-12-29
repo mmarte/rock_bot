@@ -1,31 +1,5 @@
 [
   {
-    "id": "post_20261106_012602",
-    "status": "published",
-    "created_at": "2026-11-06T01:26:02.859291+00:00",
-    "post_type": "poll",
-    "topic": "Aterciopelados",
-    "text": "¿Quién dejó la huella más profunda al subir al escenario como solista? No hablamos de una banda, sino del artista cuya voz y energía marcó a toda una generación tras su paso por el grupo de origen.\n\n👍 Gustavo Cerati: El visionario que convirtió la melancolía en estética pura, después de su paso por Soda Stereo.\n❤️ Enrique Bunbury: El torrente que tomó el micrófono y transformó cada grito en un monumento sonoro tras su etapa en Héroes del Silencio.\n😮 Andrés Calamaro: El creador de contrastes que volvió la elegancia en una declaración sonora luego de su paso por Sumo.\n\n¡Vota con tu reacción! 👍❤️😮 ¿Cuál de ellos consideras que dejó la huella más profunda?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Aterciopelados #HeroesdelSilencio #EnriqueBunbury #GustavoCerati\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "a84fcda68e05a28760f6b3376eed2753cecab337033bc4bea9b6c61fa30c9ffe",
-    "image_query": "Aterciopelados Colombia rock band",
-    "extra_topics": [
-      "Soda Stereo",
-      "Héroes del Silencio",
-      "Enrique Bunbury",
-      "Gustavo Cerati"
-    ],
-    "post_year": "",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1553262023515005",
-    "ig_post_id": "18100306628436177",
-    "threads_post_id": "18036651905666924",
-    "youtube_post_url": null,
-    "published_at": "2026-11-06T01:26:49.407890+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261106_072951",
     "status": "published",
     "created_at": "2026-11-06T07:29:51.169377+00:00",
@@ -4359,6 +4333,27 @@
     "threads_post_id": null,
     "youtube_post_url": null,
     "published_at": "2026-12-28T23:08:39.744287+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261229_014612",
+    "status": "published",
+    "created_at": "2026-12-29T01:46:12.710504+00:00",
+    "post_type": "original",
+    "topic": "La Ley",
+    "text": "¿Sabías que La Ley nació en 1987 gracias al impulso del tecladista y guitarrista Andrés Bobe, el tecladista Rodrigo Aboitiz y la vocalista Shía Arbulú? Ese trío fundó la banda y más tarde se sumaron Beto Cuevas, Mauricio Clavería, Luciano Rojas y Pedro Frugone, quien entró después del fallecimiento de Bobe.\n\n1️⃣ El álbum *Invisible* rompió la barrera del millón de copias vendidas, consolidando a La Ley como una banda muy popular en Hispanoamérica.\n\n2️⃣ Su *MTV Unplugged* superó la cifra de un millón y medio de discos vendidos, convirtiéndose en su trabajo más exitoso y marcando un hito para el rock en español.\n\n3️⃣ La Ley es la única agrupación chilena que ha alzado un Grammy estadounidense, llevándose el premio al Mejor Álbum de Rock Latino por *Uno*.\n\nEstos hitos demuestran cómo un proyecto chileno pudo escalar a la escena global. ¿Cuál de estos datos te sorprendió más?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #LaLey\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "c83cd89d9bc42427e669d3e85e6fe01ea9ae3a8916c60fa856139e770af0bb03",
+    "image_query": "La Ley Chile rock band concert",
+    "extra_topics": [],
+    "post_year": "1987",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1612762957564911",
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-29T01:47:37.464277+00:00",
     "error": null
   }
 ]
