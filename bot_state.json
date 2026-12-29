@@ -2,10 +2,10 @@
   "used_bands": [
     "Revolber",
     "Café Tacvba",
-    "La Vela Puerca"
+    "La Vela Puerca",
+    "La Triple Nelson"
   ],
   "used_poll_indices": [
-    8,
     12,
     14,
     6,
@@ -14,12 +14,13 @@
     1,
     17,
     18,
-    7
+    7,
+    5
   ],
   "original_type_index": 4,
-  "last_updated": "2026-12-29T07:49:59.047787+00:00",
+  "last_updated": "2026-12-29T20:35:23.800391+00:00",
   "post_type_index": 10,
-  "total_posts": 750,
+  "total_posts": 751,
   "used_event_indices": [
     12,
     11,
@@ -30,11 +31,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "alux nahual|youtube",
-    "los chicos|youtube",
     "café tacvba|cover",
     "kraken|youtube",
     "los chicos|youtube",
@@ -132,11 +131,11 @@
     "la ley|original",
     "café tacvba|cover",
     "la vela puerca|original",
-    "la vela puerca|original"
+    "la vela puerca|original",
+    "la triple nelson|poll",
+    "la triple nelson|poll"
   ],
   "used_text_hashes": [
-    "70bf2d9d6733d02381f65f0ac62ff1f7c316c21b3a0586e182abc9e3d294b5d9",
-    "5904a3b0a309adcb1ae79393fbc8b9047ae4327fef67becf3247d9c2c61f35cd",
     "51ddacf15a57bd4ea2bae7bfe6b05162000aa808c214e853dca9e02b5d3304ab",
     "d299aea9d0992154440a0a4a16399bf87db37bdd021870d32f3a831a5d0b6a42",
     "dbe8d7b9690d88cb1bd4e3f06606730647dde22257a315a7abdb879b46e9a0b3",
@@ -334,9 +333,11 @@
     "c83cd89d9bc42427e669d3e85e6fe01ea9ae3a8916c60fa856139e770af0bb03",
     "dffd033968a82189bca0f9b7d415a0fa4e5a5589a1c6a181d27174b8b66b97b3",
     "ca6620c9e7edd0ce708293c9432be08ccdf6c1ad365b854d5ff4bcef92aa2513",
-    "ca6620c9e7edd0ce708293c9432be08ccdf6c1ad365b854d5ff4bcef92aa2513"
+    "ca6620c9e7edd0ce708293c9432be08ccdf6c1ad365b854d5ff4bcef92aa2513",
+    "b92a512da4cbbcc690fd7d1128a9f9ef43356eeb8b209441eb6b110a1a2bb56e",
+    "b92a512da4cbbcc690fd7d1128a9f9ef43356eeb8b209441eb6b110a1a2bb56e"
   ],
-  "last_published_id": "post_20261229_074846",
-  "last_published_at": "2026-12-29T07:49:17.990817+00:00",
-  "last_published_topic": "La Vela Puerca"
+  "last_published_id": "post_20261229_203411",
+  "last_published_at": "2026-12-29T20:34:42.548135+00:00",
+  "last_published_topic": "La Triple Nelson"
 }

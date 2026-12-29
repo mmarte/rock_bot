@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "post_20261115_191235",
-    "fb_post_id": "1043162839046116_1564601719047702",
-    "ig_post_id": "18128848720671569",
-    "threads_post_id": "18135470782770934",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Enrique Bunbury",
-    "image_url": "https://img.youtube.com/vi/t5A-lV8bU1k/hqdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-15T21:28:42.589933+00:00"
-  },
-  {
-    "post_id": "post_20261115_212738",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261027_182941 — not republished",
-    "executed_at": "2026-11-16T00:51:18.694858+00:00"
-  },
-  {
     "post_id": "post_20261116_005024",
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261113_072823 — not republished",
@@ -2302,5 +2284,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-29T16:54:52.464322+00:00"
+  },
+  {
+    "post_id": "post_20261229_203411",
+    "fb_post_id": "1043162839046116_1613653230809217",
+    "ig_post_id": "18036155909712228",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "La Triple Nelson",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Christian_Cary.jpg",
+    "status": "published",
+    "executed_at": "2026-12-29T20:34:42.548135+00:00"
   }
 ]
