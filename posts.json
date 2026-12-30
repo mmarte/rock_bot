@@ -1,29 +1,5 @@
 [
   {
-    "id": "post_20261107_175616",
-    "status": "published",
-    "created_at": "2026-11-07T17:56:16.092235+00:00",
-    "post_type": "poll",
-    "topic": "Los Rodríguez",
-    "text": "Colombia cuenta con una escena vibrante y varios artistas que han trascendido fronteras. Entre ellos destacan Aterciopelados, Juanes y Bomba Estéreo, cuyas propuestas han influido en la música contemporánea. ¿Cuál de estos tres te ha marcado más? 👍 Aterciopelados ❤️ Juanes 😮 Bomba Estéreo ¡Vota con tu reacción!\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #LosRodriguez #Aterciopelados #Juanes\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "9fb0ee97b123f32531b8c3aa8c8ad14e8e19a6ed3a2da8589db282ceab979e13",
-    "image_query": "Los Rodriguez Spain Argentina rock band",
-    "extra_topics": [
-      "Aterciopelados",
-      "Juanes"
-    ],
-    "post_year": "",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1555231296651411",
-    "ig_post_id": "17953605699277785",
-    "threads_post_id": "18025714370940438",
-    "youtube_post_url": null,
-    "published_at": "2026-11-07T17:56:50.914244+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261108_001555",
     "status": "published",
     "created_at": "2026-11-08T00:15:55.816979+00:00",
@@ -4356,5 +4332,26 @@
     "youtube_post_url": null,
     "published_at": null,
     "error": "Duplicate of post_20261202_141707 — not republished"
+  },
+  {
+    "id": "post_20261230_200036",
+    "status": "published",
+    "created_at": "2026-12-30T20:00:36.550408+00:00",
+    "post_type": "cover",
+    "topic": "Enrique Bunbury",
+    "text": "Cuando Enrique Bunbury volvió a interpretar \"Entre Dos Tierras\" en solitario, la versión se siente como una charla íntima en la penumbra de un bar. En la versión acústica del cantante, la instrumentación se reduce a una guitarra clásica y sutiles acordes de piano, lo que permite que la letra y la melodía se perciban con mayor vulnerabilidad. La voz, ahora más madura, lleva la canción a un plano casi confesional, resaltando cada línea con intimidad. Este enfoque más delicado ha sido bien recibido por muchos seguidores que buscan redescubrir el tema bajo otra luz. ¿Cuál versión les llega más al corazón, la original o la interpretación acústica de Bunbury?\n\nhttps://www.youtube.com/watch?v=A5JmfQ5EPn8\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #EnriqueBunbury\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "88fd1f0d7904382ed99fa56d3400c8d08ab3ed1d590b198cbc2e3c4566ebd0f6",
+    "image_query": "Enrique Bunbury Entre Dos Tierras live",
+    "extra_topics": [],
+    "post_year": "1993",
+    "curation_year": "2024",
+    "video_url": "https://www.youtube.com/watch?v=A5JmfQ5EPn8",
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1614741244033749",
+    "ig_post_id": "18109792343378216",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-30T20:01:29.891248+00:00",
+    "error": null
   }
 ]

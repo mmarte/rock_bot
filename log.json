@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "post_20261116_072747",
-    "fb_post_id": "1043162839046116_1565699668937907",
-    "ig_post_id": "17889736800492753",
-    "threads_post_id": "18078042308479399",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Los Prisioneros",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Los_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg",
-    "status": "published",
-    "executed_at": "2026-11-16T22:41:20.733096+00:00"
-  },
-  {
-    "post_id": "post_20261116_224003",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261001_064029 — not republished",
-    "executed_at": "2026-11-17T00:39:57.484405+00:00"
-  },
-  {
     "post_id": "post_20261117_003908",
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260921_182416 — not republished",
@@ -2308,5 +2290,17 @@
       "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
     },
     "executed_at": "2026-12-30T16:43:45.071292+00:00"
+  },
+  {
+    "post_id": "post_20261230_200036",
+    "fb_post_id": "1043162839046116_1614741244033749",
+    "ig_post_id": "18109792343378216",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "cover",
+    "topic": "Enrique Bunbury",
+    "image_url": "https://img.youtube.com/vi/A5JmfQ5EPn8/hqdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-30T20:01:29.891248+00:00"
   }
 ]
