@@ -2290,5 +2290,23 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261202_141707 — not republished",
     "executed_at": "2026-12-30T07:30:03.657970+00:00"
+  },
+  {
+    "post_id": "reel_20261230",
+    "post_type": "reel",
+    "topic": "Panteon Rococo",
+    "reel_path": "reels/reel_20261230.mp4",
+    "fb_reel_id": "3100968493585024",
+    "ig_reel_id": null,
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 20971520: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-30T16:43:45.071292+00:00"
   }
 ]
