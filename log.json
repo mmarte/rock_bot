@@ -1,11 +1,5 @@
 [
   {
-    "post_id": "post_20261116_005024",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20261113_072823 — not republished",
-    "executed_at": "2026-11-16T07:28:41.758881+00:00"
-  },
-  {
     "post_id": "reel_20261116",
     "post_type": "reel",
     "topic": "Toque Profundo",
@@ -2296,5 +2290,17 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Christian_Cary.jpg",
     "status": "published",
     "executed_at": "2026-12-29T20:34:42.548135+00:00"
+  },
+  {
+    "post_id": "post_20261230_014908",
+    "fb_post_id": "1043162839046116_1613847350789805",
+    "ig_post_id": "18119438510177713",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Zoé",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Zo%C3%A9_Bluebird_Theater_08.11.11.jpg",
+    "status": "published",
+    "executed_at": "2026-12-30T01:49:40.845476+00:00"
   }
 ]
