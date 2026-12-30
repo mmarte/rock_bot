@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261107_064235",
-    "status": "skipped_duplicate",
-    "created_at": "2026-11-07T06:42:35.823820+00:00",
-    "post_type": "original",
-    "topic": "Fiel a la Vega",
-    "text": "El nombre de Fiel a la Vega refleja directamente sus raíces en los municipios de Vega Baja y Vega Alta, donde se reunieron en 1994 para formar la banda. La unión de jóvenes músicos de esos lugares dio origen a una identidad fuerte que se mantiene hasta hoy. Sus primeros ensayos y su primera exposición en vivo consolidaron el sonido que hoy reconocemos como un sello del rock puertorriqueño. ¿Te interesa conocer más sobre cómo estos inicios moldearon su música?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #FielalaVega\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "8974e310e805ffa7d27ae2dd7e608d04660dcc55ef984a49dc99e35f7dee525e",
-    "image_query": "Fiel a la Vega rock band concert",
-    "extra_topics": [],
-    "post_year": "1994",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": null,
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "published_at": null,
-    "error": "Duplicate of post_20261030_182037 — not republished"
-  },
-  {
     "id": "post_20261107_175616",
     "status": "published",
     "created_at": "2026-11-07T17:56:16.092235+00:00",
@@ -4356,5 +4335,26 @@
     "youtube_post_url": null,
     "published_at": "2026-12-30T01:49:40.845476+00:00",
     "error": null
+  },
+  {
+    "id": "post_20261230_072900",
+    "status": "skipped_duplicate",
+    "created_at": "2026-12-30T07:29:00.727429+00:00",
+    "post_type": "original",
+    "topic": "Rucks Parker",
+    "text": "¿Preparados para explorar a Rucks Parker en tres claves? 1️⃣ **Sonido** – El dúo salvadoreño combina la poesía de sus letras con arreglos que van del folk-rock a matices de pop melódico, logrando que temas como “Suena como Mozart” o “3/4 de nada” tengan una atmósfera íntima pero potente, donde la voz de Gerardo Parker se entrelaza con la escritura de Daniel Rucks. 2️⃣ **Historia** – Formado en febrero de 1992 en San Salvador, el proyecto nació cuando Parker, compositor y vocalista, se unió a Rucks, escritor y también vocalista. Juntos impulsaron una corriente alternativa en la escena local, manteniéndose fieles a su estilo sin buscar fórmulas comerciales. 3️⃣ **Momento decisivo** – El lanzamiento de “Como quisiera que no existieras” marcó un punto de inflexión: la canción se convirtió en un himno que consolidó su lugar en la cultura musical salvadoreña, abriendo puertas a una mayor difusión de su repertorio, que incluye “Mi bestia interior” y “Por dónde sale el sol”. ¿Cuál de sus temas te transporta más?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #RucksParker\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "08ded46f3fe3ea77e80fe19a55e032b11223e0f88f107732f7dedaca2843def8",
+    "image_query": "Rucks Parker rock band concert",
+    "extra_topics": [],
+    "post_year": "1992",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": null,
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": null,
+    "error": "Duplicate of post_20261202_141707 — not republished"
   }
 ]
