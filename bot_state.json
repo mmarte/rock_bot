@@ -1,7 +1,10 @@
 {
   "used_bands": [
     "Los Rabanes",
-    "Enrique Bunbury"
+    "Enrique Bunbury",
+    "Habana Abierta",
+    "Héroes del Silencio",
+    "Savage"
   ],
   "used_poll_indices": [
     12,
@@ -15,10 +18,10 @@
     7,
     5
   ],
-  "original_type_index": 9,
-  "last_updated": "2026-12-30T20:01:47.319629+00:00",
+  "original_type_index": 1,
+  "last_updated": "2026-12-30T22:41:08.575669+00:00",
   "post_type_index": 10,
-  "total_posts": 754,
+  "total_posts": 755,
   "used_event_indices": [
     12,
     11,
@@ -29,10 +32,9 @@
     30,
     23
   ],
-  "last_post_type": "cover",
+  "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "la vela puerca|youtube",
     "bohemia suburbana|youtube",
     "maná|cover",
     "la vela puerca|youtube",
@@ -131,10 +133,10 @@
     "zoé|original",
     "rucks parker|original",
     "enrique bunbury|cover",
-    "enrique bunbury|cover"
+    "enrique bunbury|cover",
+    "savage|original"
   ],
   "used_text_hashes": [
-    "133c9c5c2b5cf5bbc2065be38fb8fdbf41f8af94dd7eb7c5e2d94ffed24b781e",
     "1d7eb3ec8a98e5cdf29d497101e1570032e385581e4b3c1814b0f719d47712a9",
     "9d529684148c689484be8a8a03530fa1d728a6ec5e4990b1bcabd3d891e7fbf3",
     "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
@@ -333,7 +335,8 @@
     "de7560288f26b18616b8a685d3aee760b274711388d00b592e197f3dfcbb56fb",
     "08ded46f3fe3ea77e80fe19a55e032b11223e0f88f107732f7dedaca2843def8",
     "88fd1f0d7904382ed99fa56d3400c8d08ab3ed1d590b198cbc2e3c4566ebd0f6",
-    "88fd1f0d7904382ed99fa56d3400c8d08ab3ed1d590b198cbc2e3c4566ebd0f6"
+    "88fd1f0d7904382ed99fa56d3400c8d08ab3ed1d590b198cbc2e3c4566ebd0f6",
+    "fa4ce39ec18d632ca0f25c07dda3307ba352d4764c4ada7b6c1fa0e431f20e25"
   ],
   "last_published_id": "post_20261230_200036",
   "last_published_at": "2026-12-30T20:01:29.891248+00:00",

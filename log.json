@@ -1,11 +1,5 @@
 [
   {
-    "post_id": "post_20261117_003908",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20260921_182416 — not republished",
-    "executed_at": "2026-11-17T03:30:09.827948+00:00"
-  },
-  {
     "post_id": "post_20261117_032930",
     "fb_post_id": "1043162839046116_1566082632232944",
     "ig_post_id": "18155588383537093",
@@ -2302,5 +2296,11 @@
     "image_url": "https://img.youtube.com/vi/A5JmfQ5EPn8/hqdefault.jpg",
     "status": "published",
     "executed_at": "2026-12-30T20:01:29.891248+00:00"
+  },
+  {
+    "post_id": "post_20261230_224003",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261122_073705 — not republished",
+    "executed_at": "2026-12-30T22:41:33.885746+00:00"
   }
 ]
