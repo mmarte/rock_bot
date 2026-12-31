@@ -824,14 +824,24 @@ def post_to_instagram(text, image_url):
 # Threads
 # ---------------------------------------------------------------------------
 
+LAST_THREADS_ERROR = None
+
+def _threads_fail(message):
+    global LAST_THREADS_ERROR
+    LAST_THREADS_ERROR = message
+    print("  Threads error: " + message)
+    return None
+
 def post_to_threads(text, image_url):
+    global LAST_THREADS_ERROR
+    LAST_THREADS_ERROR = None
     if not THREADS_USER_ID or not THREADS_TOKEN:
+        LAST_THREADS_ERROR = "Threads not configured (THREADS_USER_ID/THREADS_TOKEN missing)"
         return None
     try:
         # Fast sanity check: Threads tokens should be non-empty strings; common misconfig is a JSON blob or quoted object.
         if not isinstance(THREADS_TOKEN, str) or len(THREADS_TOKEN.strip()) < 20:
-            print("  Threads error: THREADS_TOKEN looks invalid/empty.")
-            return None
+            return _threads_fail("THREADS_TOKEN looks invalid/empty.")
         params = {"text": text[:500], "access_token": THREADS_TOKEN}
         if image_url:
             params["media_type"] = "IMAGE"
@@ -845,14 +855,12 @@ def post_to_threads(text, image_url):
         container = container_r.json()
         if "error" in container:
             msg = container["error"].get("message", "?")
-            print("  Threads error: " + msg)
             if "Cannot parse access token" in msg:
                 print("  Hint: THREADS_TOKEN is not a valid access token (double-check the secret value, no quotes/newlines).")
-            return None
+            return _threads_fail(msg)
         container_id = container.get("id") or container.get("creation_id")
         if not container_id:
-            print("  Threads error: no thread ID returned")
-            return None
+            return _threads_fail("no thread ID returned")
         # FIX 2026-10-24: creating a container does NOT publish it.
         # The old code returned the container ID as if the post were live,
         # so Threads posts never actually appeared. Publish it explicitly.
@@ -876,12 +884,10 @@ def post_to_threads(text, image_url):
                 if tstatus == "FINISHED":
                     break
                 if tstatus in ("ERROR", "EXPIRED"):
-                    print("  Threads container status: " + str(tstatus))
-                    return None
+                    return _threads_fail("container status: " + str(tstatus))
                 time.sleep(5)
             if tstatus != "FINISHED":
-                print("  Threads container not ready (last status: " + str(tstatus) + ") — skipping publish, not retrying a not-ready container.")
-                return None
+                return _threads_fail("container not ready (last status: " + str(tstatus) + ") — skipping publish, not retrying a not-ready container.")
         publish_r = requests.post(
             "https://graph.threads.net/v1.0/" + THREADS_USER_ID + "/threads_publish",
             data={"creation_id": container_id, "access_token": THREADS_TOKEN},
@@ -889,12 +895,10 @@ def post_to_threads(text, image_url):
         )
         published = publish_r.json()
         if "error" in published:
-            print("  Threads publish error: " + published["error"].get("message", "?"))
-            return None
+            return _threads_fail("publish: " + published["error"].get("message", "?"))
         return published.get("id") or container_id
     except Exception as e:
-        print("  Threads error: " + str(e))
-        return None
+        return _threads_fail(str(e))
 
 
 def _latest_reel_path():
@@ -1248,6 +1252,7 @@ def run():
         "fb_post_id":       fb_post_id,
         "ig_post_id":       ig_post_id,
         "threads_post_id":  threads_post_id,
+        "threads_error":    LAST_THREADS_ERROR,
         "youtube_post_url": youtube_post_url,
         "post_type":        ptype,
         "topic":            topic,
