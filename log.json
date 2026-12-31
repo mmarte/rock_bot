@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261117_234430",
-    "fb_post_id": "1043162839046116_1566865642154643",
-    "ig_post_id": "18084273773352331",
-    "threads_post_id": "18001409964010649",
-    "youtube_post_url": null,
-    "post_type": "original",
-    "topic": "Soda Stereo",
-    "image_url": "https://www.sodastereo.com/img/image_src.jpg",
-    "status": "published",
-    "executed_at": "2026-11-18T02:48:12.409303+00:00"
-  },
-  {
     "post_id": "post_20261118_024738",
     "fb_post_id": "1043162839046116_1567063655468175",
     "ig_post_id": "18024041363731390",
@@ -2303,5 +2291,11 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261216_115945 — not republished",
     "executed_at": "2026-12-31T20:21:16.243631+00:00"
+  },
+  {
+    "post_id": "post_20261231_222846",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261202_141707 — not republished",
+    "executed_at": "2026-12-31T22:29:25.395081+00:00"
   }
 ]
