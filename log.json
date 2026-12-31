@@ -2297,5 +2297,23 @@
     "image_url": "https://images.pexels.com/photos/34384960/pexels-photo-34384960.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "status": "published",
     "executed_at": "2026-12-31T07:33:42.380778+00:00"
+  },
+  {
+    "post_id": "reel_20261231",
+    "post_type": "reel",
+    "topic": "Jarabe de Palo",
+    "reel_path": "reels/reel_20261231.mp4",
+    "fb_reel_id": "1837673657517048",
+    "ig_reel_id": "17984233119151467",
+    "x_tweet_id": null,
+    "tiktok_publish_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": null,
+      "x": null,
+      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
+    },
+    "executed_at": "2026-12-31T16:53:15.665083+00:00"
   }
 ]
