@@ -4,10 +4,12 @@
     "Enrique Bunbury",
     "Habana Abierta",
     "Héroes del Silencio",
-    "Savage"
+    "Savage",
+    "Ádammo",
+    "Revolber",
+    "Alvacast"
   ],
   "used_poll_indices": [
-    12,
     14,
     6,
     3,
@@ -16,12 +18,13 @@
     17,
     18,
     7,
-    5
+    5,
+    19
   ],
   "original_type_index": 1,
-  "last_updated": "2026-12-30T22:41:08.575669+00:00",
+  "last_updated": "2026-12-31T01:33:36.550358+00:00",
   "post_type_index": 10,
-  "total_posts": 755,
+  "total_posts": 756,
   "used_event_indices": [
     12,
     11,
@@ -32,11 +35,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "bohemia suburbana|youtube",
-    "maná|cover",
     "la vela puerca|youtube",
     "aguaturbia|original",
     "maná|cover",
@@ -134,11 +135,11 @@
     "rucks parker|original",
     "enrique bunbury|cover",
     "enrique bunbury|cover",
-    "savage|original"
+    "savage|original",
+    "alvacast|youtube",
+    "alvacast|youtube"
   ],
   "used_text_hashes": [
-    "1d7eb3ec8a98e5cdf29d497101e1570032e385581e4b3c1814b0f719d47712a9",
-    "9d529684148c689484be8a8a03530fa1d728a6ec5e4990b1bcabd3d891e7fbf3",
     "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
     "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
     "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
@@ -336,9 +337,11 @@
     "08ded46f3fe3ea77e80fe19a55e032b11223e0f88f107732f7dedaca2843def8",
     "88fd1f0d7904382ed99fa56d3400c8d08ab3ed1d590b198cbc2e3c4566ebd0f6",
     "88fd1f0d7904382ed99fa56d3400c8d08ab3ed1d590b198cbc2e3c4566ebd0f6",
-    "fa4ce39ec18d632ca0f25c07dda3307ba352d4764c4ada7b6c1fa0e431f20e25"
+    "fa4ce39ec18d632ca0f25c07dda3307ba352d4764c4ada7b6c1fa0e431f20e25",
+    "baa74d15918cfaf7f8a09d24fc0eed298edd4e964945a312710464ee9eefc0ce",
+    "baa74d15918cfaf7f8a09d24fc0eed298edd4e964945a312710464ee9eefc0ce"
   ],
-  "last_published_id": "post_20261230_200036",
-  "last_published_at": "2026-12-30T20:01:29.891248+00:00",
-  "last_published_topic": "Enrique Bunbury"
+  "last_published_id": "post_20261231_013239",
+  "last_published_at": "2026-12-31T01:33:16.469507+00:00",
+  "last_published_topic": "Alvacast"
 }

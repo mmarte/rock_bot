@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261117_032930",
-    "fb_post_id": "1043162839046116_1566082632232944",
-    "ig_post_id": "18155588383537093",
-    "threads_post_id": "18093935339678431",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "La Máquina Camaleón",
-    "image_url": "https://img.youtube.com/vi/b5sRYYPZqVI/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-17T08:40:42.878014+00:00"
-  },
-  {
     "post_id": "reel_20261117",
     "post_type": "reel",
     "topic": "Juanes",
@@ -2302,5 +2290,17 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261122_073705 — not republished",
     "executed_at": "2026-12-30T22:41:33.885746+00:00"
+  },
+  {
+    "post_id": "post_20261231_013239",
+    "fb_post_id": "1043162839046116_1614950717346135",
+    "ig_post_id": "17953907490381822",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "post_type": "youtube",
+    "topic": "Alvacast",
+    "image_url": "https://img.youtube.com/vi/RZ5qUNyoaeI/maxresdefault.jpg",
+    "status": "published",
+    "executed_at": "2026-12-31T01:33:16.469507+00:00"
   }
 ]

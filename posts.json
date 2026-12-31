@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261108_064826",
-    "status": "published",
-    "created_at": "2026-11-08T06:48:26.406111+00:00",
-    "post_type": "original",
-    "topic": "Alux Nahual",
-    "text": "Alux Nahual es un grupo de rock formado en Guatemala cuya trascendencia en la región centroamericana le ha permitido darse a conocer como una propuesta musical y referente cultural en todo el istmo. Su sonido rompió barreras geográficas, redefiniendo el rock en la zona y demostrando que este género podía ser un vehículo de identidad profunda. Artistas de la región los citan como una influencia clave para la fusión de ritmos ancestrales con estructuras rockeras, abriendo un camino que bandas actuales de Guatemala y sus vecinos continúan recorriendo. Su legado permea la forma en que el público centroamericano consume rock, estableciendo una conexión emocional y territorial que trasciende la mera diversión. Más que música, su obra representa una declaración de existencia cultural que sigue resonando donde su nombre aparece en la cartelera. ¿Cuál es la canción de Alux Nahual que más te conecta con su esencia?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #AluxNahual\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "73b33a47f1bd5fcf930b2e70f5b829fdee9369c8c465e043992b33d9cd4aa52b",
-    "image_query": "Alux Nahual rock band concert",
-    "extra_topics": [],
-    "post_year": "",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1555775059930368",
-    "ig_post_id": "18097826555670174",
-    "threads_post_id": "17880236235565060",
-    "youtube_post_url": null,
-    "published_at": "2026-11-08T06:49:07.239830+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261108_181024",
     "status": "published",
     "created_at": "2026-11-08T18:10:24.882523+00:00",
@@ -4353,5 +4332,28 @@
     "youtube_post_url": null,
     "published_at": null,
     "error": "Duplicate of post_20261122_073705 — not republished"
+  },
+  {
+    "id": "post_20261231_013239",
+    "status": "published",
+    "created_at": "2026-12-31T01:32:39.456900+00:00",
+    "post_type": "youtube",
+    "topic": "Alvacast",
+    "text": "Alvacast sigue demostrando por qué es una referencia del metal uruguayo, y esta presentación en el Montevideo Music Box lo confirma. El riff inicial de una de sus canciones arranca con la crudeza que los destacó en los 80 y la potencia que mantuvieron al trasladarse a Canadá. La multitud, mezcla de veteranos y caras nuevas, vibra con cada solo de guitarra y con la voz rasposa que conserva su agresividad. Ver cómo la banda mantiene esa fuerza después de más de tres décadas, rodeada de fans que cantan al unísono, refuerza su legado junto a grupos como Rata Blanca y Sepultura. ¿Cuál es tu recuerdo favorito de un concierto de Alvacast?\n\nhttps://www.youtube.com/watch?v=RZ5qUNyoaeI\n\nLo Mejor del Rock en Español les presenta: #Alvacast #RataBlanca\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Alvacast #RataBlanca\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "baa74d15918cfaf7f8a09d24fc0eed298edd4e964945a312710464ee9eefc0ce",
+    "image_query": "Alvacast rock band concert",
+    "extra_topics": [
+      "Rata Blanca"
+    ],
+    "post_year": "2015",
+    "curation_year": "2024",
+    "video_url": "https://www.youtube.com/watch?v=RZ5qUNyoaeI",
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1614950717346135",
+    "ig_post_id": "17953907490381822",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-31T01:33:16.469507+00:00",
+    "error": null
   }
 ]
