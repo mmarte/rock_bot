@@ -9,7 +9,11 @@
     "Revolber",
     "Alvacast",
     "El Cuarteto de Nos",
-    "Evolución"
+    "Evolución",
+    "Octavia",
+    "Zapato 3",
+    "El Tri",
+    "Maná"
   ],
   "used_poll_indices": [
     6,
@@ -23,10 +27,10 @@
     19,
     13
   ],
-  "original_type_index": 2,
-  "last_updated": "2026-12-31T07:34:21.386824+00:00",
+  "original_type_index": 3,
+  "last_updated": "2026-12-31T20:20:50.925931+00:00",
   "post_type_index": 10,
-  "total_posts": 757,
+  "total_posts": 758,
   "used_event_indices": [
     12,
     11,
@@ -37,10 +41,9 @@
     30,
     23
   ],
-  "last_post_type": "poll",
+  "last_post_type": "cover",
   "curation_year": 2024,
   "used_topics": [
-    "maná|cover",
     "black guayaba|original",
     "aguaturbia|original",
     "héroes del silencio|youtube",
@@ -139,10 +142,10 @@
     "alvacast|youtube",
     "alvacast|youtube",
     "evolución|poll",
-    "evolución|poll"
+    "evolución|poll",
+    "maná|cover"
   ],
   "used_text_hashes": [
-    "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
     "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
     "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
     "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
@@ -341,7 +344,8 @@
     "baa74d15918cfaf7f8a09d24fc0eed298edd4e964945a312710464ee9eefc0ce",
     "baa74d15918cfaf7f8a09d24fc0eed298edd4e964945a312710464ee9eefc0ce",
     "4ff215ee246a3f71e187e7f522b98d5d19666e51f37a6ed4fc5a3e74a562256c",
-    "4ff215ee246a3f71e187e7f522b98d5d19666e51f37a6ed4fc5a3e74a562256c"
+    "4ff215ee246a3f71e187e7f522b98d5d19666e51f37a6ed4fc5a3e74a562256c",
+    "b69ba667cfef1a0840e1b75561753a76bb6a36aa2c9f540e1fc7c0625b475bbb"
   ],
   "last_published_id": "post_20261231_073259",
   "last_published_at": "2026-12-31T07:33:42.380778+00:00",
