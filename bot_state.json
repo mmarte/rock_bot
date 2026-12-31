@@ -7,10 +7,11 @@
     "Savage",
     "Ádammo",
     "Revolber",
-    "Alvacast"
+    "Alvacast",
+    "El Cuarteto de Nos",
+    "Evolución"
   ],
   "used_poll_indices": [
-    14,
     6,
     3,
     4,
@@ -19,12 +20,13 @@
     18,
     7,
     5,
-    19
+    19,
+    13
   ],
-  "original_type_index": 1,
-  "last_updated": "2026-12-31T01:33:36.550358+00:00",
+  "original_type_index": 2,
+  "last_updated": "2026-12-31T07:34:21.386824+00:00",
   "post_type_index": 10,
-  "total_posts": 756,
+  "total_posts": 757,
   "used_event_indices": [
     12,
     11,
@@ -35,11 +37,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "la vela puerca|youtube",
-    "aguaturbia|original",
     "maná|cover",
     "black guayaba|original",
     "aguaturbia|original",
@@ -137,11 +137,11 @@
     "enrique bunbury|cover",
     "savage|original",
     "alvacast|youtube",
-    "alvacast|youtube"
+    "alvacast|youtube",
+    "evolución|poll",
+    "evolución|poll"
   ],
   "used_text_hashes": [
-    "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
-    "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
     "4a984f48a0937409198579708845c66e257c7eb54df5246aa2af8763b2c424fa",
     "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
     "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
@@ -339,9 +339,11 @@
     "88fd1f0d7904382ed99fa56d3400c8d08ab3ed1d590b198cbc2e3c4566ebd0f6",
     "fa4ce39ec18d632ca0f25c07dda3307ba352d4764c4ada7b6c1fa0e431f20e25",
     "baa74d15918cfaf7f8a09d24fc0eed298edd4e964945a312710464ee9eefc0ce",
-    "baa74d15918cfaf7f8a09d24fc0eed298edd4e964945a312710464ee9eefc0ce"
+    "baa74d15918cfaf7f8a09d24fc0eed298edd4e964945a312710464ee9eefc0ce",
+    "4ff215ee246a3f71e187e7f522b98d5d19666e51f37a6ed4fc5a3e74a562256c",
+    "4ff215ee246a3f71e187e7f522b98d5d19666e51f37a6ed4fc5a3e74a562256c"
   ],
-  "last_published_id": "post_20261231_013239",
-  "last_published_at": "2026-12-31T01:33:16.469507+00:00",
-  "last_published_topic": "Alvacast"
+  "last_published_id": "post_20261231_073259",
+  "last_published_at": "2026-12-31T07:33:42.380778+00:00",
+  "last_published_topic": "Evolución"
 }

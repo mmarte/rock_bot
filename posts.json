@@ -1,30 +1,5 @@
 [
   {
-    "id": "post_20261108_181024",
-    "status": "published",
-    "created_at": "2026-11-08T18:10:24.882523+00:00",
-    "post_type": "poll",
-    "topic": "Caifanes",
-    "text": "Es el debate que enciende a los amantes del rock en español cada vez que suena un solo de guitarra. Tres titanes que marcaron su época con una intensidad que sigue resonando entre nuevas generaciones. No hay respuestas fáciles, solo pasiones inquebrantables y recuerdos que ocupan un lugar especial en la cultura rockera. ¿Quién se lleva la corona definitiva en esta batalla de leyendas?\n\n👍 Soda Stereo\n❤️ Héroes del Silencio\n😮 Maná\n\n¡Vota con tu reacción! 👍❤️😮\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Caifanes #SodaStereo #Mana #HeroesdelSilencio\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "18b89001c0b14b8fa29574249abeb6498dd2e644c775908b1e5eaeeb098f9eeb",
-    "image_query": "Caifanes Mexico gothic rock concert",
-    "extra_topics": [
-      "Soda Stereo",
-      "Maná",
-      "Héroes del Silencio"
-    ],
-    "post_year": "",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1556379836536557",
-    "ig_post_id": "18158335504459930",
-    "threads_post_id": "17961490512252151",
-    "youtube_post_url": null,
-    "published_at": "2026-11-08T18:11:00.029622+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261108_205712",
     "status": "skipped_duplicate",
     "created_at": "2026-11-08T20:57:12.321569+00:00",
@@ -4354,6 +4329,31 @@
     "threads_post_id": null,
     "youtube_post_url": null,
     "published_at": "2026-12-31T01:33:16.469507+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20261231_073259",
+    "status": "published",
+    "created_at": "2026-12-31T07:32:59.774900+00:00",
+    "post_type": "poll",
+    "topic": "Evolución",
+    "text": "Hablando de mantenerse por encima de las modas, tres nombres destacan por transformar su sonido sin perder su esencia. Café Tacvba ha experimentado con sonidos indígenas y electrónica en varios de sus trabajos, para luego explorar un estilo más pop‑rock. Los Fabulosos Cadillacs combinaron el ska y el rock, y con el tiempo ampliaron su sonido hacia influencias más pop. Por su parte, Maná alcanzó gran éxito con el álbum “Re” y siguió evolucionando hacia un rock más melódico e internacional, aunque su estilo ha sido bastante constante. ¿Cuál de estas trayectorias te parece más valiente y coherente a largo plazo?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Evolucion #Mana #CafeTacvba #LosFabulososCadillacs\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "4ff215ee246a3f71e187e7f522b98d5d19666e51f37a6ed4fc5a3e74a562256c",
+    "image_query": "Evolución rock band concert",
+    "extra_topics": [
+      "Maná",
+      "Café Tacvba",
+      "Los Fabulosos Cadillacs"
+    ],
+    "post_year": "",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1615225937318613",
+    "ig_post_id": "18018880934762658",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2026-12-31T07:33:42.380778+00:00",
     "error": null
   }
 ]
