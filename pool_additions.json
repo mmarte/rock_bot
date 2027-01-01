@@ -111,6 +111,60 @@
             "count": 4
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "added_text": 11,
+        "added_reels": 0,
+        "gate_checked": 11,
+        "text_by_country": {
+          "Venezuela": [
+            "Charliepapa",
+            "Culto oculto"
+          ],
+          "Cuba": [
+            "Hipnosis",
+            "Porno para Ricardo"
+          ],
+          "El Salvador": [
+            "Los Vikings"
+          ],
+          "Ecuador": [
+            "Flactorophia",
+            "Prime Ministers"
+          ],
+          "Puerto Rico": [
+            "Cojoba",
+            "El Grupo Nuevo de Omar Rodriguez Lopez"
+          ],
+          "Costa Rica": [
+            "Parque en el Espacio",
+            "Sintagma"
+          ]
+        },
+        "reel_bands": [],
+        "most_used_60d": [
+          {
+            "topic": "Fito Páez",
+            "count": 4
+          },
+          {
+            "topic": "No Te Va Gustar",
+            "count": 4
+          },
+          {
+            "topic": "Zoé",
+            "count": 4
+          },
+          {
+            "topic": "Zapato 3",
+            "count": 3
+          },
+          {
+            "topic": "Caramelos de Cianuro",
+            "count": 3
+          }
+        ]
       }
     ]
   },
@@ -134,7 +188,9 @@
   "text": {
     "Cuba": [
       "Anima Mundi",
-      "Burbles"
+      "Burbles",
+      "Hipnosis",
+      "Porno para Ricardo"
     ],
     "Guatemala": [
       "Bohemia Suburbana",
@@ -149,14 +205,19 @@
     ],
     "Puerto Rico": [
       "Black Guayaba",
-      "Los Chicos"
+      "Los Chicos",
+      "Cojoba",
+      "El Grupo Nuevo de Omar Rodriguez Lopez"
     ],
     "Costa Rica": [
       "Evolución",
-      "The Great Wilderness"
+      "The Great Wilderness",
+      "Parque en el Espacio",
+      "Sintagma"
     ],
     "El Salvador": [
-      "Rucks Parker"
+      "Rucks Parker",
+      "Los Vikings"
     ],
     "Chile": [
       "Aguaturbia",
@@ -173,6 +234,14 @@
     "Perú": [
       "Ádammo",
       "Amen"
+    ],
+    "Venezuela": [
+      "Charliepapa",
+      "Culto oculto"
+    ],
+    "Ecuador": [
+      "Flactorophia",
+      "Prime Ministers"
     ]
   }
 }
