@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261118_080231",
-    "fb_post_id": "1043162839046116_1567673802073827",
-    "ig_post_id": "18154438234556467",
-    "threads_post_id": "18170892361477376",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Zapato 3",
-    "image_url": "https://img.youtube.com/vi/nFBYjjuRVR8/maxresdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-18T21:01:53.865903+00:00"
-  },
-  {
     "post_id": "post_20261118_210057",
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20260922_233249 — not republished",
@@ -2286,5 +2274,18 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261111_195723 — not republished",
     "executed_at": "2027-01-01T07:47:28.473231+00:00"
+  },
+  {
+    "post_id": "post_20270101_203831",
+    "fb_post_id": "1043162839046116_1617209493786924",
+    "ig_post_id": "18064813694813849",
+    "threads_post_id": null,
+    "threads_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 13:16:16 PST. The current time is Friday, 01-Jan-27 12:40:02 PST.",
+    "youtube_post_url": null,
+    "post_type": "poll",
+    "topic": "Burbles",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Burbles.jpg",
+    "status": "published",
+    "executed_at": "2027-01-01T20:39:11.035786+00:00"
   }
 ]

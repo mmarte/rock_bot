@@ -1,28 +1,9 @@
 {
   "used_bands": [
-    "Habana Abierta",
-    "Héroes del Silencio",
     "Savage",
-    "Ádammo",
-    "Revolber",
-    "Alvacast",
-    "El Cuarteto de Nos",
-    "Evolución",
-    "Octavia",
-    "Zapato 3",
-    "El Tri",
-    "Maná",
-    "Malpaís",
-    "Los Prisioneros",
-    "Rucks Parker",
-    "Burbles",
-    "Bohemia Suburbana",
-    "La Cuneta Son Machín",
-    "Toque Profundo",
-    "Frágil"
+    "Burbles"
   ],
   "used_poll_indices": [
-    3,
     4,
     1,
     17,
@@ -31,12 +12,13 @@
     5,
     19,
     13,
-    9
+    9,
+    12
   ],
   "original_type_index": 8,
-  "last_updated": "2027-01-01T07:47:03.166942+00:00",
+  "last_updated": "2027-01-01T20:40:02.467263+00:00",
   "post_type_index": 10,
-  "total_posts": 761,
+  "total_posts": 762,
   "used_event_indices": [
     12,
     11,
@@ -47,11 +29,9 @@
     30,
     23
   ],
-  "last_post_type": "hoy_en_historia",
+  "last_post_type": "poll",
   "curation_year": 2024,
   "used_topics": [
-    "héroes del silencio|youtube",
-    "no te va gustar|youtube",
     "appletree|poll",
     "no te va gustar|youtube",
     "aguaturbia|youtube",
@@ -149,11 +129,11 @@
     "rucks parker|original",
     "bohemia suburbana|original",
     "bohemia suburbana|original",
-    "frágil|original"
+    "frágil|original",
+    "burbles|poll",
+    "burbles|poll"
   ],
   "used_text_hashes": [
-    "b7529f1040deeecffa7e0445f49167cb6872bbdd42e746d12173b40bfb0740c1",
-    "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
     "cc04f98a6f9e898e18febf78d3a5a4845307451e99f26eb2fb434a7ff78a9457",
     "75ff33634876786128e426d5098cc388df99a2ec202160efc634b6a4703c3de6",
     "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5",
@@ -351,9 +331,11 @@
     "7d8b0dbe6440ff727685a99c3b773d2af259e84b040caae18927ab9526638fef",
     "bdb80d953a8ff9976deb9b736c7ad192da8ef56f88a610635ae70deb16fc805c",
     "bdb80d953a8ff9976deb9b736c7ad192da8ef56f88a610635ae70deb16fc805c",
-    "87726d3b9b90050f4ea6a5dfac6f81319ef050f0900be15a99e85d080a337588"
+    "87726d3b9b90050f4ea6a5dfac6f81319ef050f0900be15a99e85d080a337588",
+    "f7a225358e72209fd86f740152e576a3dcd744d32a221bd9858d754d7300313b",
+    "f7a225358e72209fd86f740152e576a3dcd744d32a221bd9858d754d7300313b"
   ],
-  "last_published_id": "post_20270101_014956",
-  "last_published_at": "2027-01-01T01:50:42.859170+00:00",
-  "last_published_topic": "Bohemia Suburbana"
+  "last_published_id": "post_20270101_203831",
+  "last_published_at": "2027-01-01T20:39:11.035786+00:00",
+  "last_published_topic": "Burbles"
 }

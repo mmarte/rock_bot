@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261110_003250",
-    "status": "skipped_duplicate",
-    "created_at": "2026-11-10T00:32:50.455180+00:00",
-    "post_type": "original",
-    "topic": "Zoé",
-    "text": "¿Cuál es la fase definitiva de Zoé? Allí, la producción de Adrian Schinoff incorporó sintetizadores más pulidos y una estética pop-rock que amplió aún más la audiencia de la banda. Cada era tiene su argumento: la experimentación espacial contra la accesibilidad melódica. ¿Con cuál de estas dos etapas te sientes más conectado y por qué?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Zoe\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "3d7f7369162497a1d19b25096408c2ef2352716962be8c76c3c95d70c46b26d9",
-    "image_query": "Zoe Mexico alternative rock band",
-    "extra_topics": [],
-    "post_year": "2006",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": null,
-    "ig_post_id": null,
-    "threads_post_id": null,
-    "youtube_post_url": null,
-    "published_at": null,
-    "error": "Duplicate of post_20261028_213019 — not republished"
-  },
-  {
     "id": "post_20261110_031732",
     "status": "published",
     "created_at": "2026-11-10T03:17:32.784510+00:00",
@@ -4353,5 +4332,26 @@
     "youtube_post_url": null,
     "published_at": null,
     "error": "Duplicate of post_20261111_195723 — not republished"
+  },
+  {
+    "id": "post_20270101_203831",
+    "status": "published",
+    "created_at": "2027-01-01T20:38:31.818197+00:00",
+    "post_type": "poll",
+    "topic": "Burbles",
+    "text": "¿Cuál registro capturó esa electricidad única que solo surge cuando la voz de Burbles se eleva en un concierto? No hablamos de simples recopilaciones, sino de documentos sonoros que marcaron una época. Temas como “Canción por los perros”, “Soy como no quiero”, “La alegría del mundo” o “Gaviotas en el mar” son algunos de sus clásicos más recordados. Cada uno refleja el vértigo absoluto del momento. Toca elegir tu favorito: ¿qué grabación te hizo sentir que el tiempo se detuvo por completo? ¡Vota con tu reacción?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Burbles\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "f7a225358e72209fd86f740152e576a3dcd744d32a221bd9858d754d7300313b",
+    "image_query": "Burbles rock band concert",
+    "extra_topics": [],
+    "post_year": "",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1617209493786924",
+    "ig_post_id": "18064813694813849",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2027-01-01T20:39:11.035786+00:00",
+    "error": null
   }
 ]
