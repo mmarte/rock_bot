@@ -1,30 +1,5 @@
 [
   {
-    "id": "post_20261109_072231",
-    "status": "published",
-    "created_at": "2026-11-09T07:22:31.921136+00:00",
-    "post_type": "poll",
-    "topic": "Desorden Público",
-    "text": "¿Qué cuenta más para un show perfecto: la pureza acústica o la energía desbordante? Soda Stereo ofreció un concierto memorable en Madrid que dejó una gran impresión. Héroes del Silencio entregó una intensidad cruda que aún resuena. Maná transmitió emociones profundas con su estilo único. No hay nada comparable a ver a tus ídolos en su estado más puro y vulnerable frente a miles de personas. Elige el álbum que más te hizo sentir dentro del escenario y no solo como espectador. ¡Vota con tu reacción! 👍❤️😮 ¿Cuál prefieres?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #DesordenPublico #SodaStereo #Mana #HeroesdelSilencio\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "91484e817855f7236d309907d5837fa8deb79640a81b9e2bcbbe691cd22a97d1",
-    "image_query": "Desorden Público rock band concert",
-    "extra_topics": [
-      "Soda Stereo",
-      "Maná",
-      "Héroes del Silencio"
-    ],
-    "post_year": "",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1556916163149591",
-    "ig_post_id": "18101695535666756",
-    "threads_post_id": "18107299592626978",
-    "youtube_post_url": null,
-    "published_at": "2026-11-09T07:23:03.908825+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261109_224844",
     "status": "published",
     "created_at": "2026-11-09T22:48:44.459770+00:00",
@@ -4357,5 +4332,26 @@
     "youtube_post_url": null,
     "published_at": null,
     "error": "Duplicate of post_20261202_141707 — not republished"
+  },
+  {
+    "id": "post_20270101_014956",
+    "status": "published",
+    "created_at": "2027-01-01T01:49:56.907091+00:00",
+    "post_type": "original",
+    "topic": "Bohemia Suburbana",
+    "text": "Pocas bandas en Centroamérica han mantenido una coherencia tan notable durante tres décadas. Bohemia Suburbana no es solo un recuerdo; es un referente para el rock alternativo en la región. Fundada en marzo de 1992, su trayectoria de más de 30 años y siete álbumes de estudio muestra una continuidad que pocas agrupaciones locales logran igualar. Al ser reconocidos como uno de los principales exponentes del rock centroamericano, han inspirado a muchas bandas emergentes a combinar texturas locales con estructuras rockeras sin temer a etiquetas.\n\nLa madurez de su sonido alcanzó un nivel internacional cuando, en mayo de 2015, lanzaron su quinto álbum, *Imaginaria Sonora*, producido por el británico Phil Vinall. Este trabajo respalda la calidad técnica y artística de Giovanni Pinzón, Pepe Mollinedo y Juancarlos Barrios, quienes conforman la formación actual. La nominación al Latin Grammy en 2010 por Mejor Álbum de Rock Hispano confirmó que el rock guatemalteco puede competir y ser reconocido en los circuitos más exigentes. Su música sigue viva, tanto en archivos digitales como en la escena de festivales internacionales, manteniendo la llama encendida. ¿Cuál fue la canción que te descubrió a esta leyenda guatemalteca?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #BohemiaSuburbana\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "bdb80d953a8ff9976deb9b736c7ad192da8ef56f88a610635ae70deb16fc805c",
+    "image_query": "Bohemia Suburbana rock band concert",
+    "extra_topics": [],
+    "post_year": "1992",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1616218317219375",
+    "ig_post_id": "17925504867531294",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2027-01-01T01:50:42.859170+00:00",
+    "error": null
   }
 ]

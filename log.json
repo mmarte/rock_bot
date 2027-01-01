@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261118_024738",
-    "fb_post_id": "1043162839046116_1567063655468175",
-    "ig_post_id": "18024041363731390",
-    "threads_post_id": "17955315018316017",
-    "youtube_post_url": null,
-    "post_type": "poll",
-    "topic": "Juanes",
-    "image_url": "https://images.pexels.com/photos/14087283/pexels-photo-14087283.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "status": "published",
-    "executed_at": "2026-11-18T08:03:19.170134+00:00"
-  },
-  {
     "post_id": "reel_20261118",
     "post_type": "reel",
     "topic": "Los Fabulosos Cadillacs",
@@ -2297,5 +2285,18 @@
     "status": "skipped_duplicate",
     "error": "Duplicate of post_20261202_141707 — not republished",
     "executed_at": "2026-12-31T22:29:25.395081+00:00"
+  },
+  {
+    "post_id": "post_20270101_014956",
+    "fb_post_id": "1043162839046116_1616218317219375",
+    "ig_post_id": "17925504867531294",
+    "threads_post_id": null,
+    "threads_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 13:16:16 PST. The current time is Thursday, 31-Dec-26 17:51:23 PST.",
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Bohemia Suburbana",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bohemia_Suburbana_live_2015.jpg",
+    "status": "published",
+    "executed_at": "2027-01-01T01:50:42.859170+00:00"
   }
 ]

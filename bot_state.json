@@ -16,7 +16,9 @@
     "Maná",
     "Malpaís",
     "Los Prisioneros",
-    "Rucks Parker"
+    "Rucks Parker",
+    "Burbles",
+    "Bohemia Suburbana"
   ],
   "used_poll_indices": [
     6,
@@ -30,10 +32,10 @@
     19,
     13
   ],
-  "original_type_index": 5,
-  "last_updated": "2026-12-31T22:28:59.995188+00:00",
+  "original_type_index": 7,
+  "last_updated": "2027-01-01T01:51:23.042398+00:00",
   "post_type_index": 10,
-  "total_posts": 759,
+  "total_posts": 760,
   "used_event_indices": [
     12,
     11,
@@ -47,8 +49,6 @@
   "last_post_type": "original",
   "curation_year": 2024,
   "used_topics": [
-    "aguaturbia|original",
-    "héroes del silencio|youtube",
     "altazores|original",
     "héroes del silencio|youtube",
     "no te va gustar|youtube",
@@ -146,11 +146,11 @@
     "evolución|poll",
     "evolución|poll",
     "maná|cover",
-    "rucks parker|original"
+    "rucks parker|original",
+    "bohemia suburbana|original",
+    "bohemia suburbana|original"
   ],
   "used_text_hashes": [
-    "766e033238e7ed72e52f602a239e5c592ce1922a1f3411ec5bcdd6c3fa9143aa",
-    "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
     "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
     "b7529f1040deeecffa7e0445f49167cb6872bbdd42e746d12173b40bfb0740c1",
     "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
@@ -348,9 +348,11 @@
     "4ff215ee246a3f71e187e7f522b98d5d19666e51f37a6ed4fc5a3e74a562256c",
     "4ff215ee246a3f71e187e7f522b98d5d19666e51f37a6ed4fc5a3e74a562256c",
     "b69ba667cfef1a0840e1b75561753a76bb6a36aa2c9f540e1fc7c0625b475bbb",
-    "7d8b0dbe6440ff727685a99c3b773d2af259e84b040caae18927ab9526638fef"
+    "7d8b0dbe6440ff727685a99c3b773d2af259e84b040caae18927ab9526638fef",
+    "bdb80d953a8ff9976deb9b736c7ad192da8ef56f88a610635ae70deb16fc805c",
+    "bdb80d953a8ff9976deb9b736c7ad192da8ef56f88a610635ae70deb16fc805c"
   ],
-  "last_published_id": "post_20261231_073259",
-  "last_published_at": "2026-12-31T07:33:42.380778+00:00",
-  "last_published_topic": "Evolución"
+  "last_published_id": "post_20270101_014956",
+  "last_published_at": "2027-01-01T01:50:42.859170+00:00",
+  "last_published_topic": "Bohemia Suburbana"
 }
