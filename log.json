@@ -1,11 +1,5 @@
 [
   {
-    "post_id": "post_20261118_210057",
-    "status": "skipped_duplicate",
-    "error": "Duplicate of post_20260922_233249 — not republished",
-    "executed_at": "2026-11-18T23:16:56.208763+00:00"
-  },
-  {
     "post_id": "post_20261118_231617",
     "fb_post_id": "1043162839046116_1567867148721159",
     "ig_post_id": "18124399664285530",
@@ -2287,5 +2281,18 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Burbles.jpg",
     "status": "published",
     "executed_at": "2027-01-01T20:39:11.035786+00:00"
+  },
+  {
+    "post_id": "post_20270101_223221",
+    "fb_post_id": "1043162839046116_1617310870443453",
+    "ig_post_id": "18106102751655275",
+    "threads_post_id": null,
+    "threads_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 13:16:16 PST. The current time is Friday, 01-Jan-27 14:33:40 PST.",
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Toque Profundo",
+    "image_url": "https://images.pexels.com/photos/2601192/pexels-photo-2601192.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "status": "published",
+    "executed_at": "2027-01-01T22:32:57.273934+00:00"
   }
 ]
