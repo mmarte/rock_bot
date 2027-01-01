@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261109_224844",
-    "status": "published",
-    "created_at": "2026-11-09T22:48:44.459770+00:00",
-    "post_type": "original",
-    "topic": "Grupo Armado",
-    "text": "Lamentablemente, la información disponible se centra en los grupos armados conocidos como \"Grupo Armado\" dentro del conflicto colombiano y no brinda datos verificables sobre una banda musical con ese nombre, como álbumes, canciones o integrantes. Aunque nos gustaría compartir más detalles, en este caso no contamos con fuentes que confirmen una trayectoria artística. ¿Qué opinas sobre esta situación?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #GrupoArmado\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "bbc721b5aa255edf01a022dd5694648abe62b0fb63d6bb923feca3dce57568f7",
-    "image_query": "Grupo Armado rock band concert",
-    "extra_topics": [],
-    "post_year": "",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1557652826409258",
-    "ig_post_id": "17890894530474761",
-    "threads_post_id": "17919674703259126",
-    "youtube_post_url": null,
-    "published_at": "2026-11-09T22:49:14.241906+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261110_003250",
     "status": "skipped_duplicate",
     "created_at": "2026-11-10T00:32:50.455180+00:00",
@@ -4353,5 +4332,26 @@
     "youtube_post_url": null,
     "published_at": "2027-01-01T01:50:42.859170+00:00",
     "error": null
+  },
+  {
+    "id": "post_20270101_074622",
+    "status": "skipped_duplicate",
+    "created_at": "2027-01-01T07:46:22.866735+00:00",
+    "post_type": "original",
+    "topic": "Frágil",
+    "text": "Frágil surgió en agosto de 1976 en Lima, convirtiéndose rápidamente en uno de los primeros grupos con gran popularidad de su época, aunque su estilo permanecía fiel al rock progresivo de los setenta. Su sonido combina estructuras complejas con líneas melódicas que capturan la energía de la ciudad y la profundidad del alma peruana, sin perder la accesibilidad que los hizo atractivos entre los jóvenes de la capital.\n\nLa historia de Frágil se forjó sobre la audacia de sus integrantes, que se reunieron para explorar territorios musicales poco recorridos en el Perú de los ochenta. En 1981 grabaron “Avenida Larco”, el segundo videoclip producido en el país, y este sencillo se convirtió en su pieza emblemática, marcando el paso de la escena underground a la masiva y consolidando su legado como uno de los grupos más importantes del rock peruano.\n\nHoy su influencia sigue resonando donde el rock progresivo tiene cabida. ¿Qué legado crees que dejó Frágil para la generación siguiente?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Fragil\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "87726d3b9b90050f4ea6a5dfac6f81319ef050f0900be15a99e85d080a337588",
+    "image_query": "Frágil rock band concert",
+    "extra_topics": [],
+    "post_year": "1976",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": null,
+    "ig_post_id": null,
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": null,
+    "error": "Duplicate of post_20261111_195723 — not republished"
   }
 ]

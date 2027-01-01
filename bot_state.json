@@ -1,7 +1,5 @@
 {
   "used_bands": [
-    "Los Rabanes",
-    "Enrique Bunbury",
     "Habana Abierta",
     "Héroes del Silencio",
     "Savage",
@@ -18,10 +16,12 @@
     "Los Prisioneros",
     "Rucks Parker",
     "Burbles",
-    "Bohemia Suburbana"
+    "Bohemia Suburbana",
+    "La Cuneta Son Machín",
+    "Toque Profundo",
+    "Frágil"
   ],
   "used_poll_indices": [
-    6,
     3,
     4,
     1,
@@ -30,12 +30,13 @@
     7,
     5,
     19,
-    13
+    13,
+    9
   ],
-  "original_type_index": 7,
-  "last_updated": "2027-01-01T01:51:23.042398+00:00",
+  "original_type_index": 8,
+  "last_updated": "2027-01-01T07:47:03.166942+00:00",
   "post_type_index": 10,
-  "total_posts": 760,
+  "total_posts": 761,
   "used_event_indices": [
     12,
     11,
@@ -46,10 +47,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "hoy_en_historia",
   "curation_year": 2024,
   "used_topics": [
-    "altazores|original",
     "héroes del silencio|youtube",
     "no te va gustar|youtube",
     "appletree|poll",
@@ -148,10 +148,10 @@
     "maná|cover",
     "rucks parker|original",
     "bohemia suburbana|original",
-    "bohemia suburbana|original"
+    "bohemia suburbana|original",
+    "frágil|original"
   ],
   "used_text_hashes": [
-    "d7427a75ba32eb4579aee13d3615d7e0c5c7a6412d234550af7781f544d8e11a",
     "b7529f1040deeecffa7e0445f49167cb6872bbdd42e746d12173b40bfb0740c1",
     "a202baca4649417903de697a5aef8f9d8745d4afbe725d9fed71d939c244b33c",
     "cc04f98a6f9e898e18febf78d3a5a4845307451e99f26eb2fb434a7ff78a9457",
@@ -350,7 +350,8 @@
     "b69ba667cfef1a0840e1b75561753a76bb6a36aa2c9f540e1fc7c0625b475bbb",
     "7d8b0dbe6440ff727685a99c3b773d2af259e84b040caae18927ab9526638fef",
     "bdb80d953a8ff9976deb9b736c7ad192da8ef56f88a610635ae70deb16fc805c",
-    "bdb80d953a8ff9976deb9b736c7ad192da8ef56f88a610635ae70deb16fc805c"
+    "bdb80d953a8ff9976deb9b736c7ad192da8ef56f88a610635ae70deb16fc805c",
+    "87726d3b9b90050f4ea6a5dfac6f81319ef050f0900be15a99e85d080a337588"
   ],
   "last_published_id": "post_20270101_014956",
   "last_published_at": "2027-01-01T01:50:42.859170+00:00",

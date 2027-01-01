@@ -1,23 +1,5 @@
 [
   {
-    "post_id": "reel_20261118",
-    "post_type": "reel",
-    "topic": "Los Fabulosos Cadillacs",
-    "reel_path": "reels/reel_20261118.mp4",
-    "fb_reel_id": "1724069829282484",
-    "ig_reel_id": null,
-    "x_tweet_id": null,
-    "tiktok_publish_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "chunked, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Chunked upload failed at offset 31457280: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, original file: Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}); single, re-encoded (Main/faststart): Timed out waiting for FINISHED (last=IN_PROGRESS, earlier upload report: Upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}})",
-      "x": null,
-      "tiktok": "Missing TIKTOK_ACCESS_TOKEN"
-    },
-    "executed_at": "2026-11-18T17:42:26.934081+00:00"
-  },
-  {
     "post_id": "post_20261118_080231",
     "fb_post_id": "1043162839046116_1567673802073827",
     "ig_post_id": "18154438234556467",
@@ -2298,5 +2280,11 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bohemia_Suburbana_live_2015.jpg",
     "status": "published",
     "executed_at": "2027-01-01T01:50:42.859170+00:00"
+  },
+  {
+    "post_id": "post_20270101_074622",
+    "status": "skipped_duplicate",
+    "error": "Duplicate of post_20261111_195723 — not republished",
+    "executed_at": "2027-01-01T07:47:28.473231+00:00"
   }
 ]
