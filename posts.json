@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261110_200659",
-    "status": "published",
-    "created_at": "2026-11-10T20:06:59.106656+00:00",
-    "post_type": "original",
-    "topic": "The Great Wilderness",
-    "text": "En 2010, The Great Wilderness fue elegida por Cuchara Sonica como la mejor banda underground nueva, consolidando su identidad de dream rock con raíces en el post-punk británico. Su tercera producción, In the Hour of the Wolf, un LP de diez canciones, llegó en 2013 y fue promocionada durante su segunda visita a SXSW en 2014. Antes de ese hito, la banda ya había recorrido ciudades de Europa como Berlín, Londres, Manchester y París, compartiendo escenarios con agrupaciones como Ghxst, Portugal. The Man y La Pegatina. Tras varios conciertos ese año, anunciaron una pausa que duró hasta finales de 2017, momento en que regresaron a los escenarios con Monserrat Vargas de vuelta en la formación. ¿Cuál de estas etapas sientes que más define el sonido actual de la banda?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #TheGreatWilderness\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "9fd5408b9c1824bbe592aebd7f69c7776918f865638766a7021ab18b9566cabf",
-    "image_query": "The Great Wilderness rock band concert",
-    "extra_topics": [],
-    "post_year": "2010",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1558682586306282",
-    "ig_post_id": "18073726976768235",
-    "threads_post_id": "17963602454998672",
-    "youtube_post_url": null,
-    "published_at": "2026-11-10T20:07:42.657496+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261110_220801",
     "status": "published",
     "created_at": "2026-11-10T22:08:01.617392+00:00",
@@ -4352,6 +4331,27 @@
     "threads_post_id": null,
     "youtube_post_url": null,
     "published_at": "2027-01-02T01:52:43.816383+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20270102_072048",
+    "status": "published",
+    "created_at": "2027-01-02T07:20:48.783156+00:00",
+    "post_type": "original",
+    "topic": "Desorden Público",
+    "text": "Su sonido propio, nacido de la fusión de elementos caribeños con la esencia urbana caraqueña, marcó la década con producciones que definieron su identidad. Aquel periodo fue clave para establecer su legado, combinando energía callejera con una propuesta musical única que resonó profundamente en su país. Esta fase de madurez sonora permitió explorar nuevas texturas rítmicas y mantener vigente su mensaje, consolidando su posición como una fuerza dominante en la escena musical latinoamericana. ¿Con cuál de estas dos grandes etapas sientes más afinidad?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "b6d772baffdbdcabf80f9f1fca069451c83532fb128aec8976f9838759ec64e2",
+    "image_query": "Desorden Público rock band concert",
+    "extra_topics": [],
+    "post_year": "1985",
+    "curation_year": "2024",
+    "video_url": null,
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1617692927071914",
+    "ig_post_id": "18138787915702913",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2027-01-02T07:21:23.076720+00:00",
     "error": null
   }
 ]

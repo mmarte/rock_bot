@@ -1,17 +1,5 @@
 [
   {
-    "post_id": "post_20261119_022214",
-    "fb_post_id": "1043162839046116_1568108422030365",
-    "ig_post_id": "18201978229343398",
-    "threads_post_id": "18044292524841761",
-    "youtube_post_url": null,
-    "post_type": "youtube",
-    "topic": "Caramelos de Cianuro",
-    "image_url": "https://img.youtube.com/vi/1BJ_qKEgLHs/hqdefault.jpg",
-    "status": "published",
-    "executed_at": "2026-11-19T08:08:24.194035+00:00"
-  },
-  {
     "post_id": "reel_20261119",
     "post_type": "reel",
     "topic": "Charly García",
@@ -2295,5 +2283,18 @@
     "image_url": "https://img.youtube.com/vi/MKhyRPGFSVc/hqdefault.jpg",
     "status": "published",
     "executed_at": "2027-01-02T01:52:43.816383+00:00"
+  },
+  {
+    "post_id": "post_20270102_072048",
+    "fb_post_id": "1043162839046116_1617692927071914",
+    "ig_post_id": "18138787915702913",
+    "threads_post_id": null,
+    "threads_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 13:16:16 PST. The current time is Friday, 01-Jan-27 23:22:00 PST.",
+    "youtube_post_url": null,
+    "post_type": "original",
+    "topic": "Desorden Público",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/D.P.jpg",
+    "status": "published",
+    "executed_at": "2027-01-02T07:21:23.076720+00:00"
   }
 ]

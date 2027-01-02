@@ -4,7 +4,8 @@
     "Burbles",
     "Radio Futura",
     "Toque Profundo",
-    "Los Rabanes"
+    "Los Rabanes",
+    "Desorden Público"
   ],
   "used_poll_indices": [
     4,
@@ -18,10 +19,10 @@
     9,
     12
   ],
-  "original_type_index": 9,
-  "last_updated": "2027-01-02T01:52:59.658138+00:00",
+  "original_type_index": 10,
+  "last_updated": "2027-01-02T07:22:00.867742+00:00",
   "post_type_index": 10,
-  "total_posts": 764,
+  "total_posts": 765,
   "used_event_indices": [
     12,
     11,
@@ -32,11 +33,9 @@
     30,
     23
   ],
-  "last_post_type": "youtube",
+  "last_post_type": "hoy_en_historia",
   "curation_year": 2024,
   "used_topics": [
-    "frágil|youtube",
-    "aguaturbia|youtube",
     "soda stereo|cover",
     "frágil|youtube",
     "kraken|original",
@@ -134,11 +133,11 @@
     "toque profundo|original",
     "toque profundo|original",
     "los rabanes|youtube",
-    "los rabanes|youtube"
+    "los rabanes|youtube",
+    "desorden público|original",
+    "desorden público|original"
   ],
   "used_text_hashes": [
-    "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5",
-    "08ef49e388ba314ab1bbea22c749579a31828dcdee9c82f0fc4d9e8d280b4c68",
     "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258",
     "d2cf13ec96bb5eed112167a0c7fda3ab82425ca597d7f059292ff3fef92fcc4d",
     "576e14fdc25db724161edc776a265467a7a2d0cdb436b56a89655879a0ac01b4",
@@ -336,9 +335,11 @@
     "ac7a6976ec29c89467b221077f043634f9d66b9a47b56fdc150f50e6fed5501b",
     "ac7a6976ec29c89467b221077f043634f9d66b9a47b56fdc150f50e6fed5501b",
     "0de1cc8cfcef1e5858c12dcf32d46add32b17275221f19103cb9f822c3711d1c",
-    "0de1cc8cfcef1e5858c12dcf32d46add32b17275221f19103cb9f822c3711d1c"
+    "0de1cc8cfcef1e5858c12dcf32d46add32b17275221f19103cb9f822c3711d1c",
+    "b6d772baffdbdcabf80f9f1fca069451c83532fb128aec8976f9838759ec64e2",
+    "b6d772baffdbdcabf80f9f1fca069451c83532fb128aec8976f9838759ec64e2"
   ],
-  "last_published_id": "post_20270102_015214",
-  "last_published_at": "2027-01-02T01:52:43.816383+00:00",
-  "last_published_topic": "Los Rabanes"
+  "last_published_id": "post_20270102_072048",
+  "last_published_at": "2027-01-02T07:21:23.076720+00:00",
+  "last_published_topic": "Desorden Público"
 }
