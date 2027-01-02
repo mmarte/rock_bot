@@ -1,26 +1,5 @@
 [
   {
-    "id": "post_20261110_075255",
-    "status": "published",
-    "created_at": "2026-11-10T07:52:55.624294+00:00",
-    "post_type": "original",
-    "topic": "Evolución",
-    "text": "🔎 TRIVIA 🔎\n1️⃣ Aunque hoy la conocen como Evolución, su nombre original era Evolución Sentimiento Infinito, una referencia a la intensidad emocional que buscaban transmitir desde su primer ensayo en 1995, en un pequeño garaje de San José.\n2️⃣ El vocalista y guitarrista Andrés de la Espriella siempre aparece como \"Balerom\" en los créditos de sus discos, el apodo que adoptó tras una noche de improvisación en la que su guitarra “evolucionó” por completo.\n3️⃣ A mediados de los 200 s, varios sellos internacionales tocaron su puerta, pero el grupo decidió rechazar esas ofertas para mantener el control de su producción y seguir gestionando sus lanzamientos de manera independiente, sirviendo de ejemplo para la escena underground costarricense.\n¿Te sorprendió alguna de estas anécdotas?\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #Evolucion\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
-    "text_hash": "10d9d52397b8a711a7b37f32d40a7630428470c05d9e3cd5ba6c5bd6eacf5e8c",
-    "image_query": "Evolución rock band concert",
-    "extra_topics": [],
-    "post_year": "1995",
-    "curation_year": "2024",
-    "video_url": null,
-    "concert_url": null,
-    "fb_post_id": "1043162839046116_1558043889703485",
-    "ig_post_id": "18007380273005971",
-    "threads_post_id": "17898895260610826",
-    "youtube_post_url": null,
-    "published_at": "2026-11-10T07:53:29.015170+00:00",
-    "error": null
-  },
-  {
     "id": "post_20261110_200659",
     "status": "published",
     "created_at": "2026-11-10T20:06:59.106656+00:00",
@@ -4352,6 +4331,27 @@
     "threads_post_id": null,
     "youtube_post_url": null,
     "published_at": "2027-01-01T22:32:57.273934+00:00",
+    "error": null
+  },
+  {
+    "id": "post_20270102_015214",
+    "status": "published",
+    "created_at": "2027-01-02T01:52:14.333136+00:00",
+    "post_type": "youtube",
+    "topic": "Los Rabanes",
+    "text": "¿Qué tal una dosis de pura energía panameña? El ska‑punk que los consagró al Grammy Latino 2007 se siente más vivo que nunca, con los metales picando y la guitarra rasgando cada riff como si fuera una fiesta en las calles de Chitré. La interacción con el público demuestra por qué la banda sigue siendo relevante: cantan “No Hay Manera” con una actitud desafiante que contagia a todos los presentes. Cada salto del vocalista y cada coro grupal hacen que el video sea una referencia para quien quiera conocer el rock en español de Centroamérica. ¿Cuál es tu momento favorito de Los Rabanes en vivo?\n\nhttps://www.youtube.com/watch?v=MKhyRPGFSVc\n\nLo Mejor del Rock en Español les presenta: #LosRabanes\n\n#LoMejordelRockenEspañol #RockEnEspañol #RockLatino #RockEspañol #LosRabanes\n\n🎸 Síguenos para más rock en español → @mejorrockespanol",
+    "text_hash": "0de1cc8cfcef1e5858c12dcf32d46add32b17275221f19103cb9f822c3711d1c",
+    "image_query": "Los Rabanes rock band concert",
+    "extra_topics": [],
+    "post_year": "2010",
+    "curation_year": "2024",
+    "video_url": "https://www.youtube.com/watch?v=MKhyRPGFSVc",
+    "concert_url": null,
+    "fb_post_id": "1043162839046116_1617438393764034",
+    "ig_post_id": "18125693284992601",
+    "threads_post_id": null,
+    "youtube_post_url": null,
+    "published_at": "2027-01-02T01:52:43.816383+00:00",
     "error": null
   }
 ]

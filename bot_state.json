@@ -3,7 +3,8 @@
     "Savage",
     "Burbles",
     "Radio Futura",
-    "Toque Profundo"
+    "Toque Profundo",
+    "Los Rabanes"
   ],
   "used_poll_indices": [
     4,
@@ -18,9 +19,9 @@
     12
   ],
   "original_type_index": 9,
-  "last_updated": "2027-01-01T22:33:40.037861+00:00",
+  "last_updated": "2027-01-02T01:52:59.658138+00:00",
   "post_type_index": 10,
-  "total_posts": 763,
+  "total_posts": 764,
   "used_event_indices": [
     12,
     11,
@@ -31,11 +32,9 @@
     30,
     23
   ],
-  "last_post_type": "original",
+  "last_post_type": "youtube",
   "curation_year": 2024,
   "used_topics": [
-    "aguaturbia|youtube",
-    "appletree|poll",
     "frágil|youtube",
     "aguaturbia|youtube",
     "soda stereo|cover",
@@ -133,11 +132,11 @@
     "burbles|poll",
     "burbles|poll",
     "toque profundo|original",
-    "toque profundo|original"
+    "toque profundo|original",
+    "los rabanes|youtube",
+    "los rabanes|youtube"
   ],
   "used_text_hashes": [
-    "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5",
-    "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258",
     "83de22f312efce98604b38fe60cf693c249df8248af2a12fe1abb2141a3237b5",
     "08ef49e388ba314ab1bbea22c749579a31828dcdee9c82f0fc4d9e8d280b4c68",
     "3be195d96acf566ccb884dcaac94b217e68f5f13e526a7a64d40fa48e807b258",
@@ -335,9 +334,11 @@
     "f7a225358e72209fd86f740152e576a3dcd744d32a221bd9858d754d7300313b",
     "f7a225358e72209fd86f740152e576a3dcd744d32a221bd9858d754d7300313b",
     "ac7a6976ec29c89467b221077f043634f9d66b9a47b56fdc150f50e6fed5501b",
-    "ac7a6976ec29c89467b221077f043634f9d66b9a47b56fdc150f50e6fed5501b"
+    "ac7a6976ec29c89467b221077f043634f9d66b9a47b56fdc150f50e6fed5501b",
+    "0de1cc8cfcef1e5858c12dcf32d46add32b17275221f19103cb9f822c3711d1c",
+    "0de1cc8cfcef1e5858c12dcf32d46add32b17275221f19103cb9f822c3711d1c"
   ],
-  "last_published_id": "post_20270101_223221",
-  "last_published_at": "2027-01-01T22:32:57.273934+00:00",
-  "last_published_topic": "Toque Profundo"
+  "last_published_id": "post_20270102_015214",
+  "last_published_at": "2027-01-02T01:52:43.816383+00:00",
+  "last_published_topic": "Los Rabanes"
 }
